@@ -208,15 +208,17 @@ def format_comment_block(
 
 
 def extract_module(module_zip_path: Path, tmp_path: Path) -> Path:
+    candidates = [".SQLite3", f"{module_zip_path.stem}.SQLite3"]
     with zipfile.ZipFile(module_zip_path, "r") as zf:
         names = zf.namelist()
-        if ".SQLite3" not in names:
-            fail(f"Archive {module_zip_path.name} does not contain .SQLite3")
+        sqlite_name = next((name for name in candidates if name in names), None)
+        if sqlite_name is None:
+            fail(f"Archive {module_zip_path.name} does not contain {' or '.join(candidates)}")
         zf.extractall(tmp_path)
 
-    sqlite_path = tmp_path / ".SQLite3"
+    sqlite_path = tmp_path / sqlite_name
     if not sqlite_path.exists():
-        fail("Failed to extract .SQLite3 from module archive")
+        fail(f"Failed to extract {sqlite_name} from module archive")
     return sqlite_path
 
 
