@@ -1,5 +1,5 @@
 {
-  "version": 8050595,
+  "version": 8077808,
   "hosts": [
     {
       "alias": "cdn",
@@ -1401,7 +1401,7 @@
       "des": "Արարատյան Թարգմանություն մասնիկներով",
       "inf": "Eastern Armenian Bible - ARARAT, Հայաստանի Աստվածաշնչային ընկերություն, 1910. Սխալ գտար: Գրի մեզ e-mail: info@hgtn.ru",
       "fil": "Ararat",
-      "upd": "2026-06-19",
+      "upd": "2026-11-16",
       "cmt": "(2019-05-14) Ряд исправлений, выявленных пользователями\n(2019-04-19) Выправлено по http://bible-links.org/ \n(2018-05-30) 2Թագ 23 →24, добавлена 2Թագ 23 \n(2016-11-05) Исправлена нумерация книги Второзаконье\n(2016-09-17) Добавлен սաղմոս\n(2016-02-05) Названия книг стали по-армянски\n(2015-08-17) Description is renewed\n(2015-08-16) Description correction\n(2015-08-11) Выложен.",
       "bkq": "66",
       "url": [
@@ -1413,7 +1413,7 @@
         "{1gb}Ararat",
         "{p4}Ararat"
       ],
-      "siz": "4M"
+      "siz": "3.9M"
     },
     {
       "abr": "ARC",
@@ -2377,7 +2377,7 @@
       "lng": "fr",
       "des": "La Bible des Peuples, 1998",
       "fil": "BDP",
-      "upd": "2017-02-13",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-13) RLE correction\n(2016-09-17) Added Psalm\n(2016-04-05) Luk 9:55,56 - corrected Red letters\n(2016-02-18) Code cleaning\n(2016-01-22) Red Letters Edition\n(2014-01-23) Published",
       "bkq": "66",
       "url": [
@@ -3541,7 +3541,7 @@
       "des": "Biblia Ortodoxă Sinodală",
       "inf": "<p><b>Textul biblic reproduce ediţia tipărită în 1982 cu aprobarea Sfântului Sinod şi sub îndrumarea şi purtarea de grijă a Prea Fericitului Părinte Patriarh Teoctist./b></p><p><b>Copyright: </b>Editura Institutului Biblic si de Misiune Ortodoxă</p><p><b>Actualizat în: </b>2015-12-18</p>",
       "fil": "BOS",
-      "upd": "2021-04-22",
+      "upd": "2026-11-16",
       "cmt": "(2020-01-13) Ps. 87:4, 11 morii → morți\n(2019-10-07) Ga. 2:16 îndreptă → îndreptăm\n(2018-10-16) Iz. 47:7 cârd → când\n(2018-07-23) 3Re. 19:7 Scoată → Scoală\n3Re. 18:42 au fața sa → cu fața sa\n(2018-07-19) 3Re. 18:42 ta pământ → la pământ\n(2018-06-11) Man 1:1 seminţie → seminţiei \n(2017-09-06) Parameter 'russian_numbering' is corrected\n(2016-10-21) Enhanced as Red letter edition\n(2016-09-17) Added Psalmul\n(2016-05-30) Minor corrections in Bible text.\n(2015-12-24) The abbreviation is bought to one standard\n(2015-12-22) Published",
       "bkq": "80",
       "url": [
@@ -3553,7 +3553,7 @@
         "{1gb}BOS",
         "{p4}BOS"
       ],
-      "siz": "2.3M"
+      "siz": "2.2M"
     },
     {
       "abr": "Box-c",
@@ -3854,7 +3854,7 @@
       "lng": "en",
       "des": "Bond Slave Version",
       "fil": "BSV",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2016-02-19) Published",
       "bkq": "66",
       "url": [
@@ -3866,7 +3866,7 @@
         "{1gb}BSV",
         "{p4}BSV"
       ],
-      "siz": "1.8M"
+      "siz": "1.7M"
     },
     {
       "abr": "BT",
@@ -5228,7 +5228,7 @@
       "lng": "en",
       "des": "Context Group Version, 2010",
       "fil": "CGV",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2016-02-19) Published",
       "bkq": "66",
       "url": [
@@ -6344,9 +6344,9 @@
       "abr": "CSP",
       "lng": "cs",
       "des": "Český studijní překlad (2009)",
-      "inf": "Název: <strong>Český studijní překlad</strong> (CSP)<br> Copyright: Český studijní překlad, Copyright © 2009, Nadační fond překladu Bible. Použito s povolením. Nedistribuovat. Czech study translation. Copyright © 2009 by Bible Translation Endowment Fund. Used by permission. Do not distribute.<br> URL: <a href=http://www.biblecsp.cz>www.biblecsp.cz</a><br><br>Info: Český studijní překlad chce přinést současnému českému čtenáři kvalitní a přesný překlad Bible. Jde o překlad studijní, v co největší míře konkordantní a důsledný. Je určen především pro každodenní studium a výklad Písma Písmem. Používá speciálně vyvinutý bohatý poznámkový aparát, který zahrnuje mimořádný záběr desítek tisíc jazykových, historických a výkladových poznámek a odkazů.Je přeložen soudobou a srozumitelnou češtinou.<br><br>Jako modul biblického programu <strong>MyBible</strong> (včetně více než 60 000 poznámek překladatelů) se souhlasem držitelů práv vytvořil Libor Diviš (<a href=http://www.obohu.cz>www.obohu.cz</a>).",
+      "inf": "Název: <strong>Český studijní překlad</strong> (CSP)<br> \nCopyright: Český studijní překlad, Copyright © 2009, Nadační fond překladu Bible. Použito s povolením. Nedistribuovat. Czech study translation. Copyright © 2009 by Bible Translation Endowment Fund. Used by permission. Do not distribute.<br> \nURL: <a href=http://www.biblecsp.cz\"><strong>www.biblecsp.cz</strong></a><br><br>\n  \nInfo: Český studijní překlad chce přinést současnému českému čtenáři kvalitní a přesný překlad Bible. Jde o překlad studijní, v co největší míře konkordantní a důsledný. Je určen především pro každodenní studium a výklad Písma Písmem. Používá speciálně vyvinutý bohatý poznámkový aparát, který zahrnuje mimořádný záběr desítek tisíc jazykových, historických a výkladových poznámek a odkazů.Je přeložen soudobou a srozumitelnou češtinou.<br><br>\n\nJako modul biblického programu <strong>MyBible</strong> (včetně více než 60 000 poznámek překladatelů) se souhlasem držitelů práv vytvořil Libor Diviš (<a href=\"http://www.obohu.cz\">www.obohu.cz</a>).\n",
       "fil": "CSP",
-      "upd": "2016-12-23",
+      "upd": "2026-11-20",
       "cmt": "(2016-09-17) Added Žalm\n(2016-06-30) -\n(2016-04-05) Luk 9:55,56 - corrected Red letters\n(2015-12-31) corrected Red letters\n(2015-11-25) Fixed red letters\n(2015-11-24) Red letter edition\n(2014-08-23) Corrected\n(2014-08-19) Published",
       "bkq": "66",
       "url": [
@@ -6840,7 +6840,7 @@
       "lng": "en",
       "des": "Coverdale Bible, 1535",
       "fil": "CVB",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2014-02-03) Published",
       "bkq": "66",
       "url": [
@@ -7974,7 +7974,7 @@
       "lng": "en",
       "des": "Douay Rheims Bible",
       "fil": "DRB",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2014-01-01) Published",
       "bkq": "66",
       "url": [
@@ -8186,7 +8186,7 @@
       "lng": "hy",
       "des": "ԱՍՏՈՒԱԾԱՇՈՒՆՉ, ԱՐԵՒԵԼԱՀԱՅԵՐԵՆ ՆՈՐ ԹԱՐԳՄԱՆՈՒԹԻՒՆ, Eastern Armenian Bible, 1994",
       "fil": "EAB",
-      "upd": "2018-02-27",
+      "upd": "2026-11-16",
       "cmt": "(2018-02-27) Добавлены Лук 11:2-4, исправлена нумерация стихов Лук 11:3-54\n(2017-09-02) russian_numbering = true\n(2015-02-16) Замена книги Римлянам\n(2015-02-15) Исправлена книга Римлянам\n(2015-01-27) Added missing Song of songs\n(2015-01-26) Published",
       "bkq": "75",
       "url": [
@@ -10496,7 +10496,7 @@
       "lng": "en",
       "des": "Great Bible, 1539",
       "fil": "GB1",
-      "upd": "2020-11-06",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-10-15) Info table is fixed\n(2016-09-16) Added Psalm\n(2014-11-16) Published",
       "bkq": "66",
       "url": [
@@ -10735,7 +10735,7 @@
       "des": "Biblija (Šarić)",
       "inf": "Sveto Pismo Starog i Novog Zavjeta, preveo Ivan Evanđelist Šarić (originally it was published in 1942, this text should be 3rd or 4th edition, the newest edition is 5th, Zagreb-Sarajevo-Tomislavgrad, 2010).",
       "fil": "GKS",
-      "upd": "2017-03-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-03-24) RLE corrected\n(2016-09-17) Added Psalm\n(2016-08-01) Names of Bible books are corrected\n(2016-04-19) Published",
       "bkq": "66",
       "url": [
@@ -11760,7 +11760,7 @@
       "lng": "ht",
       "des": "Haitian Creole Version",
       "fil": "HCV",
-      "upd": "2016-12-23",
+      "upd": "2026-11-16",
       "cmt": "(2016-09-18) Added Sòm\n(2016-02-18) Code cleaning\n(2015-08-19) Published",
       "bkq": "66",
       "url": [
@@ -13466,7 +13466,7 @@
       "lng": "en",
       "des": "English Jubilee 2000 Bible",
       "fil": "JUB",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2014-01-01) Published",
       "bkq": "66",
       "url": [
@@ -13820,7 +13820,7 @@
       "lng": "en",
       "des": "King James Version, 1769",
       "fil": "KJ'1769",
-      "upd": "2022-11-29",
+      "upd": "2026-11-16",
       "cmt": "(2018-03-14) Ecclesiasticus 51 fixed, verses fisically reorded\n(2017-02-24) Red Letter Edition\n(2016-10-15) Info table is fixed\n(2016-09-16) Added Psalm\n(2016-05-05) Title correction\n(2016-04-12) Code correction\n(2015-12-24) The abbreviation is bought to one standard\n(2014-07-31) Added apocryphas.\n(2014-07-17) Published",
       "bkq": "79",
       "url": [
@@ -14233,7 +14233,7 @@
       "lng": "cs",
       "des": "Nová smlouva, 2000",
       "fil": "KMS",
-      "upd": "2017-03-10",
+      "upd": "2026-11-16",
       "cmt": "(2017-03-09) Incorrect books corrected\n(2015-12-30) The module is renewed\n(2015-07-18) Updated\n(2014-07-10) Fixed code in Hag.19 and Mat.13.\n(2014-01-23) Published",
       "bkq": "27",
       "url": [
@@ -14245,7 +14245,7 @@
         "{1gb}KMS",
         "{p4}KMS"
       ],
-      "siz": "462K"
+      "siz": "457K"
     },
     {
       "abr": "KNB",
@@ -15502,7 +15502,7 @@
       "des": "J.P. Green Literal Translation, 2000",
       "inf": "<b>Literal Translation of the HOLY BIBLE</b> <br/>\ntranslated by Jay P. Green Sr. <br/>\nCopyright © 1976 - 2000 by Jay P. Green, Sr.\n",
       "fil": "LITV",
-      "upd": "2026-09-08",
+      "upd": "2026-11-17",
       "cmt": "(2017-11-19) Re-created from another source\n(2017-02-21) Became Red Letter Edition\n(2016-09-16) Added Psalm\n(2013-04-30) Published",
       "bkq": "66",
       "url": [
@@ -18998,7 +18998,7 @@
       "des": "Новый русский перевод (НРП), 2023",
       "inf": "New Russian Translation 2023 – <br/>\nСвятая Библия, Новый русский перевод™ НРП™ © Biblica, Inc., 2006, 2010, 2012, 2014, 2023 Используется с разрешения. Все права защищены по всему миру. <br/>\nThe Holy Bible, New Russian Translation™ NRT™ Copyright © 2006, 2010, 2012, 2014, 2023 by Biblica, Inc. Used with permission. All rights reserved worldwide. <br/>\nRussian — Русский\n",
       "fil": "NRT'23",
-      "upd": "2024-07-02",
+      "upd": "2026-11-17",
       "cmt": "(2023-11-14) Выложен",
       "bkq": "66",
       "url": [
@@ -19010,7 +19010,7 @@
         "{1gb}NRT%2723",
         "{p4}NRT%2723"
       ],
-      "siz": "2.7M"
+      "siz": "2.6M"
     },
     {
       "abr": "NRT-к",
@@ -20042,7 +20042,7 @@
       "lng": "ka",
       "des": "ძველი ქართულით",
       "fil": "OGB",
-      "upd": "2019-06-10",
+      "upd": "2026-11-16",
       "cmt": "(2019-06-10) Errors have been fixed\n(2017-09-06) Parameter 'russian_numbering' is corrected\n(2016-09-17) Added ფსალმუნი\n(2014-07-10) Исправлены ошибки в коде модуля.\n(2014-02-18) Published",
       "def": true,
       "bkq": "66",
@@ -20055,7 +20055,7 @@
         "{1gb}OGB",
         "{p4}OGB"
       ],
-      "siz": "2.3M"
+      "siz": "2.1M"
     },
     {
       "abr": "OJB",
@@ -22756,7 +22756,7 @@
       "lng": "en",
       "des": "Revised Version, 1885",
       "fil": "RV",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-10-15) Info table is fixed\n(2016-09-16) Added Psalm\n(2014-07-17) Published",
       "bkq": "66",
       "url": [
@@ -22910,7 +22910,7 @@
       "lng": "es",
       "des": "Reina Valera Actualizada, 1989",
       "fil": "RVA",
-      "upd": "2021-05-25",
+      "upd": "2026-11-16",
       "cmt": "(2017-03-04) Red letter edition\n(2016-09-17) Added Salmo\n(2015-04-03) fixed Abbreviations books of the Bible",
       "bkq": "66",
       "url": [
@@ -23681,7 +23681,7 @@
       "des": "Μετάφραση Σπύρου Φίλου, Modern Greek Bible",
       "inf": "Modern Greek - Ελληνικά",
       "fil": "Sfilos",
-      "upd": "2020-03-20",
+      "upd": "2026-11-16",
       "cmt": "(2020-03-20) Missing text in Rev 2:17 added\n(2017-08-25) Missing text in Isa 66:3 added\n(2016-10-16) Info table is fixed\n(2016-09-17) Added Ψαλμός\n(2014-10-21) Title is changed\n(2014-08-18) the module showed ' inside the text, fixed.\n(2014-07-14) Published",
       "bkq": "66",
       "url": [
@@ -23935,7 +23935,7 @@
       "lng": "en",
       "des": "Smith's Literal Translation",
       "fil": "SLT",
-      "upd": "2026-09-08",
+      "upd": "2026-11-17",
       "cmt": "(2022-06-22) 1Ths 4:13 hating → having\n(2019-04-02) Jn 16:30 earnest → camest \n(2017-02-24) Red Letter Edition\n(2016-10-15) Info table is fixed\n(2016-09-16) Added Psalm\n(2014-08-26) Published",
       "bkq": "66",
       "url": [
@@ -24517,7 +24517,7 @@
       "lng": "grc",
       "des": "Stephanus Textus Receptus with accents, Strongs and parsing info, 1550",
       "fil": "STR+",
-      "upd": "2026-06-05",
+      "upd": "2026-11-17",
       "cmt": "(2015-12-30) The module is renewed\n(2015-03-09) Strong number new code\n(2015-02-12) V-PXI-3S → V-PAI-3S\n(2015-02-02) Εβρ 13:5 παρουσιν 'V-PXP-DPN' → 'V-PAP-DPN'\n(2015-01-28) Ρωμ 8:8 'ὄντες V-PXP-NPM' → 'ὄντες V-PAP-NPM'\n(2015-01-21) Εφ 5:3 'πρεπει V-PQI-3S' → 'πρεπει V-PAI-3S'\n(2014-11-13) Published",
       "bkq": "27",
       "url": [
@@ -24529,7 +24529,7 @@
         "{1gb}STR%2B",
         "{p4}STR%2B"
       ],
-      "siz": "998K",
+      "siz": "969K",
       "hid": true
     },
     {
@@ -28011,7 +28011,7 @@
       "lng": "en",
       "des": "Webster's Bible Translation, 1833",
       "fil": "WBT",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2016-08-28) Fixed Psalms verses numbering\n(2014-09-08) Published",
       "bkq": "66",
       "url": [
@@ -28023,7 +28023,7 @@
         "{1gb}WBT",
         "{p4}WBT"
       ],
-      "siz": "1.8M"
+      "siz": "1.7M"
     },
     {
       "abr": "WCA-c",
@@ -28469,7 +28469,7 @@
       "lng": "en",
       "des": "Weymouth New Testament",
       "fil": "WMNT",
-      "upd": "2017-02-28",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-28) Red Letter Edition\n(2015-12-30) The module is renewed\n(2013-04-30) Published",
       "bkq": "27",
       "url": [
@@ -28481,7 +28481,7 @@
         "{1gb}WMNT",
         "{p4}WMNT"
       ],
-      "siz": "510K"
+      "siz": "504K"
     },
     {
       "abr": "WMTH-JM",
@@ -28624,7 +28624,7 @@
       "lng": "en",
       "des": "Word of Yahweh, 2003",
       "fil": "WOY",
-      "upd": "2017-02-24",
+      "upd": "2026-11-16",
       "cmt": "(2017-02-24) Red Letter Edition\n(2016-09-16) Added Psalm\n(2014-11-16) Published",
       "bkq": "66",
       "url": [
@@ -32704,7 +32704,7 @@
       "des": "新遺詔聖經, 1864",
       "inf": "<h2>《新遺詔聖經》</h2>是東正教的新約聖經文言文譯本。此譯本於一八六四年由京都東教宗北館出版刊本。<p>康熙二十一年中國與俄國在雅克薩城爆發了雅克薩之戰，俄軍戰敗於康熙二十八年簽訂中俄尼布楚條約，其間清軍先後俘獲俄國軍民九十九人，其中有五十九人押往北京，清軍依照處理戰俘的慣例將這些俄羅斯人編入鑲黃旗，這些定居於北京的俄羅斯人被稱為阿爾巴津人。在這些編入八旗的俄羅斯人中有一位東正教司祭馬克西姆·列昂節夫，他在北京為阿爾巴津人主持東正教的宗教活動，清政府也將北京胡家園胡同的一座關帝廟劃撥給他們興建東正教教堂，這就是今天的北館（東正教北京傳道團）。一八六四年，固利乙時任北館掌院修士（卽第十四屆北京傳道團的首長），有感於族人因長久定居中國，已無法再閱讀俄文，因此著手將聖經新約翻譯成中文（文言文），並聘順天舉人隆源酌訂詞理。",
       "fil": "新遺詔聖經",
-      "upd": "2023-12-12",
+      "upd": "2026-11-16",
       "cmt": "(2016-02-29) Published",
       "bkq": "27",
       "url": [
@@ -32716,7 +32716,7 @@
         "{1gb}%E6%96%B0%E9%81%BA%E8%A9%94%E8%81%96%E7%B6%93",
         "{p4}%E6%96%B0%E9%81%BA%E8%A9%94%E8%81%96%E7%B6%93"
       ],
-      "siz": "323K"
+      "siz": "319K"
     },
     {
       "abr": "旷野的筵席-d",
@@ -36335,7 +36335,7 @@
       "des": "KOINE GREEK BIBLE: Septuagint, New Testament, Apocrypha",
       "inf": "Compiled by John Barach, M.Div. \n<br/>This book is a compilation of three major works in the Koine Greek language: the Septuagint, New Testament, and Apocrypha.",
       "fil": "Barach",
-      "upd": "2021-11-12",
+      "upd": "2026-11-16",
       "cmt": "(2020-10-06) Fixed typos in WIS 12:17; 19:18; ECC 10:13\n(2019-09-09) Re-created\n(2017-05-29) Published",
       "bkq": "86",
       "url": [
@@ -36355,7 +36355,7 @@
       "des": "KOINE GREEK BIBLE: Septuagint, New Testament, Apocrypha + Lexicon",
       "inf": "Copyright © 2012 John Barach at Motorera.com",
       "fil": "Barach-m",
-      "upd": "2021-05-06",
+      "upd": "2026-11-16",
       "cmt": "(2019-04-16) πορπαρ... → παρ...\n(2017-05-29) Published",
       "bkq": "86",
       "url": [
@@ -36367,7 +36367,7 @@
         "{1gb}Barach-m",
         "{p4}Barach-m"
       ],
-      "siz": "11M"
+      "siz": "10.7M"
     },
     {
       "abr": "TR'1894+",
@@ -36375,7 +36375,7 @@
       "des": "Textus Receptus 1894 Scrivener",
       "inf": "Scrivener's 1894 Textus Receptus\n<br/>Edited by Wade Balzer",
       "fil": "TR'1894+",
-      "upd": "2025-01-20",
+      "upd": "2026-11-17",
       "cmt": "(2017-06-07) 'hyperlink_languages' added for English dictionaries lookup\n(2017-05-31) Published",
       "bkq": "27",
       "url": [
@@ -36387,7 +36387,7 @@
         "{1gb}TR%271894%2B",
         "{p4}TR%271894%2B"
       ],
-      "siz": "1.5M"
+      "siz": "1.4M"
     },
     {
       "abr": "Йсф-Кас",
@@ -38365,7 +38365,7 @@
       "des": "Biblia al día, 1989",
       "inf": "<strong>Biblia al Día (BAD) </strong> <br/>Copyright © Editorial \"Mundo Hispano\" en 1989, inspirada en la versión americana \"The Living Bible\".",
       "fil": "LBD'89",
-      "upd": "2026-06-01",
+      "upd": "2026-11-17",
       "cmt": "(2026-06-01) Published",
       "bkq": "66",
       "url": [
@@ -38377,7 +38377,7 @@
         "{1gb}LBD%2789",
         "{p4}LBD%2789"
       ],
-      "siz": "2M"
+      "siz": "1.9M"
     },
     {
       "abr": "BDI",
@@ -43146,8 +43146,8 @@
       "abr": "FIASUT",
       "lng": "fi",
       "des": "Aapeli Saarisalo UT 1969",
-      "fil": "FIASUT",
-      "upd": "2019-03-06",
+      "fil": "FIASUT.versification",
+      "upd": "2026-11-16",
       "cmt": "(2019-03-04) Now modules is fixed!\n(2018-06-27) 1 Peter and Jacob was wrong place.\n(2018-02-26) Published",
       "bkq": "27",
       "url": [
@@ -43159,7 +43159,7 @@
         "{1gb}FIASUT",
         "{p4}FIASUT"
       ],
-      "siz": "420K"
+      "siz": "K"
     },
     {
       "abr": "FITKUT",
@@ -43829,7 +43829,7 @@
       "des": "Свето Писмо (Гаврилова) 1990",
       "inf": "Macedonian Bible (Gavril's) 1990 – Свето Писмо (Гаврилова) 1990 <br/>\r\n© Библиско Здружение на Р. Македонија 1990, 2017 <br/>\r\n© Bible Society of the Republic of Macedonia 1990, 2017 <br/>\r\nБиблиското здружение на Република Македонија",
       "fil": "MK'1990",
-      "upd": "2018-03-07",
+      "upd": "2026-11-16",
       "cmt": "(2018-03-03) Published",
       "bkq": "77",
       "url": [
@@ -44915,9 +44915,9 @@
     {
       "abr": "FIASUTa",
       "lng": "fi",
-      "des": "Aapeli Saarisalo UT 1969 viitteineen",
+      "des": "Aapeli Saarisalo UT 1969 alaviitteineen",
       "fil": "FIASUTa",
-      "upd": "2018-06-27",
+      "upd": "2026-11-16",
       "cmt": "(2018-03-26) Published",
       "bkq": "27",
       "url": [
@@ -44929,7 +44929,7 @@
         "{1gb}FIASUTa",
         "{p4}FIASUTa"
       ],
-      "siz": "536K"
+      "siz": "531K"
     },
     {
       "abr": "NBV'07",
@@ -45738,7 +45738,7 @@
       "lng": "pt",
       "des": "Biblia Hebraica Sêfer",
       "fil": "BHSefer",
-      "upd": "2018-05-08",
+      "upd": "2026-11-16",
       "cmt": "(2018-05-08) Published",
       "bkq": "39",
       "url": [
@@ -46870,11 +46870,11 @@
       "abr": "VULG",
       "lng": "la",
       "des": "Vulgata latina",
-      "inf": "Vulgata latina",
+      "inf": "Vulgata latina <br/>\r\nLatin — Latina",
       "fil": "VULG",
-      "upd": "2018-06-20",
-      "cmt": "(2018-06-20) Published",
-      "bkq": "68",
+      "upd": "2026-11-16",
+      "cmt": "(2026-11-16) Recreated\n(2018-06-20) Published",
+      "bkq": "73",
       "url": [
         "{cdn}VULG",
         "{cdn2}VULG",
@@ -46884,8 +46884,7 @@
         "{1gb}VULG",
         "{p4}VULG"
       ],
-      "siz": "1.9M",
-      "hid": true
+      "siz": "2M"
     },
     {
       "abr": "RSV-CI",
@@ -54081,7 +54080,7 @@
       "lng": "en",
       "des": "King James Version 1769 with Apocrypha",
       "fil": "KJV1769D",
-      "upd": "2022-11-29",
+      "upd": "2026-11-16",
       "cmt": "(2019-03-26) Published",
       "bkq": "81",
       "url": [
@@ -54093,7 +54092,7 @@
         "{1gb}KJV1769D",
         "{p4}KJV1769D"
       ],
-      "siz": "2.2M"
+      "siz": "2.1M"
     },
     {
       "abr": "OT-NT_313",
@@ -57688,7 +57687,8 @@
         "{1gb}BG%271632",
         "{p4}BG%271632"
       ],
-      "siz": "1.9M"
+      "siz": "1.9M",
+      "hid": true
     },
     {
       "abr": "BN",
@@ -58241,7 +58241,7 @@
       "des": "Young's Literal Translation 3rd Revision 1898",
       "inf": "Young's Literal Translation 3rd Revision 1898 <br/>\r\nmaintained by the British and Foreign Bible Society <br/>\r\nBritish & Foreign Bible Society <br/>\r\nEnglish",
       "fil": "YLT1898",
-      "upd": "2026-09-08",
+      "upd": "2026-11-17",
       "cmt": "(2020-03-19) 1 Peter 4:19 god → God\n(2019-12-30) Published",
       "bkq": "66",
       "url": [
@@ -69172,11 +69172,11 @@
     {
       "abr": "KC-pt",
       "lng": "pt",
-      "des": "Kingcomments. Bible Study and Topics. Author Ger de Koning",
-      "inf": "<h3>Inleiding</h3> <p>Het doel van dit commentaar is mensen aan te moedigen de Bijbel te lezen. Het commentaar is oorspronkelijk gepubliceerd op de website www.kingcomments.com. Van alle Bijbelboeken is een commentaar beschikbaar. De commentaren zijn bedoeld om te helpen de Bijbel persoonlijk te bestuderen. De Bijbelcitaten die in de commentaren voluit geschreven zijn, komen uit de Herziene Statenvertaling als het een citaat uit het Oude Testament betreft en uit de TELOS-vertaling als het een citaat uit het Nieuwe Testament betreft. </p> \n<p>De hele Bijbel is een prachtig boek en het is mijn gebed dat jij deze indruk steeds meer zult krijgen. </p> <p>Ik wens je Gods zegen toe!</p> <p>Ger de Koning<br/> Middelburg, Nederland, februari 2021</p> <h3>&copy; Copyright</h3> <p>&copy; 2021 Auteur G. de Koning</p> <p>Niets uit de uitgaven mag - anders dan voor eigen gebruik - worden verveelvoudigd en/of openbaar gemaakt worden d.m.v. druk, fotokopie, microfilm of op welke andere wijze ook zonder de voorafgaande schriftelijke toestemming van 'Uitgeverij Daniël', Zwolle, Nederland, of de auteur.</p>",
+      "des": "Kingcomments. Estudos Bíblicos e Temas. Autor: Ger de Koning.",
+      "inf": "\r\n<h3>Introdução</h3>\r\n<p>O objetivo deste comentário é incentivar as pessoas a lerem a Bíblia. O comentário foi originalmente publicado no site www.kingcomments.com. Há comentários disponíveis para todos os livros da Bíblia. Esses comentários têm como finalidade auxiliar no estudo pessoal das Escrituras. As citações bíblicas reproduzidas integralmente nos comentários são provenientes da Herziene Statenvertaling (Versão Revisada dos Estados), quando se referem ao Antigo Testamento, e da tradução TELOS, quando se referem ao Novo Testamento.</p>\r\n\r\n<p>A Bíblia inteira é um livro maravilhoso, e minha oração é que você tenha essa percepção cada vez mais profundamente.</p>\r\n\r\n<p>Desejo que Deus o abençoe!</p>\r\n\r\n<p>Ger de Koning<br/>Middelburg, Países Baixos, fevereiro de 2021</p>\r\n\r\n<h3>&copy; Direitos autorais</h3>\r\n<p>&copy; 2021 Autor: G. de Koning</p>\r\n\r\n<p>Nenhuma parte das publicações poderá ser reproduzida e/ou divulgada, exceto para uso pessoal, por meio de impressão, fotocópia, microfilme ou qualquer outro meio, sem a autorização prévia e por escrito da Editora Daniël, localizada em Zwolle, Países Baixos, ou do autor.</p>\r\n",
       "fil": "KC-pt.commentaries",
-      "upd": "2026-09-25",
-      "cmt": "(2026-09-25) Published",
+      "upd": "2026-11-30",
+      "cmt": "(2026-11-30) Updated\n(2026-09-25) Published",
       "url": [
         "{cdn}KC-pt.commentaries",
         "{cdn2}KC-pt.commentaries",
@@ -69186,7 +69186,7 @@
         "{1gb}KC-pt.commentaries",
         "{p4}KC-pt.commentaries"
       ],
-      "siz": "2.6M"
+      "siz": "7.9M"
     },
     {
       "abr": "BWMA'18",
@@ -76098,8 +76098,8 @@
       "des": "Библия Юбилейная с номерами Стронга",
       "inf": "<h2>Библия</h2> <h3>Юбилейное издание</h3> (исправленный синодальный перевод)\n<p/>модуль c лексиконом Стронга.\n<p/>Издательство «Свет на Востоке», 2008",
       "fil": "JBL+",
-      "upd": "2026-03-16",
-      "cmt": "(2026-03-16) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `13`\nVerse: `11`\n\n```\nИ когда введет<S>935</S> тебя Господь,<S>3068</S>, в землю<S>776</S> ханаанскую,<S>3669</S> как Он клялся<S>7650</S> тебе и отцам<S>1</S> твоим, и даст<S>5414</S> ее тебе,\n```\n->\n```\nИ когда введет<S>935</S> тебя Господь,<S>3068</S> <i>Бог твой</i>, в землю<S>776</S> ханаанскую,<S>3669</S> как Он клялся<S>7650</S> тебе и отцам<S>1</S> твоим, и даст<S>5414</S> ее тебе,\n```\n(2026-03-16) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `7`\nVerse: `7`\n\n```\n„ Но<S>3588</S> Я,<S>1473</S> – сказал<S>2036</S><S>3588</S> Бог,<S>2316</S> – произведу суд<S>2919</S> над тем народом,<S>1484</S> у которого<S>3739</S><S>1437</S> они будут в порабощении;<S>1398</S> и<S>2532</S> после<S>3326</S> того<S>5023</S> они выйдут<S>1831</S> и<S>2532</S> будут служить<S>3000</S> Мне<S>3427</S> на<S>1722</S><S>3588</S> этом<S>5129</S> месте“.<S>5117</S> \n```\n->\n```\n„Но<S>3588</S> Я,<S>1473</S> – сказал<S>2036</S><S>3588</S> Бог,<S>2316</S> – произведу суд<S>2919</S> над тем народом,<S>1484</S> у которого<S>3739</S><S>1437</S> они будут в порабощении;<S>1398</S> и<S>2532</S> после<S>3326</S> того<S>5023</S> они выйдут<S>1831</S> и<S>2532</S> будут служить<S>3000</S> Мне<S>3427</S> на<S>1722</S><S>3588</S> этом<S>5129</S> месте“.<S>5117</S> \n```\n(2026-03-16) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `7`\nVerse: `3`\n\n```\nи<S>2532</S> сказал<S>2036</S><S>4314</S> ему:<S>846</S> „«Выйди<S>1831</S> из<S>1537</S><S>3588</S> земли<S>1093</S> твоей,<S>4675</S> и<S>2532</S> из<S>1537</S><S>3588</S> родства<S>4772</S> твоего,<S>4675</S> и из дома отца твоего и<S>2532</S> пойди<S>1204</S> в<S>1519</S> землю,<S>1093</S> которую<S>3739</S><S>302</S> покажу<S>1166</S> тебе“.<S>4671</S> \n```\n->\n```\nи<S>2532</S> сказал<S>2036</S><S>4314</S> ему:<S>846</S> „Выйди<S>1831</S> из<S>1537</S><S>3588</S> земли<S>1093</S> твоей,<S>4675</S> и<S>2532</S> из<S>1537</S><S>3588</S> родства<S>4772</S> твоего,<S>4675</S> и из дома отца твоего и<S>2532</S> пойди<S>1204</S> в<S>1519</S> землю,<S>1093</S> которую<S>3739</S><S>302</S> покажу<S>1166</S> тебе“.<S>4671</S> \n```\n(2026-03-14) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `13`\nVerse: `5`\n\n```\nИ когда введет<S>935</S> тебя Господь,<S>3068</S>, в землю<S>776</S> хананеев,<S>3669</S> и хеттов,<S>2850</S> и аморреев,<S>567</S> и евеев,<S>2340</S> и иевусеев,<S>2983</S> <i>гергесеев и ферезеев</i>, о которой клялся<S>7650</S> Он отцам<S>1</S> твоим, что даст<S>5414</S> тебе землю,<S>776</S> где течет<S>2100</S> молоко<S>2461</S> и мед,<S>1706</S> то совершай<S>5647</S> это служение<S>5656</S> в этом месяце.<S>2320</S> \n```\n->\n```\nИ когда введет<S>935</S> тебя Господь<S>3068</S>, в землю<S>776</S> хананеев,<S>3669</S> и хеттов,<S>2850</S> и аморреев,<S>567</S> и евеев,<S>2340</S> и иевусеев,<S>2983</S> <i>гергесеев и ферезеев</i>, о которой клялся<S>7650</S> Он отцам<S>1</S> твоим, что даст<S>5414</S> тебе землю,<S>776</S> где течет<S>2100</S> молоко<S>2461</S> и мед,<S>1706</S> то совершай<S>5647</S> это служение<S>5656</S> в этом месяце.<S>2320</S> \n```\n(2026-03-14) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `6`\nVerse: `1`\n\n```\nВ<S>1722</S><S>1161</S><S>3588</S> эти<S>5025</S> дни,<S>2250</S> когда умножились<S>4129</S><S>3588</S> ученики,<S>3101</S> произошел<S>1096</S><S>3588</S> у эллинистов<S>1675</S> ропот<S>1112</S> на<S>4314</S><S>3588</S> евреев<S>1445</S> из-затого, что<S>3754</S><S>3588</S> вдовицы<S>5503</S> их<S>846</S> пренебрегаемы<S>3865</S> были в<S>1722</S><S>3588</S> ежедневном<S>2522</S><S>3588</S> обслуживании.<S>1248</S> \n```\n->\n```\nВ<S>1722</S><S>1161</S><S>3588</S> эти<S>5025</S> дни,<S>2250</S> когда умножились<S>4129</S><S>3588</S> ученики,<S>3101</S> произошел<S>1096</S><S>3588</S> у эллинистов<S>1675</S> ропот<S>1112</S> на<S>4314</S><S>3588</S> евреев<S>1445</S> из-за того, что<S>3754</S><S>3588</S> вдовицы<S>5503</S> их<S>846</S> пренебрегаемы<S>3865</S> были в<S>1722</S><S>3588</S> ежедневном<S>2522</S><S>3588</S> обслуживании.<S>1248</S> \n```\n(2026-03-13) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `5`\nVerse: `29`\n\n```\n<S>3588</S> Петр<S>4074</S> же<S>1161</S> и<S>3588</S> апостолы<S>652</S> в ответ<S>611</S> сказали: <pb/><e>«<S>2036</S> Должно<S>1163</S> повиноваться<S>3980</S> больше<S>3123</S> Богу,<S>2316</S> нежели<S>2228</S> людям.</e><S>444</S> \n```\n->\n```\n<S>3588</S> Петр<S>4074</S> же<S>1161</S> и<S>3588</S> апостолы<S>652</S> в ответ<S>611</S> сказали: <pb/><e>«<S>2036</S>Должно<S>1163</S> повиноваться<S>3980</S> больше<S>3123</S> Богу,<S>2316</S> нежели<S>2228</S> людям.</e><S>444</S> \n```\n(2026-03-12) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `10`\nVerse: `24`\n\n```\nФараон<S>6547</S> призвал<S>7121</S> Моисея<S>4872</S> <i>и Аарона</i>и сказал:<S>559</S><pb/>«Пойдите,<S>3212</S> совершите<S>5647</S> служение<S>5647</S> Господу,<S>3068</S> <i>Богу вашему</i>, пусть только останется<S>3322</S> мелкий<S>6629</S> и крупный<S>1241</S> скот<S>1241</S> ваш, а дети<S>2945</S> ваши пусть идут<S>3212</S> с вами».<pb/>\n```\n->\n```\nФараон<S>6547</S> призвал<S>7121</S> Моисея<S>4872</S> <i>и Аарона</i> и сказал:<S>559</S><pb/>«Пойдите,<S>3212</S> совершите<S>5647</S> служение<S>5647</S> Господу,<S>3068</S> <i>Богу вашему</i>, пусть только останется<S>3322</S> мелкий<S>6629</S> и крупный<S>1241</S> скот<S>1241</S> ваш, а дети<S>2945</S> ваши пусть идут<S>3212</S> с вами».<pb/>\n```\n(2026-03-12) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `4`\nVerse: `36`\n\n```\nТак,<S>1161</S> Иосия,<S>2500</S> прозванный<S>1941</S><S>5259</S><S>3588</S> апостолами<S>652</S> Варнавой,<S>921</S> что<S>3739</S><S>2076</S> значит «<S>3177</S> сын<S>5207</S> утешения»,<S>3874</S> левит,<S>3019</S> родом<S>1085</S> киприот,<S>2953</S> \n```\n->\n```\nТак,<S>1161</S> Иосия,<S>2500</S> прозванный<S>1941</S><S>5259</S><S>3588</S> апостолами<S>652</S> Варнавой,<S>921</S> что<S>3739</S><S>2076</S> значит «<S>3177</S>сын<S>5207</S> утешения»,<S>3874</S> левит,<S>3019</S> родом<S>1085</S> киприот,<S>2953</S> \n```\n(2026-03-10) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `3`\nVerse: `22`\n\n```\nМоисей<S>3475</S><S>3303</S><S>1063</S><S>4314</S><S>3588</S> сказал<S>2036</S> отцам:<S>3962</S><S>3754</S> „«Господь,<S>2962</S><S>3588</S> Бог<S>2316</S> ваш,<S>5216</S> воздвигнет<S>450</S> вам<S>5213</S> из<S>1537</S><S>3588</S> братьев<S>80</S> ваших<S>5216</S> Пророка,<S>4396</S> как<S>5613</S> меня;<S>1691</S> слушайтесь<S>191</S> Его<S>846</S> во<S>2596</S> всем,<S>3956</S> что<S>3745</S> Он ни<S>302</S> будет говорить<S>2980</S> вам;<S>4314</S><S>5209</S> \n```\n->\n```\nМоисей<S>3475</S><S>3303</S><S>1063</S><S>4314</S><S>3588</S> сказал<S>2036</S> отцам:<S>3962</S><S>3754</S> „Господь,<S>2962</S><S>3588</S> Бог<S>2316</S> ваш,<S>5216</S> воздвигнет<S>450</S> вам<S>5213</S> из<S>1537</S><S>3588</S> братьев<S>80</S> ваших<S>5216</S> Пророка,<S>4396</S> как<S>5613</S> меня;<S>1691</S> слушайтесь<S>191</S> Его<S>846</S> во<S>2596</S> всем,<S>3956</S> что<S>3745</S> Он ни<S>302</S> будет говорить<S>2980</S> вам;<S>4314</S><S>5209</S> \n```\n(2026-03-10) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `7`\nVerse: `17`\n\n```\nТак говорит<S>559</S> Господь:<S>3068</S> \"Из этого узнаешь,<S>3045</S> что Я Господь \".<S>3068</S> Вот этим посохом,<S>4294</S> который в руке<S>3027</S> моей, я ударю<S>5221</S> по воде,<S>4325</S> которая в реке,<S>2975</S> и она превратится<S>2015</S> в кровь;<S>1818</S> \n```\n->\n```\nТак говорит<S>559</S> Господь:<S>3068</S> \"Из этого узнаешь,<S>3045</S> что Я Господь\".<S>3068</S> Вот этим посохом,<S>4294</S> который в руке<S>3027</S> моей, я ударю<S>5221</S> по воде,<S>4325</S> которая в реке,<S>2975</S> и она превратится<S>2015</S> в кровь;<S>1818</S> \n```\n(2026-03-10) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `7`\nVerse: `16`\n\n```\nи скажи<S>559</S> ему: „Господь,<S>3068</S> Бог<S>430</S> евреев,<S>5680</S> послал<S>7971</S> меня сказать<S>559</S> тебе: \" Отпусти<S>7971</S> народ<S>5971</S> Мой, чтобы он совершил<S>5647</S> Мне служение<S>5647</S> в пустыне \".<S>4057</S> Но вот, ты доселе<S>3541</S> не послушался“.<S>8085</S> \n```\n->\n```\nи скажи<S>559</S> ему: „Господь,<S>3068</S> Бог<S>430</S> евреев,<S>5680</S> послал<S>7971</S> меня сказать<S>559</S> тебе: \"Отпусти<S>7971</S> народ<S>5971</S> Мой, чтобы он совершил<S>5647</S> Мне служение<S>5647</S> в пустыне\".<S>4057</S> Но вот, ты доселе<S>3541</S> не послушался“.<S>8085</S> \n```\n(2026-03-10) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `2`\nVerse: `38`\n\n```\nПетр<S>4074</S> же<S>1161</S> сказал<S>5346</S><S>4314</S> им: <pb/><e>«<S>846</S> Покайтесь,<S>3340</S> и<S>2532</S> да крестится<S>907</S> каждый<S>1538</S> из вас<S>5216</S> во<S>1909</S><S>3588</S> имя<S>3686</S> Иисуса<S>2424</S> Христа<S>5547</S> для<S>1519</S> прощения<S>859</S> грехов<S>266</S> – и<S>2532</S> получите<S>2983</S><S>3588</S> дар<S>1431</S><S>3588</S> Святого<S>40</S> Духа.</e><S>1431</S> \n```\n->\n```\nПетр<S>4074</S> же<S>1161</S> сказал<S>5346</S><S>4314</S> им: <pb/><e>«<S>846</S>Покайтесь,<S>3340</S> и<S>2532</S> да крестится<S>907</S> каждый<S>1538</S> из вас<S>5216</S> во<S>1909</S><S>3588</S> имя<S>3686</S> Иисуса<S>2424</S> Христа<S>5547</S> для<S>1519</S> прощения<S>859</S> грехов<S>266</S> – и<S>2532</S> получите<S>2983</S><S>3588</S> дар<S>1431</S><S>3588</S> Святого<S>40</S> Духа.</e><S>1431</S> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `5`\nVerse: `13`\n\n```\nПриставники<S>5065</S> же понуждали<S>213</S> <i>их</i>,говоря:<S>559</S><pb/>«Выполняйте<S>3615</S> <i>установленную</i> работу<S>4639</S><S>1697</S> свою каждый<S>3117</S> день,<S>3117</S> как и тогда, когда была<S>1961</S> [у вас] солома».<S>8401</S><pb/> \n```\n->\n```\nПриставники<S>5065</S> же понуждали<S>213</S> <i>их</i>, говоря:<S>559</S><pb/>«Выполняйте<S>3615</S> <i>установленную</i> работу<S>4639</S><S>1697</S> свою каждый<S>3117</S> день,<S>3117</S> как и тогда, когда была<S>1961</S> [у вас] солома».<S>8401</S><pb/> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `5`\nVerse: `2`\n\n```\nНо фараон<S>6547</S> сказал:<S>559</S><pb/>«Кто такой Господь,<S>3068</S> чтоб я послушался<S>8085</S> голоса<S>6963</S> Его [и] отпустил<S>7971</S> <i>сынов</i>Израилевых?<S>3478</S> Я не знаю<S>3045</S> Господа<S>3068</S> и Израиля<S>3478</S> не отпущу».<S>7971</S><pb/> \n```\n->\n```\nНо фараон<S>6547</S> сказал:<S>559</S><pb/>«Кто такой Господь,<S>3068</S> чтоб я послушался<S>8085</S> голоса<S>6963</S> Его [и] отпустил<S>7971</S> <i>сынов</i> Израилевых?<S>3478</S> Я не знаю<S>3045</S> Господа<S>3068</S> и Израиля<S>3478</S> не отпущу».<S>7971</S><pb/> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `4`\nVerse: `18`\n\n```\nИ пошел<S>3212</S> Моисей,<S>4872</S> и возвратился<S>7725</S> к Иофору,<S>3500</S> тестю<S>2859</S> своему, и сказал<S>559</S> ему: <pb/>«Пойду<S>3212</S> я, и возвращусь<S>7725</S> к братьям<S>251</S> моим, которые в Египте,<S>4714</S> и посмотрю,<S>7200</S> живы<S>2416</S> ли еще<S>5750</S> они?»<pb/> И<S>559</S> Иофор<S>3503</S> Иофор Моисею:<S>4872</S> <pb/>«Иди<S>3212</S> с миром».<S>7965</S> <pb/> <i>Спустя много времени умер царь египетский</i>.\n```\n->\n```\nИ пошел<S>3212</S> Моисей,<S>4872</S> и возвратился<S>7725</S> к Иофору,<S>3500</S> тестю<S>2859</S> своему, и сказал<S>559</S> ему: <pb/>«Пойду<S>3212</S> я, и возвращусь<S>7725</S> к братьям<S>251</S> моим, которые в Египте,<S>4714</S> и посмотрю,<S>7200</S> живы<S>2416</S> ли еще<S>5750</S> они?»<pb/> И<S>559</S> сказал Иофор<S>3503</S> Моисею:<S>4872</S> <pb/>«Иди<S>3212</S> с миром».<S>7965</S> <pb/> <i>Спустя много времени умер царь египетский</i>.\n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `4`\nVerse: `14`\n\n```\nИ возгорелся<S>2734</S> гнев<S>639</S> Господен<S>3068</S> на Моисея,<S>4872</S> и Он сказал:<S>559</S><pb/>«Разве нет у тебя брата<S>251</S> Аарона,<S>175</S> левита?<S>3881</S> Я знаю,<S>3045</S> что он может<S>1696</S>говорить<S>1696</S> <i>вместо тебя</i>, и вот, он выйдет<S>3318</S> навстречу<S>7125</S> тебе, и, увидев<S>7200</S> тебя, возрадуется<S>8055</S> в сердце<S>3820</S> своем.\n```\n->\n```\nИ возгорелся<S>2734</S> гнев<S>639</S> Господен<S>3068</S> на Моисея,<S>4872</S> и Он сказал:<S>559</S><pb/>«Разве нет у тебя брата<S>251</S> Аарона,<S>175</S> левита?<S>3881</S> Я знаю,<S>3045</S> что он может<S>1696</S> говорить<S>1696</S> <i>вместо тебя</i>, и вот, он выйдет<S>3318</S> навстречу<S>7125</S> тебе, и, увидев<S>7200</S> тебя, возрадуется<S>8055</S> в сердце<S>3820</S> своем.\n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `1`\nVerse: `16`\n\n```\n( было<S>2258</S> же<S>5037</S> собрание<S>1909</S> человек<S>3793</S><S>3686</S><S>3588</S><S>846</S> около<S>5613</S> ста<S>1540</S> двадцати ):<S>1501</S><pb/>«Мужи<S>435</S> братья!<S>80</S> Надлежало<S>1163</S> исполниться<S>4137</S><S>3588</S> тому,<S>5026</S> что<S>3739</S> в Писании<S>1124</S> предрек<S>4277</S><S>3588</S> Дух<S>4151</S><S>3588</S> Святой<S>40</S><S>1223</S> устами<S>4750</S> Давида<S>1138</S> об<S>4012</S> Иуде,<S>2455</S> бывшем<S>1096</S> вожде<S>3595</S> тех, которые<S>3588</S> взяли<S>4815</S><S>3588</S> Иисуса.<S>2424</S> \n```\n->\n```\n(было<S>2258</S> же<S>5037</S> собрание<S>1909</S> человек<S>3793</S><S>3686</S><S>3588</S><S>846</S> около<S>5613</S> ста<S>1540</S> двадцати):<S>1501</S><pb/>«Мужи<S>435</S> братья!<S>80</S> Надлежало<S>1163</S> исполниться<S>4137</S><S>3588</S> тому,<S>5026</S> что<S>3739</S> в Писании<S>1124</S> предрек<S>4277</S><S>3588</S> Дух<S>4151</S><S>3588</S> Святой<S>40</S><S>1223</S> устами<S>4750</S> Давида<S>1138</S> об<S>4012</S> Иуде,<S>2455</S> бывшем<S>1096</S> вожде<S>3595</S> тех, которые<S>3588</S> взяли<S>4815</S><S>3588</S> Иисуса.<S>2424</S> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `28`\nVerse: `18`\n\n```\nИ,<S>2532</S> приблизившись,<S>4334</S><S>3588</S> Иисус<S>2424</S> сказал<S>2980</S> им: <pb/><J><e>«<S>846</S><S>3004</S> Дана<S>1325</S> Мне<S>3427</S> всякая<S>3956</S> власть<S>1849</S> на<S>1722</S> небе<S>3772</S> и<S>2532</S> на<S>1909</S> земле.</e></J><S>1093</S> \n```\n->\n```\nИ,<S>2532</S> приблизившись,<S>4334</S><S>3588</S> Иисус<S>2424</S> сказал<S>2980</S> им: <pb/><J><e>«<S>846</S><S>3004</S>Дана<S>1325</S> Мне<S>3427</S> всякая<S>3956</S> власть<S>1849</S> на<S>1722</S> небе<S>3772</S> и<S>2532</S> на<S>1909</S> земле.</e></J><S>1093</S> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `63`\n\n```\nи говорили:<S>3004</S><pb/>«Господин!<S>2962</S> Мы вспомнили,<S>3403</S> что<S>3754</S><S>3588</S> обманщик<S>4108</S> тот,<S>1565</S> еще<S>2089</S> будучи в живых,<S>2198</S> сказал: <J>„<S>2036</S> После<S>3326</S> трех<S>5140</S> дней<S>2250</S> воскресну“.</J><S>1453</S> \n```\n->\n```\nи говорили:<S>3004</S><pb/>«Господин!<S>2962</S> Мы вспомнили,<S>3403</S> что<S>3754</S><S>3588</S> обманщик<S>4108</S> тот,<S>1565</S> еще<S>2089</S> будучи в живых,<S>2198</S> сказал: <J>„<S>2036</S>После<S>3326</S> трех<S>5140</S> дней<S>2250</S> воскресну“.</J><S>1453</S> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `54`\n\n```\n<S>3588</S> Сотник<S>1543</S> же<S>1161</S> и<S>2532</S> те, которые<S>3588</S> с<S>3326</S> ним<S>846</S> стерегли<S>5083</S><S>3588</S> Иисуса,<S>2424</S> видя<S>1492</S><S>3588</S> землетрясение<S>4578</S> и<S>2532</S> все<S>3588</S> происшедшее,<S>1096</S> устрашились<S>5399</S> весьма<S>4970</S> и говорили: <pb/><e>«<S>3004</S> Воистину<S>230</S> Он<S>3778</S> был<S>2258</S> Сын<S>5207</S> Божий».</e><S>2316</S><pb/> \n```\n->\n```\n<S>3588</S> Сотник<S>1543</S> же<S>1161</S> и<S>2532</S> те, которые<S>3588</S> с<S>3326</S> ним<S>846</S> стерегли<S>5083</S><S>3588</S> Иисуса,<S>2424</S> видя<S>1492</S><S>3588</S> землетрясение<S>4578</S> и<S>2532</S> все<S>3588</S> происшедшее,<S>1096</S> устрашились<S>5399</S> весьма<S>4970</S> и говорили: <pb/><e>«<S>3004</S>Воистину<S>230</S> Он<S>3778</S> был<S>2258</S> Сын<S>5207</S> Божий».</e><S>2316</S><pb/> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `46`\n\n```\nа<S>1161</S> около<S>4012</S><S>3588</S> девятого<S>1766</S> часа<S>5610</S> возопил<S>310</S><S>3588</S> Иисус<S>2424</S> громким<S>3173</S> голосом:<S>5456</S><S>3004</S><pb/><J>«Или,<S>2241</S> Или!<S>2241</S> Лама<S>2982</S> савахфани?»</J><pb/><S>4518</S> – то<S>5124</S> есть: <pb/><J><e>«<S>2076</S> Боже<S>2316</S> Мой,<S>3450</S> Боже<S>2316</S> Мой!<S>3450</S> Для чего<S>2444</S> Ты Меня<S>3165</S> оставил?»<pb/></e></J><S>1459</S> \n```\n->\n```\nа<S>1161</S> около<S>4012</S><S>3588</S> девятого<S>1766</S> часа<S>5610</S> возопил<S>310</S><S>3588</S> Иисус<S>2424</S> громким<S>3173</S> голосом:<S>5456</S><S>3004</S><pb/><J>«Или,<S>2241</S> Или!<S>2241</S> Лама<S>2982</S> савахфани?»</J><pb/><S>4518</S> – то<S>5124</S> есть: <pb/><J><e>«<S>2076</S>Боже<S>2316</S> Мой,<S>3450</S> Боже<S>2316</S> Мой!<S>3450</S> Для чего<S>2444</S> Ты Меня<S>3165</S> оставил?»<pb/></e></J><S>1459</S> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `2`\nVerse: `6`\n\n```\nОткрыла<S>6605</S> и увидела<S>7200</S> младенца,;<S>3206</S> и вот дитя<S>5288</S> плачет<S>1058</S> <i>в корзинке</i>; и сжалилась<S>2550</S> над ним <i>дочь фараона</i>, и сказала:<S>559</S><pb/>«Это из еврейских<S>5680</S> детей».<S>3206</S><pb/> \n```\n->\n```\nОткрыла<S>6605</S> и увидела<S>7200</S> младенца,<S>3206</S> и вот дитя<S>5288</S> плачет<S>1058</S> <i>в корзинке</i>; и сжалилась<S>2550</S> над ним <i>дочь фараона</i>, и сказала:<S>559</S><pb/>«Это из еврейских<S>5680</S> детей».<S>3206</S><pb/> \n```\n(2026-03-04) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `50`\nVerse: `17`\n\n```\n„ Так скажите<S>559</S> Иосифу:<S>3130</S> \"Прости<S>5375</S> братьям<S>251</S> твоим вину<S>6588</S> и грех<S>2403</S> их, так как они сделали<S>1580</S> тебе зло \".<S>7451</S> И ныне прости<S>5375</S> вину<S>6588</S> рабов<S>5650</S> Бога<S>430</S> отца<S>1</S> твоего“».<pb/> Иосиф<S>3130</S> плакал,<S>1058</S> когда ему говорили<S>1696</S> это.\n```\n->\n```\n„Так скажите<S>559</S> Иосифу:<S>3130</S> \"Прости<S>5375</S> братьям<S>251</S> твоим вину<S>6588</S> и грех<S>2403</S> их, так как они сделали<S>1580</S> тебе зло\".<S>7451</S> И ныне прости<S>5375</S> вину<S>6588</S> рабов<S>5650</S> Бога<S>430</S> отца<S>1</S> твоего“».<pb/> Иосиф<S>3130</S> плакал,<S>1058</S> когда ему говорили<S>1696</S> это.\n```\n(2026-03-03) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `64`\n\n```\n<S>3588</S> <e> Иисус<S>2424</S> говорит<S>3004</S> ему:</e> <pb/><J><e>«<S>846</S> Ты<S>4771</S> сказал;<S>2036</S> даже<S>4133</S> говорю<S>3004</S> вам: отныне<S>5213</S><S>575</S><S>737</S> узрите<S>3700</S><S>3588</S> Сына<S>5207</S><S>3588</S> Человеческого,<S>444</S> сидящего<S>2521</S> одесную<S>1537</S><S>1188</S><S>3588</S> Силы<S>1411</S> и<S>2532</S> грядущего<S>2064</S> на<S>1909</S><S>3588</S> облаках<S>3507</S><S>3588</S> небесных».</e></J><S>3772</S><pb/> \n```\n->\n```\n<S>3588</S> <e> Иисус<S>2424</S> говорит<S>3004</S> ему:</e> <pb/><J><e>«<S>846</S>Ты<S>4771</S> сказал;<S>2036</S> даже<S>4133</S> говорю<S>3004</S> вам: отныне<S>5213</S><S>575</S><S>737</S> узрите<S>3700</S><S>3588</S> Сына<S>5207</S><S>3588</S> Человеческого,<S>444</S> сидящего<S>2521</S> одесную<S>1537</S><S>1188</S><S>3588</S> Силы<S>1411</S> и<S>2532</S> грядущего<S>2064</S> на<S>1909</S><S>3588</S> облаках<S>3507</S><S>3588</S> небесных».</e></J><S>3772</S><pb/> \n```\n(2026-03-03) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `63`\n\n```\n<S>3588</S> Иисус<S>2424</S> молчал.<S>4623</S> И<S>2532</S><S>611</S><S>3588</S> первосвященник<S>749</S> сказал<S>2036</S> Ему: <pb/><e>«<S>846</S> Заклинаю<S>1844</S> Тебя<S>4571</S><S>2596</S><S>3588</S> Богом<S>2316</S><S>3588</S> живым,<S>2198</S><S>2443</S> скажи<S>2036</S> нам:<S>2254</S> Ты<S>4771</S> ли<S>1487</S><S>1488</S><S>3588</S> Христос,<S>5547</S> Сын<S>5207</S><S>3588</S> Божий?»<pb/></e><S>2316</S> \n```\n->\n```\n<S>3588</S> Иисус<S>2424</S> молчал.<S>4623</S> И<S>2532</S><S>611</S><S>3588</S> первосвященник<S>749</S> сказал<S>2036</S> Ему: <pb/><e>«<S>846</S>Заклинаю<S>1844</S> Тебя<S>4571</S><S>2596</S><S>3588</S> Богом<S>2316</S><S>3588</S> живым,<S>2198</S><S>2443</S> скажи<S>2036</S> нам:<S>2254</S> Ты<S>4771</S> ли<S>1487</S><S>1488</S><S>3588</S> Христос,<S>5547</S> Сын<S>5207</S><S>3588</S> Божий?»<pb/></e><S>2316</S> \n```\n(2026-03-02) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `26`\n\n```\n<e> И<S>1161</S> когда они<S>846</S> ели,<S>2068</S> Иисус<S>2424</S> взял<S>2983</S><S>3588</S> хлеб,<S>740</S> и,<S>2532</S> благословив,<S>2127</S> преломил,<S>2806</S> и,<S>2532</S> раздавая<S>1325</S><S>3588</S> ученикам,<S>3101</S><S>2532</S> сказал:</e> <pb/><J><e>«<S>2036</S> Примите,<S>2983</S> ешьте;<S>5315</S> это<S>5124</S><S>2076</S><S>3588</S> тело<S>4983</S> Мое».</e></J><S>3450</S><pb/> \n```\n->\n```\n<e> И<S>1161</S> когда они<S>846</S> ели,<S>2068</S> Иисус<S>2424</S> взял<S>2983</S><S>3588</S> хлеб,<S>740</S> и,<S>2532</S> благословив,<S>2127</S> преломил,<S>2806</S> и,<S>2532</S> раздавая<S>1325</S><S>3588</S> ученикам,<S>3101</S><S>2532</S> сказал:</e> <pb/><J><e>«<S>2036</S>Примите,<S>2983</S> ешьте;<S>5315</S> это<S>5124</S><S>2076</S><S>3588</S> тело<S>4983</S> Мое».</e></J><S>3450</S><pb/> \n```\n(2026-03-02) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `46`\nVerse: `5`\n\n```\nИаков<S>3290</S> отправился<S>6965</S> из Вирсавии.;<S>884</S> И повезли<S>5375</S> сыновья<S>1121</S> Израиля<S>3478</S> Иакова,<S>3290</S> отца<S>1</S> своего, и детей<S>2945</S> своих, и жен<S>802</S> своих на колесницах,<S>5699</S> которые послал<S>7971</S> фараон,<S>6547</S> чтобы привезти<S>5375</S> его.\n```\n->\n```\nИаков<S>3290</S> отправился<S>6965</S> из Вирсавии.<S>884</S> И повезли<S>5375</S> сыновья<S>1121</S> Израиля<S>3478</S> Иакова,<S>3290</S> отца<S>1</S> своего, и детей<S>2945</S> своих, и жен<S>802</S> своих на колесницах,<S>5699</S> которые послал<S>7971</S> фараон,<S>6547</S> чтобы привезти<S>5375</S> его.\n```\n(2026-03-02) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `47`\nVerse: `18`\n\n```\nИ прошел<S>8552</S> этот год,;<S>8141</S> и пришли<S>935</S> к нему на другой<S>8145</S> год<S>8141</S> и сказали<S>559</S> ему: <pb/>«Не скроем<S>3582</S> от господина<S>113</S> нашего, что серебро<S>3701</S> истощилось<S>8552</S> и стада<S>4735</S> скота<S>929</S> нашего у<S>413</S> господина<S>113</S> нашего; ничего не осталось<S>7604</S> у нас пред<S>3942</S> господином<S>113</S> нашим, кроме тел<S>1472</S> наших и земель<S>127</S> наших.\n```\n->\n```\nИ прошел<S>8552</S> этот год,<S>8141</S> и пришли<S>935</S> к нему на другой<S>8145</S> год<S>8141</S> и сказали<S>559</S> ему: <pb/>«Не скроем<S>3582</S> от господина<S>113</S> нашего, что серебро<S>3701</S> истощилось<S>8552</S> и стада<S>4735</S> скота<S>929</S> нашего у<S>413</S> господина<S>113</S> нашего; ничего не осталось<S>7604</S> у нас пред<S>3942</S> господином<S>113</S> нашим, кроме тел<S>1472</S> наших и земель<S>127</S> наших.\n```\n(2026-02-21) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `40`\nVerse: `10`\n\n```\nНа лозе<S>1612</S> три<S>7969</S> ветви,;<S>8299</S> она развилась,<S>6524</S> показался<S>5927</S> на ней цвет,<S>5322</S> выросли и созрели<S>1310</S> на ней<S>811</S> ягоды;<S>6025</S> \n```\n->\n```\nНа лозе<S>1612</S> три<S>7969</S> ветви,<S>8299</S> она развилась,<S>6524</S> показался<S>5927</S> на ней цвет,<S>5322</S> выросли и созрели<S>1310</S> на ней<S>811</S> ягоды;<S>6025</S> \n```\n\n(2026-02-19) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `22`\nVerse: `37`\n\n```\n<S>3588</S> Иисус<S>2424</S> сказал<S>2036</S> ему: <pb/><J><e>«<S>846</S> «Возлюби<S>25</S> Господа,<S>2962</S><S>3588</S> Бога<S>2316</S> твоего,<S>4675</S><S>1722</S> всем<S>3650</S><S>3588</S> сердцем<S>2588</S> твоим,<S>4675</S> и<S>2532</S><S>1722</S> всей<S>3650</S><S>3588</S> душой<S>5590</S> твоей,<S>4675</S> и<S>2532</S><S>1722</S> всем<S>3650</S><S>3588</S> разумением<S>1271</S> твоим.</e></J><S>4675</S> \n```\n->\n```\n<S>3588</S> Иисус<S>2424</S> сказал<S>2036</S> ему: <pb/><J><e><S>846</S> «Возлюби<S>25</S> Господа,<S>2962</S><S>3588</S> Бога<S>2316</S> твоего,<S>4675</S><S>1722</S> всем<S>3650</S><S>3588</S> сердцем<S>2588</S> твоим,<S>4675</S> и<S>2532</S><S>1722</S> всей<S>3650</S><S>3588</S> душой<S>5590</S> твоей,<S>4675</S> и<S>2532</S><S>1722</S> всем<S>3650</S><S>3588</S> разумением<S>1271</S> твоим.</e></J><S>4675</S> \n```\n\n(2026-02-19) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `22`\nVerse: `24`\n\n```\n<pb/>«Учитель!<S>1320</S> Моисей<S>3475</S> сказал:<S>2036</S> „«Если<S>1437</S> кто<S>5100</S> умрет,<S>599</S> не<S>3361</S> имея<S>2192</S> детей,<S>5043</S> то брат<S>80</S> его<S>846</S> пусть возьмет за себя<S>1918</S><S>3588</S> жену<S>1135</S> его<S>846</S> и<S>2532</S> восстановит<S>450</S> семя<S>4690</S><S>3588</S> брату<S>80</S> своему“.<S>846</S> \n```\n->\n```\n<pb/>«Учитель!<S>1320</S> Моисей<S>3475</S> сказал:<S>2036</S> „Если<S>1437</S> кто<S>5100</S> умрет,<S>599</S> не<S>3361</S> имея<S>2192</S> детей,<S>5043</S> то брат<S>80</S> его<S>846</S> пусть возьмет за себя<S>1918</S><S>3588</S> жену<S>1135</S> его<S>846</S> и<S>2532</S> восстановит<S>450</S> семя<S>4690</S><S>3588</S> брату<S>80</S> своему“.<S>846</S> \n```\n\n(2026-02-19) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `22`\nVerse: `32`\n\n```\n<J>„ Я<S>1473</S><S>1510</S><S>3588</S> Бог<S>2316</S> Авраама,<S>11</S> и<S>3588</S> Бог<S>2316</S> Исаака,<S>2464</S> и<S>3588</S> Бог<S>2316</S> Иакова“? <e><S>2384</S><S>3588</S> Бог<S>2316</S> не<S>3756</S> есть<S>2076</S> Бог<S>2316</S> мертвых,<S>3498</S> но<S>235</S> живых».</e></J><S>2198</S><pb/> \n```\n->\n```\n<J>„Я<S>1473</S><S>1510</S><S>3588</S> Бог<S>2316</S> Авраама,<S>11</S> и<S>3588</S> Бог<S>2316</S> Исаака,<S>2464</S> и<S>3588</S> Бог<S>2316</S> Иакова“? <e><S>2384</S><S>3588</S> Бог<S>2316</S> не<S>3756</S> есть<S>2076</S> Бог<S>2316</S> мертвых,<S>3498</S> но<S>235</S> живых».</e></J><S>2198</S><pb/> \n```\n(2026-02-17) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `21`\nVerse: `9`\n\n```\n<S>3588</S> народ<S>3793</S> же,<S>1161</S> шедший<S>4254</S> впереди и<S>3588</S> сопровождавший<S>190</S> <i>Его</i>, восклицал: <pb/><e>«<S>2896</S><S>3004</S> Осанна<S>5614</S><S>3588</S> <f>1</f> Сыну<S>5207</S> Давидову!<S>1138</S> Благословен<S>2127</S><S>3588</S> Грядущий<S>2064</S> во<S>1722</S> имя<S>3686</S> Господне!<S>2962</S> Осанна<S>5614</S> в<S>1722</S><S>3588</S> вышних!»</e><S>5310</S> \n```\n->\n```\n<S>3588</S> народ<S>3793</S> же,<S>1161</S> шедший<S>4254</S> впереди и<S>3588</S> сопровождавший<S>190</S> <i>Его</i>, восклицал: <pb/><e>«<S>2896</S><S>3004</S>Осанна<S>5614</S><S>3588</S> <f>1</f> Сыну<S>5207</S> Давидову!<S>1138</S> Благословен<S>2127</S><S>3588</S> Грядущий<S>2064</S> во<S>1722</S> имя<S>3686</S> Господне!<S>2962</S> Осанна<S>5614</S> в<S>1722</S><S>3588</S> вышних!»</e><S>5310</S> \n```\n(2026-02-16) User proposed: Module: `JBL+`\nBook: `Псалтирь\n (230)`\nChapter: `2`\nVerse: `1`\n\n```\nПсалом Давида. <br/>. Зачем мятутся<S>7283</S> народы<S>1471</S> и племена<S>3816</S> замышляют<S>1897</S> тщетное?<S>7385</S> \n```\n->\n```\nПсалом Давида. <br/>Зачем мятутся<S>7283</S> народы<S>1471</S> и племена<S>3816</S> замышляют<S>1897</S> тщетное?<S>7385</S> \n```\n(2026-02-15) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `25`\nVerse: `5`\n\n```\nИ отдал<S>5414</S> Авраам<S>85</S> все, что было у него, Исааку,<S>3327</S> <i>сынусвоему</i>, \n```\n->\n```\nИ отдал<S>5414</S> Авраам<S>85</S> все, что было у него, Исааку,<S>3327</S> <i>сыну своему</i>, \n```\n(2026-02-05) User proposed: Module: `JBL+`\nBook: `Бытие (10)`\nChapter: `24`\nVerse: `7`\n\n```\nГосподь,<S>3068</S> Бог<S>559</S> Бог неба<S>8064</S> <i>и Бог земли</i>,<S>430</S> Который взял<S>3947</S> меня из дома<S>1004</S> отца<S>1</S> моего и из земли<S>776</S> рождения<S>4138</S> моего, Который говорил<S>1696</S> мне и Который клялся<S>7650</S> мне, говоря:<S>559</S> <i>„Тебе и</i> потомству<S>2233</S> твоему дам<S>5414</S> дам эту землю“,<S>776</S> – Он пошлет<S>7971</S> ангела<S>4397</S> Своего пред<S>3942</S> тобою, и ты возьмешь<S>3947</S> жену<S>802</S> сыну<S>1121</S> моему <i>Исааку</i> оттуда.\n``` \n-> \n```\nГосподь,<S>3068</S> Бог<S>559</S> неба<S>8064</S> <i>и Бог земли</i>,<S>430</S> Который взял<S>3947</S> меня из дома<S>1004</S> отца<S>1</S> моего и из земли<S>776</S> рождения<S>4138</S> моего, Который говорил<S>1696</S> мне и Который клялся<S>7650</S> мне, говоря:<S>559</S> <i>„Тебе и</i> потомству<S>2233</S> твоему дам<S>5414</S> эту землю“,<S>776</S> – Он пошлет<S>7971</S> ангела<S>4397</S> Своего пред<S>3942</S> тобою, и ты возьмешь<S>3947</S> жену<S>802</S> сыну<S>1121</S> моему <i>Исааку</i> оттуда.\n```\n(2026-01-23) User proposed: Module: `JBL+`\nBook: `От Матфея (470)`\nChapter: `4`\nVerse: `12`\n\n```\nИисус<S>2424</S> же,<S>1161</S><S>3588</S> услышав, Услышав<S>191</S> что<S>3754</S> Иоанн<S>2491</S> отдан<S>3860</S> <i>под стражу</i>, удалился<S>402</S> в<S>1519</S><S>3588</S> Галилею<S>1056</S> \n``` \n-> \n```\nИисус<S>2424</S> же,<S>1161</S><S>3588</S> услышав,<S>191</S> что<S>3754</S> Иоанн<S>2491</S> отдан<S>3860</S> <i>под стражу</i>, удалился<S>402</S> в<S>1519</S><S>3588</S> Галилею<S>1056</S> \n```\n(2022-04-19) Выложен",
+      "upd": "2026-12-02",
+      "cmt": "(2026-03-02) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `47`\nVerse: `18`\n\n```\nИ прошел<S>8552</S> этот год,;<S>8141</S> и пришли<S>935</S> к нему на другой<S>8145</S> год<S>8141</S> и сказали<S>559</S> ему: <pb/>«Не скроем<S>3582</S> от господина<S>113</S> нашего, что серебро<S>3701</S> истощилось<S>8552</S> и стада<S>4735</S> скота<S>929</S> нашего у<S>413</S> господина<S>113</S> нашего; ничего не осталось<S>7604</S> у нас пред<S>3942</S> господином<S>113</S> нашим, кроме тел<S>1472</S> наших и земель<S>127</S> наших.\n```\n->\n```\nИ прошел<S>8552</S> этот год,<S>8141</S> и пришли<S>935</S> к нему на другой<S>8145</S> год<S>8141</S> и сказали<S>559</S> ему: <pb/>«Не скроем<S>3582</S> от господина<S>113</S> нашего, что серебро<S>3701</S> истощилось<S>8552</S> и стада<S>4735</S> скота<S>929</S> нашего у<S>413</S> господина<S>113</S> нашего; ничего не осталось<S>7604</S> у нас пред<S>3942</S> господином<S>113</S> нашим, кроме тел<S>1472</S> наших и земель<S>127</S> наших.\n```\n(2026-03-02) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `46`\nVerse: `5`\n\n```\nИаков<S>3290</S> отправился<S>6965</S> из Вирсавии.;<S>884</S> И повезли<S>5375</S> сыновья<S>1121</S> Израиля<S>3478</S> Иакова,<S>3290</S> отца<S>1</S> своего, и детей<S>2945</S> своих, и жен<S>802</S> своих на колесницах,<S>5699</S> которые послал<S>7971</S> фараон,<S>6547</S> чтобы привезти<S>5375</S> его.\n```\n->\n```\nИаков<S>3290</S> отправился<S>6965</S> из Вирсавии.<S>884</S> И повезли<S>5375</S> сыновья<S>1121</S> Израиля<S>3478</S> Иакова,<S>3290</S> отца<S>1</S> своего, и детей<S>2945</S> своих, и жен<S>802</S> своих на колесницах,<S>5699</S> которые послал<S>7971</S> фараон,<S>6547</S> чтобы привезти<S>5375</S> его.\n```\n(2026-03-01) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `26`\n\n```\n<e> И<S>1161</S> когда они<S>846</S> ели,<S>2068</S> Иисус<S>2424</S> взял<S>2983</S><S>3588</S> хлеб,<S>740</S> и,<S>2532</S> благословив,<S>2127</S> преломил,<S>2806</S> и,<S>2532</S> раздавая<S>1325</S><S>3588</S> ученикам,<S>3101</S><S>2532</S> сказал:</e> <pb/><J><e>«<S>2036</S> Примите,<S>2983</S> ешьте;<S>5315</S> это<S>5124</S><S>2076</S><S>3588</S> тело<S>4983</S> Мое».</e></J><S>3450</S><pb/> \n```\n->\n```\n<e> И<S>1161</S> когда они<S>846</S> ели,<S>2068</S> Иисус<S>2424</S> взял<S>2983</S><S>3588</S> хлеб,<S>740</S> и,<S>2532</S> благословив,<S>2127</S> преломил,<S>2806</S> и,<S>2532</S> раздавая<S>1325</S><S>3588</S> ученикам,<S>3101</S><S>2532</S> сказал:</e> <pb/><J><e>«<S>2036</S>Примите,<S>2983</S> ешьте;<S>5315</S> это<S>5124</S><S>2076</S><S>3588</S> тело<S>4983</S> Мое».</e></J><S>3450</S><pb/> \n```\n(2026-03-15) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `13`\nVerse: `11`\n\n```\nИ когда введет<S>935</S> тебя Господь,<S>3068</S>, в землю<S>776</S> ханаанскую,<S>3669</S> как Он клялся<S>7650</S> тебе и отцам<S>1</S> твоим, и даст<S>5414</S> ее тебе,\n```\n->\n```\nИ когда введет<S>935</S> тебя Господь,<S>3068</S> <i>Бог твой</i>, в землю<S>776</S> ханаанскую,<S>3669</S> как Он клялся<S>7650</S> тебе и отцам<S>1</S> твоим, и даст<S>5414</S> ее тебе,\n```\n(2026-03-15) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `7`\nVerse: `7`\n\n```\n„ Но<S>3588</S> Я,<S>1473</S> – сказал<S>2036</S><S>3588</S> Бог,<S>2316</S> – произведу суд<S>2919</S> над тем народом,<S>1484</S> у которого<S>3739</S><S>1437</S> они будут в порабощении;<S>1398</S> и<S>2532</S> после<S>3326</S> того<S>5023</S> они выйдут<S>1831</S> и<S>2532</S> будут служить<S>3000</S> Мне<S>3427</S> на<S>1722</S><S>3588</S> этом<S>5129</S> месте“.<S>5117</S> \n```\n->\n```\n„Но<S>3588</S> Я,<S>1473</S> – сказал<S>2036</S><S>3588</S> Бог,<S>2316</S> – произведу суд<S>2919</S> над тем народом,<S>1484</S> у которого<S>3739</S><S>1437</S> они будут в порабощении;<S>1398</S> и<S>2532</S> после<S>3326</S> того<S>5023</S> они выйдут<S>1831</S> и<S>2532</S> будут служить<S>3000</S> Мне<S>3427</S> на<S>1722</S><S>3588</S> этом<S>5129</S> месте“.<S>5117</S> \n```\n(2026-03-15) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `7`\nVerse: `3`\n\n```\nи<S>2532</S> сказал<S>2036</S><S>4314</S> ему:<S>846</S> „«Выйди<S>1831</S> из<S>1537</S><S>3588</S> земли<S>1093</S> твоей,<S>4675</S> и<S>2532</S> из<S>1537</S><S>3588</S> родства<S>4772</S> твоего,<S>4675</S> и из дома отца твоего и<S>2532</S> пойди<S>1204</S> в<S>1519</S> землю,<S>1093</S> которую<S>3739</S><S>302</S> покажу<S>1166</S> тебе“.<S>4671</S> \n```\n->\n```\nи<S>2532</S> сказал<S>2036</S><S>4314</S> ему:<S>846</S> „Выйди<S>1831</S> из<S>1537</S><S>3588</S> земли<S>1093</S> твоей,<S>4675</S> и<S>2532</S> из<S>1537</S><S>3588</S> родства<S>4772</S> твоего,<S>4675</S> и из дома отца твоего и<S>2532</S> пойди<S>1204</S> в<S>1519</S> землю,<S>1093</S> которую<S>3739</S><S>302</S> покажу<S>1166</S> тебе“.<S>4671</S> \n```\n(2026-03-14) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `6`\nVerse: `1`\n\n```\nВ<S>1722</S><S>1161</S><S>3588</S> эти<S>5025</S> дни,<S>2250</S> когда умножились<S>4129</S><S>3588</S> ученики,<S>3101</S> произошел<S>1096</S><S>3588</S> у эллинистов<S>1675</S> ропот<S>1112</S> на<S>4314</S><S>3588</S> евреев<S>1445</S> из-затого, что<S>3754</S><S>3588</S> вдовицы<S>5503</S> их<S>846</S> пренебрегаемы<S>3865</S> были в<S>1722</S><S>3588</S> ежедневном<S>2522</S><S>3588</S> обслуживании.<S>1248</S> \n```\n->\n```\nВ<S>1722</S><S>1161</S><S>3588</S> эти<S>5025</S> дни,<S>2250</S> когда умножились<S>4129</S><S>3588</S> ученики,<S>3101</S> произошел<S>1096</S><S>3588</S> у эллинистов<S>1675</S> ропот<S>1112</S> на<S>4314</S><S>3588</S> евреев<S>1445</S> из-за того, что<S>3754</S><S>3588</S> вдовицы<S>5503</S> их<S>846</S> пренебрегаемы<S>3865</S> были в<S>1722</S><S>3588</S> ежедневном<S>2522</S><S>3588</S> обслуживании.<S>1248</S> \n```\n(2026-03-13) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `5`\nVerse: `29`\n\n```\n<S>3588</S> Петр<S>4074</S> же<S>1161</S> и<S>3588</S> апостолы<S>652</S> в ответ<S>611</S> сказали: <pb/><e>«<S>2036</S> Должно<S>1163</S> повиноваться<S>3980</S> больше<S>3123</S> Богу,<S>2316</S> нежели<S>2228</S> людям.</e><S>444</S> \n```\n->\n```\n<S>3588</S> Петр<S>4074</S> же<S>1161</S> и<S>3588</S> апостолы<S>652</S> в ответ<S>611</S> сказали: <pb/><e>«<S>2036</S>Должно<S>1163</S> повиноваться<S>3980</S> больше<S>3123</S> Богу,<S>2316</S> нежели<S>2228</S> людям.</e><S>444</S> \n```\n(2026-03-12) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `10`\nVerse: `24`\n\n```\nФараон<S>6547</S> призвал<S>7121</S> Моисея<S>4872</S> <i>и Аарона</i>и сказал:<S>559</S><pb/>«Пойдите,<S>3212</S> совершите<S>5647</S> служение<S>5647</S> Господу,<S>3068</S> <i>Богу вашему</i>, пусть только останется<S>3322</S> мелкий<S>6629</S> и крупный<S>1241</S> скот<S>1241</S> ваш, а дети<S>2945</S> ваши пусть идут<S>3212</S> с вами».<pb/>\n```\n->\n```\nФараон<S>6547</S> призвал<S>7121</S> Моисея<S>4872</S> <i>и Аарона</i> и сказал:<S>559</S><pb/>«Пойдите,<S>3212</S> совершите<S>5647</S> служение<S>5647</S> Господу,<S>3068</S> <i>Богу вашему</i>, пусть только останется<S>3322</S> мелкий<S>6629</S> и крупный<S>1241</S> скот<S>1241</S> ваш, а дети<S>2945</S> ваши пусть идут<S>3212</S> с вами».<pb/>\n```\n(2026-03-12) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `4`\nVerse: `36`\n\n```\nТак,<S>1161</S> Иосия,<S>2500</S> прозванный<S>1941</S><S>5259</S><S>3588</S> апостолами<S>652</S> Варнавой,<S>921</S> что<S>3739</S><S>2076</S> значит «<S>3177</S> сын<S>5207</S> утешения»,<S>3874</S> левит,<S>3019</S> родом<S>1085</S> киприот,<S>2953</S> \n```\n->\n```\nТак,<S>1161</S> Иосия,<S>2500</S> прозванный<S>1941</S><S>5259</S><S>3588</S> апостолами<S>652</S> Варнавой,<S>921</S> что<S>3739</S><S>2076</S> значит «<S>3177</S>сын<S>5207</S> утешения»,<S>3874</S> левит,<S>3019</S> родом<S>1085</S> киприот,<S>2953</S> \n```\n(2026-03-10) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `3`\nVerse: `22`\n\n```\nМоисей<S>3475</S><S>3303</S><S>1063</S><S>4314</S><S>3588</S> сказал<S>2036</S> отцам:<S>3962</S><S>3754</S> „«Господь,<S>2962</S><S>3588</S> Бог<S>2316</S> ваш,<S>5216</S> воздвигнет<S>450</S> вам<S>5213</S> из<S>1537</S><S>3588</S> братьев<S>80</S> ваших<S>5216</S> Пророка,<S>4396</S> как<S>5613</S> меня;<S>1691</S> слушайтесь<S>191</S> Его<S>846</S> во<S>2596</S> всем,<S>3956</S> что<S>3745</S> Он ни<S>302</S> будет говорить<S>2980</S> вам;<S>4314</S><S>5209</S> \n```\n->\n```\nМоисей<S>3475</S><S>3303</S><S>1063</S><S>4314</S><S>3588</S> сказал<S>2036</S> отцам:<S>3962</S><S>3754</S> „Господь,<S>2962</S><S>3588</S> Бог<S>2316</S> ваш,<S>5216</S> воздвигнет<S>450</S> вам<S>5213</S> из<S>1537</S><S>3588</S> братьев<S>80</S> ваших<S>5216</S> Пророка,<S>4396</S> как<S>5613</S> меня;<S>1691</S> слушайтесь<S>191</S> Его<S>846</S> во<S>2596</S> всем,<S>3956</S> что<S>3745</S> Он ни<S>302</S> будет говорить<S>2980</S> вам;<S>4314</S><S>5209</S> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `7`\nVerse: `17`\n\n```\nТак говорит<S>559</S> Господь:<S>3068</S> \"Из этого узнаешь,<S>3045</S> что Я Господь \".<S>3068</S> Вот этим посохом,<S>4294</S> который в руке<S>3027</S> моей, я ударю<S>5221</S> по воде,<S>4325</S> которая в реке,<S>2975</S> и она превратится<S>2015</S> в кровь;<S>1818</S> \n```\n->\n```\nТак говорит<S>559</S> Господь:<S>3068</S> \"Из этого узнаешь,<S>3045</S> что Я Господь\".<S>3068</S> Вот этим посохом,<S>4294</S> который в руке<S>3027</S> моей, я ударю<S>5221</S> по воде,<S>4325</S> которая в реке,<S>2975</S> и она превратится<S>2015</S> в кровь;<S>1818</S> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `7`\nVerse: `16`\n\n```\nи скажи<S>559</S> ему: „Господь,<S>3068</S> Бог<S>430</S> евреев,<S>5680</S> послал<S>7971</S> меня сказать<S>559</S> тебе: \" Отпусти<S>7971</S> народ<S>5971</S> Мой, чтобы он совершил<S>5647</S> Мне служение<S>5647</S> в пустыне \".<S>4057</S> Но вот, ты доселе<S>3541</S> не послушался“.<S>8085</S> \n```\n->\n```\nи скажи<S>559</S> ему: „Господь,<S>3068</S> Бог<S>430</S> евреев,<S>5680</S> послал<S>7971</S> меня сказать<S>559</S> тебе: \"Отпусти<S>7971</S> народ<S>5971</S> Мой, чтобы он совершил<S>5647</S> Мне служение<S>5647</S> в пустыне\".<S>4057</S> Но вот, ты доселе<S>3541</S> не послушался“.<S>8085</S> \n```\n(2026-03-08) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `2`\nVerse: `38`\n\n```\nПетр<S>4074</S> же<S>1161</S> сказал<S>5346</S><S>4314</S> им: <pb/><e>«<S>846</S> Покайтесь,<S>3340</S> и<S>2532</S> да крестится<S>907</S> каждый<S>1538</S> из вас<S>5216</S> во<S>1909</S><S>3588</S> имя<S>3686</S> Иисуса<S>2424</S> Христа<S>5547</S> для<S>1519</S> прощения<S>859</S> грехов<S>266</S> – и<S>2532</S> получите<S>2983</S><S>3588</S> дар<S>1431</S><S>3588</S> Святого<S>40</S> Духа.</e><S>1431</S> \n```\n->\n```\nПетр<S>4074</S> же<S>1161</S> сказал<S>5346</S><S>4314</S> им: <pb/><e>«<S>846</S>Покайтесь,<S>3340</S> и<S>2532</S> да крестится<S>907</S> каждый<S>1538</S> из вас<S>5216</S> во<S>1909</S><S>3588</S> имя<S>3686</S> Иисуса<S>2424</S> Христа<S>5547</S> для<S>1519</S> прощения<S>859</S> грехов<S>266</S> – и<S>2532</S> получите<S>2983</S><S>3588</S> дар<S>1431</S><S>3588</S> Святого<S>40</S> Духа.</e><S>1431</S> \n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `5`\nVerse: `13`\n\n```\nПриставники<S>5065</S> же понуждали<S>213</S> <i>их</i>,говоря:<S>559</S><pb/>«Выполняйте<S>3615</S> <i>установленную</i> работу<S>4639</S><S>1697</S> свою каждый<S>3117</S> день,<S>3117</S> как и тогда, когда была<S>1961</S> [у вас] солома».<S>8401</S><pb/> \n```\n->\n```\nПриставники<S>5065</S> же понуждали<S>213</S> <i>их</i>, говоря:<S>559</S><pb/>«Выполняйте<S>3615</S> <i>установленную</i> работу<S>4639</S><S>1697</S> свою каждый<S>3117</S> день,<S>3117</S> как и тогда, когда была<S>1961</S> [у вас] солома».<S>8401</S><pb/> \n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `5`\nVerse: `2`\n\n```\nНо фараон<S>6547</S> сказал:<S>559</S><pb/>«Кто такой Господь,<S>3068</S> чтоб я послушался<S>8085</S> голоса<S>6963</S> Его [и] отпустил<S>7971</S> <i>сынов</i>Израилевых?<S>3478</S> Я не знаю<S>3045</S> Господа<S>3068</S> и Израиля<S>3478</S> не отпущу».<S>7971</S><pb/> \n```\n->\n```\nНо фараон<S>6547</S> сказал:<S>559</S><pb/>«Кто такой Господь,<S>3068</S> чтоб я послушался<S>8085</S> голоса<S>6963</S> Его [и] отпустил<S>7971</S> <i>сынов</i> Израилевых?<S>3478</S> Я не знаю<S>3045</S> Господа<S>3068</S> и Израиля<S>3478</S> не отпущу».<S>7971</S><pb/> \n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `4`\nVerse: `22`\n\n```\nИ скажи<S>559</S> фараону<S>6547</S> – так говорит<S>559</S> Господь,<S>3068</S> <i>Бог еврейский</i>: Израиль –<S>3478</S> „сын<S>1121</S> Мой, первенец<S>1060</S> Мой.\n```\n->\n```\nИ скажи<S>559</S> фараону<S>6547</S> – так говорит<S>559</S> Господь,<S>3068</S> <i>Бог еврейский</i>: „Израиль –<S>3478</S> сын<S>1121</S> Мой, первенец<S>1060</S> Мой.\n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `4`\nVerse: `18`\n\n```\nИ пошел<S>3212</S> Моисей,<S>4872</S> и возвратился<S>7725</S> к Иофору,<S>3500</S> тестю<S>2859</S> своему, и сказал<S>559</S> ему: <pb/>«Пойду<S>3212</S> я, и возвращусь<S>7725</S> к братьям<S>251</S> моим, которые в Египте,<S>4714</S> и посмотрю,<S>7200</S> живы<S>2416</S> ли еще<S>5750</S> они?»<pb/> И<S>559</S> Иофор<S>3503</S> Иофор Моисею:<S>4872</S> <pb/>«Иди<S>3212</S> с миром».<S>7965</S> <pb/> <i>Спустя много времени умер царь египетский</i>.\n```\n->\n```\nИ пошел<S>3212</S> Моисей,<S>4872</S> и возвратился<S>7725</S> к Иофору,<S>3500</S> тестю<S>2859</S> своему, и сказал<S>559</S> ему: <pb/>«Пойду<S>3212</S> я, и возвращусь<S>7725</S> к братьям<S>251</S> моим, которые в Египте,<S>4714</S> и посмотрю,<S>7200</S> живы<S>2416</S> ли еще<S>5750</S> они?»<pb/> И<S>559</S> сказал Иофор<S>3503</S> Моисею:<S>4872</S> <pb/>«Иди<S>3212</S> с миром».<S>7965</S> <pb/> <i>Спустя много времени умер царь египетский</i>.\n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `4`\nVerse: `14`\n\n```\nИ возгорелся<S>2734</S> гнев<S>639</S> Господен<S>3068</S> на Моисея,<S>4872</S> и Он сказал:<S>559</S><pb/>«Разве нет у тебя брата<S>251</S> Аарона,<S>175</S> левита?<S>3881</S> Я знаю,<S>3045</S> что он может<S>1696</S>говорить<S>1696</S> <i>вместо тебя</i>, и вот, он выйдет<S>3318</S> навстречу<S>7125</S> тебе, и, увидев<S>7200</S> тебя, возрадуется<S>8055</S> в сердце<S>3820</S> своем.\n```\n->\n```\nИ возгорелся<S>2734</S> гнев<S>639</S> Господен<S>3068</S> на Моисея,<S>4872</S> и Он сказал:<S>559</S><pb/>«Разве нет у тебя брата<S>251</S> Аарона,<S>175</S> левита?<S>3881</S> Я знаю,<S>3045</S> что он может<S>1696</S> говорить<S>1696</S> <i>вместо тебя</i>, и вот, он выйдет<S>3318</S> навстречу<S>7125</S> тебе, и, увидев<S>7200</S> тебя, возрадуется<S>8055</S> в сердце<S>3820</S> своем.\n```\n(2026-03-07) User proposed: Module: `JBL+`\nBook: `Деяния\n (510)`\nChapter: `1`\nVerse: `16`\n\n```\n( было<S>2258</S> же<S>5037</S> собрание<S>1909</S> человек<S>3793</S><S>3686</S><S>3588</S><S>846</S> около<S>5613</S> ста<S>1540</S> двадцати ):<S>1501</S><pb/>«Мужи<S>435</S> братья!<S>80</S> Надлежало<S>1163</S> исполниться<S>4137</S><S>3588</S> тому,<S>5026</S> что<S>3739</S> в Писании<S>1124</S> предрек<S>4277</S><S>3588</S> Дух<S>4151</S><S>3588</S> Святой<S>40</S><S>1223</S> устами<S>4750</S> Давида<S>1138</S> об<S>4012</S> Иуде,<S>2455</S> бывшем<S>1096</S> вожде<S>3595</S> тех, которые<S>3588</S> взяли<S>4815</S><S>3588</S> Иисуса.<S>2424</S> \n```\n->\n```\n(было<S>2258</S> же<S>5037</S> собрание<S>1909</S> человек<S>3793</S><S>3686</S><S>3588</S><S>846</S> около<S>5613</S> ста<S>1540</S> двадцати):<S>1501</S><pb/>«Мужи<S>435</S> братья!<S>80</S> Надлежало<S>1163</S> исполниться<S>4137</S><S>3588</S> тому,<S>5026</S> что<S>3739</S> в Писании<S>1124</S> предрек<S>4277</S><S>3588</S> Дух<S>4151</S><S>3588</S> Святой<S>40</S><S>1223</S> устами<S>4750</S> Давида<S>1138</S> об<S>4012</S> Иуде,<S>2455</S> бывшем<S>1096</S> вожде<S>3595</S> тех, которые<S>3588</S> взяли<S>4815</S><S>3588</S> Иисуса.<S>2424</S> \n```\n(2026-03-06) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `28`\nVerse: `18`\n\n```\nИ,<S>2532</S> приблизившись,<S>4334</S><S>3588</S> Иисус<S>2424</S> сказал<S>2980</S> им: <pb/><J><e>«<S>846</S><S>3004</S> Дана<S>1325</S> Мне<S>3427</S> всякая<S>3956</S> власть<S>1849</S> на<S>1722</S> небе<S>3772</S> и<S>2532</S> на<S>1909</S> земле.</e></J><S>1093</S> \n```\n->\n```\nИ,<S>2532</S> приблизившись,<S>4334</S><S>3588</S> Иисус<S>2424</S> сказал<S>2980</S> им: <pb/><J><e>«<S>846</S><S>3004</S>Дана<S>1325</S> Мне<S>3427</S> всякая<S>3956</S> власть<S>1849</S> на<S>1722</S> небе<S>3772</S> и<S>2532</S> на<S>1909</S> земле.</e></J><S>1093</S> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `Исход\n (20)`\nChapter: `2`\nVerse: `6`\n\n```\nОткрыла<S>6605</S> и увидела<S>7200</S> младенца,;<S>3206</S> и вот дитя<S>5288</S> плачет<S>1058</S> <i>в корзинке</i>; и сжалилась<S>2550</S> над ним <i>дочь фараона</i>, и сказала:<S>559</S><pb/>«Это из еврейских<S>5680</S> детей».<S>3206</S><pb/> \n```\n->\n```\nОткрыла<S>6605</S> и увидела<S>7200</S> младенца,<S>3206</S> и вот дитя<S>5288</S> плачет<S>1058</S> <i>в корзинке</i>; и сжалилась<S>2550</S> над ним <i>дочь фараона</i>, и сказала:<S>559</S><pb/>«Это из еврейских<S>5680</S> детей».<S>3206</S><pb/> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `63`\n\n```\nи говорили:<S>3004</S><pb/>«Господин!<S>2962</S> Мы вспомнили,<S>3403</S> что<S>3754</S><S>3588</S> обманщик<S>4108</S> тот,<S>1565</S> еще<S>2089</S> будучи в живых,<S>2198</S> сказал: <J>„<S>2036</S> После<S>3326</S> трех<S>5140</S> дней<S>2250</S> воскресну“.</J><S>1453</S> \n```\n->\n```\nи говорили:<S>3004</S><pb/>«Господин!<S>2962</S> Мы вспомнили,<S>3403</S> что<S>3754</S><S>3588</S> обманщик<S>4108</S> тот,<S>1565</S> еще<S>2089</S> будучи в живых,<S>2198</S> сказал: <J>„<S>2036</S>После<S>3326</S> трех<S>5140</S> дней<S>2250</S> воскресну“.</J><S>1453</S> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `54`\n\n```\n<S>3588</S> Сотник<S>1543</S> же<S>1161</S> и<S>2532</S> те, которые<S>3588</S> с<S>3326</S> ним<S>846</S> стерегли<S>5083</S><S>3588</S> Иисуса,<S>2424</S> видя<S>1492</S><S>3588</S> землетрясение<S>4578</S> и<S>2532</S> все<S>3588</S> происшедшее,<S>1096</S> устрашились<S>5399</S> весьма<S>4970</S> и говорили: <pb/><e>«<S>3004</S> Воистину<S>230</S> Он<S>3778</S> был<S>2258</S> Сын<S>5207</S> Божий».</e><S>2316</S><pb/> \n```\n->\n```\n<S>3588</S> Сотник<S>1543</S> же<S>1161</S> и<S>2532</S> те, которые<S>3588</S> с<S>3326</S> ним<S>846</S> стерегли<S>5083</S><S>3588</S> Иисуса,<S>2424</S> видя<S>1492</S><S>3588</S> землетрясение<S>4578</S> и<S>2532</S> все<S>3588</S> происшедшее,<S>1096</S> устрашились<S>5399</S> весьма<S>4970</S> и говорили: <pb/><e>«<S>3004</S>Воистину<S>230</S> Он<S>3778</S> был<S>2258</S> Сын<S>5207</S> Божий».</e><S>2316</S><pb/> \n```\n(2026-03-05) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `27`\nVerse: `46`\n\n```\nа<S>1161</S> около<S>4012</S><S>3588</S> девятого<S>1766</S> часа<S>5610</S> возопил<S>310</S><S>3588</S> Иисус<S>2424</S> громким<S>3173</S> голосом:<S>5456</S><S>3004</S><pb/><J>«Или,<S>2241</S> Или!<S>2241</S> Лама<S>2982</S> савахфани?»</J><pb/><S>4518</S> – то<S>5124</S> есть: <pb/><J><e>«<S>2076</S> Боже<S>2316</S> Мой,<S>3450</S> Боже<S>2316</S> Мой!<S>3450</S> Для чего<S>2444</S> Ты Меня<S>3165</S> оставил?»<pb/></e></J><S>1459</S> \n```\n->\n```\nа<S>1161</S> около<S>4012</S><S>3588</S> девятого<S>1766</S> часа<S>5610</S> возопил<S>310</S><S>3588</S> Иисус<S>2424</S> громким<S>3173</S> голосом:<S>5456</S><S>3004</S><pb/><J>«Или,<S>2241</S> Или!<S>2241</S> Лама<S>2982</S> савахфани?»</J><pb/><S>4518</S> – то<S>5124</S> есть: <pb/><J><e>«<S>2076</S>Боже<S>2316</S> Мой,<S>3450</S> Боже<S>2316</S> Мой!<S>3450</S> Для чего<S>2444</S> Ты Меня<S>3165</S> оставил?»<pb/></e></J><S>1459</S> \n```\n(2026-03-04) User proposed: Module: `JBL+`\nBook: `Бытие\n (10)`\nChapter: `50`\nVerse: `17`\n\n```\n„ Так скажите<S>559</S> Иосифу:<S>3130</S> \"Прости<S>5375</S> братьям<S>251</S> твоим вину<S>6588</S> и грех<S>2403</S> их, так как они сделали<S>1580</S> тебе зло \".<S>7451</S> И ныне прости<S>5375</S> вину<S>6588</S> рабов<S>5650</S> Бога<S>430</S> отца<S>1</S> твоего“».<pb/> Иосиф<S>3130</S> плакал,<S>1058</S> когда ему говорили<S>1696</S> это.\n```\n->\n```\n„Так скажите<S>559</S> Иосифу:<S>3130</S> \"Прости<S>5375</S> братьям<S>251</S> твоим вину<S>6588</S> и грех<S>2403</S> их, так как они сделали<S>1580</S> тебе зло\".<S>7451</S> И ныне прости<S>5375</S> вину<S>6588</S> рабов<S>5650</S> Бога<S>430</S> отца<S>1</S> твоего“».<pb/> Иосиф<S>3130</S> плакал,<S>1058</S> когда ему говорили<S>1696</S> это.\n```\n(2026-03-03) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `64`\n\n```\n<S>3588</S> <e> Иисус<S>2424</S> говорит<S>3004</S> ему:</e> <pb/><J><e>«<S>846</S> Ты<S>4771</S> сказал;<S>2036</S> даже<S>4133</S> говорю<S>3004</S> вам: отныне<S>5213</S><S>575</S><S>737</S> узрите<S>3700</S><S>3588</S> Сына<S>5207</S><S>3588</S> Человеческого,<S>444</S> сидящего<S>2521</S> одесную<S>1537</S><S>1188</S><S>3588</S> Силы<S>1411</S> и<S>2532</S> грядущего<S>2064</S> на<S>1909</S><S>3588</S> облаках<S>3507</S><S>3588</S> небесных».</e></J><S>3772</S><pb/> \n```\n->\n```\n<S>3588</S> <e> Иисус<S>2424</S> говорит<S>3004</S> ему:</e> <pb/><J><e>«<S>846</S>Ты<S>4771</S> сказал;<S>2036</S> даже<S>4133</S> говорю<S>3004</S> вам: отныне<S>5213</S><S>575</S><S>737</S> узрите<S>3700</S><S>3588</S> Сына<S>5207</S><S>3588</S> Человеческого,<S>444</S> сидящего<S>2521</S> одесную<S>1537</S><S>1188</S><S>3588</S> Силы<S>1411</S> и<S>2532</S> грядущего<S>2064</S> на<S>1909</S><S>3588</S> облаках<S>3507</S><S>3588</S> небесных».</e></J><S>3772</S><pb/> \n```\n(2026-03-03) User proposed: Module: `JBL+`\nBook: `От Матфея\n (470)`\nChapter: `26`\nVerse: `63`\n\n```\n<S>3588</S> Иисус<S>2424</S> молчал.<S>4623</S> И<S>2532</S><S>611</S><S>3588</S> первосвященник<S>749</S> сказал<S>2036</S> Ему: <pb/><e>«<S>846</S> Заклинаю<S>1844</S> Тебя<S>4571</S><S>2596</S><S>3588</S> Богом<S>2316</S><S>3588</S> живым,<S>2198</S><S>2443</S> скажи<S>2036</S> нам:<S>2254</S> Ты<S>4771</S> ли<S>1487</S><S>1488</S><S>3588</S> Христос,<S>5547</S> Сын<S>5207</S><S>3588</S> Божий?»<pb/></e><S>2316</S> \n```\n->\n```\n<S>3588</S> Иисус<S>2424</S> молчал.<S>4623</S> И<S>2532</S><S>611</S><S>3588</S> первосвященник<S>749</S> сказал<S>2036</S> Ему: <pb/><e>«<S>846</S>Заклинаю<S>1844</S> Тебя<S>4571</S><S>2596</S><S>3588</S> Богом<S>2316</S><S>3588</S> живым,<S>2198</S><S>2443</S> скажи<S>2036</S> нам:<S>2254</S> Ты<S>4771</S> ли<S>1487</S><S>1488</S><S>3588</S> Христос,<S>5547</S> Сын<S>5207</S><S>3588</S> Божий?»<pb/></e><S>2316</S> \n```\n(2022-04-19) Выложен",
       "bkq": "66",
       "url": [
         "{cdn}JBL+",
@@ -76110,7 +76110,7 @@
         "{1gb}JBL%2B",
         "{p4}JBL%2B"
       ],
-      "siz": "3.1M"
+      "siz": "3M"
     },
     {
       "abr": "JBLY+",
@@ -77036,7 +77036,7 @@
       "des": "Греческо-русский словарь Нового Завета",
       "inf": "Греческо-русский словарь Нового Завета: Пер. Краткого греческо-английского словаря Нового Завета Баркли М. Ньюмана / Перевод и редактирование В. Н. Кузнецовой при участии Е. Б. Смагиной и И. С. Козырева. — М. : Российское Библейское общество, 2008. — 240 с.",
       "fil": "Ньюман.dictionary",
-      "upd": "2026-08-27",
+      "upd": "2026-11-16",
       "cmt": "(2022-12-02) Published",
       "aln": "ru",
       "url": [
@@ -82894,6 +82894,85 @@
         "{p4}VinLXX%2B"
       ],
       "siz": "3.4M"
+    },
+    {
+      "abr": "BG1632",
+      "lng": "pl",
+      "des": "Biblia Gdańska, 1632",
+      "inf": "Polish Bible. \n<br/>Biblia Swięta: to jeſt Księgi Starego y Nowego Przymierza z Zydowſkiego y Greckiego Języká ná Polſki pilnie y wiernie przetłumáczone. \n<br/>Cum Gratia & Privilegio S.R.M. we Gdansku Roku MDCXXXII. \n<br/>\n<br/>Biblia Gdańska - wydanie z 1632 roku (BG1632) \n<br/>Zachowano oryginalną pisownię wydania. \n<br/>\n<br/>Źródła: \n<br/>https://drive.google.com/file/d/1MLVMZMDLZgNnFCoV1l6hrlajAzMLP9-E \n<br/>https://polona.pl/preview/e48bfa40-8fa9-49f6-b270-6f5b04a8a0a2 \n<br/>\n<br/>Wydanie Biblii Gdańskiej z 1632 roku (BG1632) zawiera mniej błędów niż wydanie z 1879 roku (BG1879). \n<br/>\n<br/>Szczególne podziękowania należą się wszystkim osobom zaangażowanym w digitalizację tekstu. \n<br/>\n<br/>We współpracy z Wydawnictwem Słowa Czyste. \n",
+      "fil": "BG1632",
+      "upd": "2026-11-20",
+      "cmt": "(2026-11-20) Published",
+      "bkq": "66",
+      "url": [
+        "{cdn}BG1632",
+        "{cdn2}BG1632",
+        "{gh}BG1632",
+        "{mz}BG1632",
+        "{inf}BG1632",
+        "{1gb}BG1632",
+        "{p4}BG1632"
+      ],
+      "siz": "1.9M"
+    },
+    {
+      "abr": "BG1879",
+      "lng": "pl",
+      "des": "Biblia Gdańska, 1879",
+      "inf": "Polish Bible.\n<br/> Biblija święta to jest wszystko pismo święte starego i nowego testamentu. Z hebrajskiego i greckiego języka na polski pilnie i wiernie przetłómaczona.\n<br/> Brytańskie i Zagraniczne Towarzystwo Biblijne. Warszawa, 1879.\n<br/> \n<br/> Biblia Gdańska - wydanie z 1879 roku (BG1879)\n<br/> Zachowano oryginalną pisownię wydania.\n<br/> \n<br/> Źródło:\n<br/> https://archive.org/details/biblijawietatoje00wars/page/n7/mode/2up\n<br/> \n<br/> Wydanie z 1632 roku (BG1632) zawiera mniej błędów niż wydanie z 1879 roku (BG1879).\n<br/> \n<br/> Szczególne podziękowania należą się wszystkim osobom zaangażowanym w digitalizację tekstu.\n<br/> \n<br/> We współpracy z Wydawnictwem Słowa Czyste.\n",
+      "fil": "BG1879",
+      "upd": "2026-11-20",
+      "cmt": "(2026-11-20) Published",
+      "bkq": "66",
+      "url": [
+        "{cdn}BG1879",
+        "{cdn2}BG1879",
+        "{gh}BG1879",
+        "{mz}BG1879",
+        "{inf}BG1879",
+        "{1gb}BG1879",
+        "{p4}BG1879"
+      ],
+      "siz": "1.8M"
+    },
+    {
+      "abr": "TAMBC",
+      "lng": "ta",
+      "des": "Bible Commentary Tamil",
+      "inf": "Tamil Bible commentary extracted from Bible_1.0.apk. Original Tamil text preserved. Entries are anchored to the first Bible reference found in each text block.",
+      "fil": "TAMBC.commentaries",
+      "upd": "2026-11-30",
+      "cmt": "(2026-11-30) Published",
+      "url": [
+        "{cdn}TAMBC.commentaries",
+        "{cdn2}TAMBC.commentaries",
+        "{gh}TAMBC.commentaries",
+        "{mz}TAMBC.commentaries",
+        "{inf}TAMBC.commentaries",
+        "{1gb}TAMBC.commentaries",
+        "{p4}TAMBC.commentaries"
+      ],
+      "siz": "18.1M"
+    },
+    {
+      "abr": "NTBT",
+      "lng": "es",
+      "des": "Nueva Traducción BibliaTodo, 2026",
+      "inf": "Texto español NTBT © 2026 BibliaTodo LLC, en lo relativo a sus aportaciones propias. \n<br/> Publicado por BibliaTodo Bible Society, sello editorial de BibliaTodo LLC.",
+      "fil": "NTBT",
+      "upd": "2026-12-01",
+      "cmt": "(2026-12-01) Published",
+      "bkq": "66",
+      "url": [
+        "{cdn}NTBT",
+        "{cdn2}NTBT",
+        "{gh}NTBT",
+        "{mz}NTBT",
+        "{inf}NTBT",
+        "{1gb}NTBT",
+        "{p4}NTBT"
+      ],
+      "siz": "23.5M"
     },
     {
       "abr": "BiblioChronos Bozhenko 2025",
