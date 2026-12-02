@@ -29,7 +29,7 @@ def append_markdown_summary(summary_path: Path, summary: dict) -> None:
     conflicts = summary.get("conflicts") or []
     if conflicts:
         lines.extend(["", "### Proposals Superseded by Upstream", ""])
-        lines.append("Upstream changed these verses differently. The downloaded verse text was kept and these proposals were skipped:")
+        lines.append("Upstream changed the same place in these verses differently. The downloaded verse text was kept and these proposals were skipped:")
         lines.append("")
         for conflict in conflicts:
             lines.append(f"- `{conflict['reference']}` from `{conflict['proposal_path']}`")

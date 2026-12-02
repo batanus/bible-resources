@@ -2,11 +2,14 @@
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 import sys
 import tempfile
 import zipfile
+from collections import Counter
 from datetime import date
+from difflib import SequenceMatcher
 from pathlib import Path
 
 try:
@@ -261,7 +264,7 @@ def read_verse(cur: sqlite3.Cursor, proposal: dict) -> tuple[str, str]:
     return text, book_title
 
 
-def update_verse(cur: sqlite3.Cursor, proposal: dict) -> int:
+def update_verse(cur: sqlite3.Cursor, proposal: dict, text: str | None = None) -> int:
     cur.execute(
         """
         UPDATE verses
@@ -269,13 +272,75 @@ def update_verse(cur: sqlite3.Cursor, proposal: dict) -> int:
         WHERE book_number = ? AND chapter = ? AND verse = ?
         """,
         (
-            proposal["new_text"],
+            proposal["new_text"] if text is None else text,
             proposal["book_number"],
             proposal["chapter_number"],
             proposal["verse_number"],
         ),
     )
     return cur.rowcount if cur.rowcount and cur.rowcount > 0 else 1
+
+
+def merge_proposal_text(old_text: str, new_text: str, current_text: str) -> str | None:
+    """Three-way merges a proposal (old_text -> new_text) into a verse upstream changed to current_text.
+
+    Edits that touch the same place on both sides must be identical; otherwise returns None.
+    """
+
+    def word_changes(target: str) -> Counter:
+        changes = Counter(re.findall(r"\w+", target))
+        changes.subtract(Counter(re.findall(r"\w+", old_text)))
+        return Counter({word: count for word, count in changes.items() if count})
+
+    proposal_words, upstream_words = word_changes(new_text), word_changes(current_text)
+    shared = {
+        word for word, count in proposal_words.items()
+        if upstream_words[word] and (upstream_words[word] > 0) == (count > 0)
+    }
+    if proposal_words and shared == set(proposal_words) and all(
+        abs(upstream_words[word]) >= abs(count) for word, count in proposal_words.items()
+    ):
+        return current_text  # Upstream already made the same word changes.
+    if shared:
+        return None  # Upstream changed some of the same words in its own way.
+
+    def edits(target: str, side: str) -> list[tuple[int, int, str, str]]:
+        matcher = SequenceMatcher(None, old_text, target, autojunk=False)
+        return [
+            (i1, i2, target[j1:j2], side)
+            for op, i1, i2, j1, j2 in matcher.get_opcodes()
+            if op != "equal"
+        ]
+
+    # Group edits from both sides that lie close together in old_text: character diffs of the same
+    # change can be aligned differently, so nearby edits are treated as one place.
+    nearby = 10
+    clusters: list[list[tuple[int, int, str, str]]] = []
+    for edit in sorted(edits(new_text, "proposal") + edits(current_text, "upstream")):
+        if clusters and edit[0] <= max(e[1] for e in clusters[-1]) + nearby:
+            clusters[-1].append(edit)
+        else:
+            clusters.append([edit])
+
+    def render(start: int, end: int, side_edits: list) -> str:
+        out, pos = [], start
+        for i1, i2, replacement, _ in side_edits:
+            out += [old_text[pos:i1], replacement]
+            pos = i2
+        return "".join(out) + old_text[pos:end]
+
+    merged, pos = [], 0
+    for cluster in clusters:
+        start, end = min(e[0] for e in cluster), max(e[1] for e in cluster)
+        proposal_edits = [e for e in cluster if e[3] == "proposal"]
+        upstream_edits = [e for e in cluster if e[3] == "upstream"]
+        proposal_part = render(start, end, proposal_edits)
+        upstream_part = render(start, end, upstream_edits)
+        if proposal_edits and upstream_edits and proposal_part != upstream_part:
+            return None
+        merged += [old_text[pos:start], upstream_part if upstream_edits else proposal_part]
+        pos = end
+    return "".join(merged) + old_text[pos:]
 
 
 def apply_proposal(repo_root: Path, proposal_path: Path) -> dict:
@@ -469,14 +534,36 @@ def reapply_proposals_for_modules(repo_root: Path, module_abrs: list[str]) -> di
                             }
                         )
                     else:
-                        conflict = {
-                            "proposal_path": str(proposal_path.relative_to(repo_root)),
-                            "reference": reference,
-                            "reason": "Current verse text matches neither old_text nor new_text",
-                        }
-                        module_summary["conflicts"].append(conflict)
-                        summary["conflicts"].append(conflict)
-                        continue
+                        merged_text = merge_proposal_text(
+                            proposal["old_text"], proposal["new_text"], current_text
+                        )
+                        if merged_text is None:
+                            conflict = {
+                                "proposal_path": str(proposal_path.relative_to(repo_root)),
+                                "reference": reference,
+                                "reason": "Upstream changed the same place differently",
+                            }
+                            module_summary["conflicts"].append(conflict)
+                            summary["conflicts"].append(conflict)
+                            continue
+
+                        status = "already_applied" if merged_text == current_text else "apply"
+                        if status == "apply":
+                            simulated_texts[verse_key] = merged_text
+                            module_summary["applied"] += 1
+                            summary["proposals_applied"] += 1
+                        else:
+                            module_summary["already_applied"] += 1
+                            summary["proposals_already_applied"] += 1
+                        planned_actions.append(
+                            {
+                                "proposal_path": proposal_path,
+                                "proposal": proposal,
+                                "book_title": book_title,
+                                "status": status,
+                                "text": merged_text,
+                            }
+                        )
 
             finally:
                 conn.close()
@@ -509,7 +596,7 @@ def reapply_proposals_for_modules(repo_root: Path, module_abrs: list[str]) -> di
                 try:
                     cur = conn.cursor()
                     for action in actions_to_apply:
-                        update_verse(cur, action["proposal"])
+                        update_verse(cur, action["proposal"], action.get("text"))
                     conn.commit()
                 finally:
                     conn.close()
