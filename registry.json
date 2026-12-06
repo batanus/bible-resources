@@ -1,5 +1,5 @@
 {
-  "version": 8077808,
+  "version": 8080953,
   "hosts": [
     {
       "alias": "cdn",
@@ -2239,8 +2239,8 @@
       "lng": "en",
       "des": "Brown-Driver-Briggs' Hebrew Definitions / Thayer's Greek Definitions",
       "fil": "BDB-T.dictionary",
-      "upd": "2023-11-03",
-      "cmt": "(2019-01-31) OSHB 2.0 morphological codes have been added\n(2018-06-01) OSHB morphology has been added\nTWOT references were added\nRe-created the definition of the Greek lexicon\nLanguage was changed to 'Original'\n(2018-05-30) G717: G4023 → H4023\n(2017-01-11) 4.6.0 version\n(2016-11-20) Code correction for the new version\n(2016-10-10) Cleaning unnecessary and incorrect tags\n(2016-09-26) -\n(2016-09-25) cognate_strong_numbers\n(2016-06-17) -\n(2016-02-13) Code cleaning\n(2015-03-16) Fixed empty links for G777\n(2015-03-14) Fixed links\n(2015-01-25) Changed style color\n(2015-01-18) Fixed Strong's numbers links",
+      "upd": "2026-12-02",
+      "cmt": "(2026-12-02) short_definition updated\n(2019-01-31) OSHB 2.0 morphological codes have been added\n(2018-06-01) OSHB morphology has been added\nTWOT references were added\nRe-created the definition of the Greek lexicon\nLanguage was changed to 'Original'\n(2018-05-30) G717: G4023 → H4023\n(2017-01-11) 4.6.0 version\n(2016-11-20) Code correction for the new version\n(2016-10-10) Cleaning unnecessary and incorrect tags\n(2016-09-26) -\n(2016-09-25) cognate_strong_numbers\n(2016-06-17) -\n(2016-02-13) Code cleaning\n(2015-03-16) Fixed empty links for G777\n(2015-03-14) Fixed links\n(2015-01-25) Changed style color\n(2015-01-18) Fixed Strong's numbers links",
       "def": true,
       "aln": "en",
       "url": [
@@ -23541,8 +23541,8 @@
       "des": "Strong's Exhaustive Concordance (Enhanced)",
       "inf": "<h2>Strong's Exhaustive Concordance (Enhanced)</h2> combination of following materials:<p/>* Dictionary of Greek Words taken from Strong's Exhaustive Concordance<br/>* by James Strong, S.T.D., LL.D.<br/>* 1890<br/>* A Concise Dictionary of the Words in the Hebrew Bible<br/>* with their Renderings in the King James Version<br/> * by James Strong, LL.D., S.T.D.<br/>* 1894<p/>Enhancement: links to various materials added<p/>Source: <br/>https://github.com/openscriptures/strongs<br/>https://github.com/openscriptures<p/>Abbreivated codes of Hebrew morphology developed by Eliran Wong based on ETCBC (version 4b)",
       "fil": "SECE.dictionary",
-      "upd": "2021-06-07",
-      "cmt": "(2019-01-31) OSHB 2.0 morphological codes have been added\n(2017-01-11) 4.6.0 version\n(2017-01-11) Published",
+      "upd": "2026-12-02",
+      "cmt": "(2026-12-02) short_definition updated\n(2019-01-31) OSHB 2.0 morphological codes have been added\n(2017-01-11) 4.6.0 version\n(2017-01-11) Published",
       "url": [
         "{cdn}SECE.dictionary",
         "{cdn2}SECE.dictionary",
@@ -24557,8 +24557,8 @@
       "lng": "en",
       "des": "Strong's Bible Dictionary. Published in 1890; public domain.",
       "fil": "Strong.dictionary",
-      "upd": "2021-05-13",
-      "cmt": "(2019-01-31) OSHB 2.0 morphological codes have been added\n(2018-06-12) Strong's numbers for 'The Greek New Testament, Produced at Tyndale House' were added\n(2018-06-01) OSHB morphology has been added\n(2017-01-11) 4.6.0 version\n(2016-11-20) Code correction for the new version\n(2016-09-26) -\n(2016-09-25) cognate_strong_numbers\n(2016-06-17) -\n(2016-04-12) Style correction\n(2015-03-14) Fixed links\n(2015-01-25) Changed style color\n(2015-01-18) Fixed Strong's numbers links",
+      "upd": "2026-12-02",
+      "cmt": "(2026-12-02) short_definition updated\n(2019-01-31) OSHB 2.0 morphological codes have been added\n(2018-06-12) Strong's numbers for 'The Greek New Testament, Produced at Tyndale House' were added\n(2018-06-01) OSHB morphology has been added\n(2017-01-11) 4.6.0 version\n(2016-11-20) Code correction for the new version\n(2016-09-26) -\n(2016-09-25) cognate_strong_numbers\n(2016-06-17) -\n(2016-04-12) Style correction\n(2015-03-14) Fixed links\n(2015-01-25) Changed style color\n(2015-01-18) Fixed Strong's numbers links",
       "def": true,
       "aln": "en",
       "url": [
@@ -41622,8 +41622,8 @@
       "des": "The Complete Word Study Dictionary",
       "inf": "© 1992 By AMG International, Inc. <br/>\nChattanooga, TN 37422, U.S.A. <br/>\nRevised edition, 1993 <br/>\n<br/>\nBased on the lexicon of Edward Robinson (as revised by Alexander Negris and John Duncan), with constant reference to and citations from the works of John Parkhurst and Hermann Cremer. Greek words in the text are transliterated and coded throughout according to the numbering system found in James Strong's <i>Exhaustive Concordance of the Bible</i>. <br/>\n<br/>\nGeneral Editor: Spiros Zodhiates, Th.D. <br/>\nManaging Editor: Warren Baker, D.R.E. <br/>\nAssociate Editor: Rev. George Hadjiantoniou, Ph.D. \n",
       "fil": "CWSD.dictionary",
-      "upd": "2018-06-25",
-      "cmt": "(2017-12-25) Published",
+      "upd": "2026-12-02",
+      "cmt": "(2026-12-02) short_definition updated\n(2017-12-25) Published",
       "aln": "en",
       "url": [
         "{cdn}CWSD.dictionary",
@@ -41634,7 +41634,7 @@
         "{1gb}CWSD.dictionary",
         "{p4}CWSD.dictionary"
       ],
-      "siz": "4.7M"
+      "siz": "4.6M"
     },
     {
       "abr": "SHIF-к",
@@ -56476,7 +56476,8 @@
         "{1gb}LvGluck8",
         "{p4}LvGluck8"
       ],
-      "siz": "2.6M"
+      "siz": "2.6M",
+      "hid": true
     },
     {
       "abr": "Н.Т.Райт",
@@ -82973,6 +82974,46 @@
         "{p4}NTBT"
       ],
       "siz": "23.5M"
+    },
+    {
+      "abr": "LG1",
+      "lng": "lv",
+      "des": "Glika Bībele 1. izdevums",
+      "inf": "Latvian Gluck 1st edition – Glika Bībele 1. izdevums <br/>\r\nPublic Domain <br/>\r\nLatvijas Bībeles Savienība (Latvian Bible Union) <br/>\r\nLatvian — Latviešu Valoda",
+      "fil": "LG1",
+      "upd": "2026-12-03",
+      "cmt": "(2026-12-03) Published",
+      "bkq": "66",
+      "url": [
+        "{cdn}LG1",
+        "{cdn2}LG1",
+        "{gh}LG1",
+        "{mz}LG1",
+        "{inf}LG1",
+        "{1gb}LG1",
+        "{p4}LG1"
+      ],
+      "siz": "2.4M"
+    },
+    {
+      "abr": "LG8",
+      "lng": "lv",
+      "des": "Glika Bībele 8. izdevums",
+      "inf": "Latvian Gluck 8th edition – <br/>\r\nGlika Bībele 8. izdevums © Latvijas Bībeles Savienība (Latvian Bible Union) <br/>\r\nLatvian — Latviešu Valoda",
+      "fil": "LG8",
+      "upd": "2026-12-03",
+      "cmt": "(2026-12-03) Published",
+      "bkq": "66",
+      "url": [
+        "{cdn}LG8",
+        "{cdn2}LG8",
+        "{gh}LG8",
+        "{mz}LG8",
+        "{inf}LG8",
+        "{1gb}LG8",
+        "{p4}LG8"
+      ],
+      "siz": "2.6M"
     },
     {
       "abr": "BiblioChronos Bozhenko 2025",
