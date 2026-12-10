@@ -1,5 +1,5 @@
 {
-  "version": 8086460,
+  "version": 8086461,
   "hosts": [
     {
       "alias": "cdn",
@@ -83088,6 +83088,20 @@
       "siz": "1K",
       "custom": true,
       "lng": "ru"
+    },
+    {
+      "abr": "Unicidad ",
+      "des": "Unicidad de Dios",
+      "inf": "Doctrina de la unicidad ",
+      "fil": "user-CA0BCD93-39CE-4060-84F1-1DD3B615829A.plan",
+      "url": [
+        "{cdn}user-CA0BCD93-39CE-4060-84F1-1DD3B615829A.plan",
+        "{cdn2}user-CA0BCD93-39CE-4060-84F1-1DD3B615829A.plan",
+        "{gh}user-CA0BCD93-39CE-4060-84F1-1DD3B615829A.plan"
+      ],
+      "siz": "1K",
+      "custom": true,
+      "lng": "es"
     }
   ]
 }
