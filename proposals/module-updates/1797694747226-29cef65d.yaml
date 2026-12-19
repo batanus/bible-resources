@@ -1,0 +1,11 @@
+proposal_type: "module_verse_update"
+request_id: "1797694747226-29cef65d"
+module_name: "Танах, пер. равви Давида Йосифона, 1975 — Новый Завет, под ред. еп. Кассиана (Безобразова), 1970"
+short_name: "Йсф-Кас"
+requested_file_name: "Йсф-Кас"
+book_number: 240
+chapter_number: 19
+verse_number: 2
+old_text: "<pb/><t>И душа без разумения не хороша, и торопливый ногами отступится.</t>"
+new_text: "<pb/><t>И душа без разумения не хороша, и торопливый ногами оступится.</t>"
+submitted_at: "2026-12-19T15:39:07.226Z"
