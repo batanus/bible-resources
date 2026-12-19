@@ -1,0 +1,11 @@
+proposal_type: "module_verse_update"
+request_id: "1797694620096-ed39bf3a"
+module_name: "Танах, Йосифон, Новый Завет, буквальный перевод Винокурова, с выделением слов Иисуса"
+short_name: "Йсф-Вин+"
+requested_file_name: "Йсф-Вин+"
+book_number: 240
+chapter_number: 19
+verse_number: 2
+old_text: "<pb/><t>И душа без разумения не хороша, и торопливый ногами отступится.</t>"
+new_text: "<pb/><t>И душа без разумения не хороша, и торопливый ногами оступится.</t>"
+submitted_at: "2026-12-19T15:37:00.096Z"
