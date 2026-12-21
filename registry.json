@@ -1,5 +1,5 @@
 {
-  "version": 8086460,
+  "version": 8102571,
   "hosts": [
     {
       "alias": "cdn",
@@ -42564,9 +42564,9 @@
       "des": "The Remedy, 2020",
       "inf": "The New Testament Expanded Paraphrase by Timothy R. Jennings, MD <br/>\n© 2020  Come And Reason Ministries, all rights reserved. Permission granted to copy/paste and/or share verses in/to other media.",
       "fil": "Rem",
-      "upd": "2021-05-13",
+      "upd": "2026-12-18",
       "cmt": "(2020-11-09) Psalms and Genesis were added\n(2018-02-06) Published",
-      "bkq": "29",
+      "bkq": "32",
       "url": [
         "{cdn}Rem",
         "{cdn2}Rem",
@@ -42576,7 +42576,7 @@
         "{1gb}Rem",
         "{p4}Rem"
       ],
-      "siz": "878K"
+      "siz": "968K"
     },
     {
       "abr": "Я-Тора",
@@ -46579,9 +46579,7 @@
         "{1gb}iTHESV%2B",
         "{p4}iTHESV%2B"
       ],
-      "siz": "1.9M",
-      "hid": true,
-      "lic": "*"
+      "siz": "1.9M"
     },
     {
       "abr": "iTHESV2+",
@@ -46601,9 +46599,27 @@
         "{1gb}iTHESV2%2B",
         "{p4}iTHESV2%2B"
       ],
-      "siz": "1.6M",
-      "hid": true,
-      "lic": "*"
+      "siz": "1.6M"
+    },
+    {
+      "abr": "iESVTH+",
+      "lng": "en",
+      "des": "The Interliniar English-Greek New Testament (ESV + GNT Produced at Tyndale House, Cambridge)",
+      "inf": "by Dirk Jongkind, Peter Williams <br/>\nNovember 2017 <br/>\n<br/>\nThe Greek New Testament is priceless in its value as it is how God has given us his revelation of the gospel and of Jesus Christ. While a few trusted Greek texts are in print, significant advances have been made in Greek translation studies of the New Testament since a standard text was adopted by academics in 1975. The Greek New Testament, Cambridge Edition has been created under the oversight of editors Dr. Dirk Jongkind (St. Edmund's College, University of Cambridge) and Dr. Peter Williams (Tyndale House, Cambridge). Together with their team, they have taken a rigorously philological approach to reevaluating the standard text—reexamining spelling and paragraph decisions as well as allowing more recent discoveries related to scribal habits to inform editorial decisions. Ideal for students, scholars, and pastors alike, and published to coincide with the 500th anniversary of the Reformation, The Greek New Testament, Cambridge Edition is a groundbreaking contribution to biblical scholarship.\n",
+      "fil": "iESVTH+",
+      "upd": "2018-06-14",
+      "cmt": "(2018-06-14) Published",
+      "bkq": "27",
+      "url": [
+        "{cdn}iESVTH+",
+        "{cdn2}iESVTH+",
+        "{gh}iESVTH+",
+        "{mz}iESVTH%2B",
+        "{inf}iESVTH%2B",
+        "{1gb}iESVTH%2B",
+        "{p4}iESVTH%2B"
+      ],
+      "siz": "1.6M"
     },
     {
       "abr": "GNTTH+",
@@ -46643,9 +46659,7 @@
         "{1gb}THESV.dictionary",
         "{p4}THESV.dictionary"
       ],
-      "siz": "1.8M",
-      "hid": true,
-      "lic": "*"
+      "siz": "1.8M"
     },
     {
       "abr": "LiveAr",
@@ -46783,28 +46797,6 @@
         "{p4}la-fr-J.dictionary"
       ],
       "siz": "3.2M"
-    },
-    {
-      "abr": "iESVTH+",
-      "lng": "en",
-      "des": "The Interliniar English-Greek New Testament (ESV + GNT Produced at Tyndale House, Cambridge)",
-      "inf": "by Dirk Jongkind, Peter Williams <br/>\nNovember 2017 <br/>\n<br/>\nThe Greek New Testament is priceless in its value as it is how God has given us his revelation of the gospel and of Jesus Christ. While a few trusted Greek texts are in print, significant advances have been made in Greek translation studies of the New Testament since a standard text was adopted by academics in 1975. The Greek New Testament, Cambridge Edition has been created under the oversight of editors Dr. Dirk Jongkind (St. Edmund's College, University of Cambridge) and Dr. Peter Williams (Tyndale House, Cambridge). Together with their team, they have taken a rigorously philological approach to reevaluating the standard text—reexamining spelling and paragraph decisions as well as allowing more recent discoveries related to scribal habits to inform editorial decisions. Ideal for students, scholars, and pastors alike, and published to coincide with the 500th anniversary of the Reformation, The Greek New Testament, Cambridge Edition is a groundbreaking contribution to biblical scholarship.\n",
-      "fil": "iESVTH+",
-      "upd": "2018-06-14",
-      "cmt": "(2018-06-14) Published",
-      "bkq": "27",
-      "url": [
-        "{cdn}iESVTH+",
-        "{cdn2}iESVTH+",
-        "{gh}iESVTH+",
-        "{mz}iESVTH%2B",
-        "{inf}iESVTH%2B",
-        "{1gb}iESVTH%2B",
-        "{p4}iESVTH%2B"
-      ],
-      "siz": "1.6M",
-      "hid": true,
-      "lic": "*"
     },
     {
       "abr": "Syriac Fonts",
@@ -53394,7 +53386,7 @@
       "des": "كَلِمَةُ يَهْوَهْ إِيلْوهِيم إلَهُ آبْرَاهَام وَإِسْحاق وَيَعْقُوب.",
       "inf": "Smith Van Dyck Bible with original Names of our God.",
       "fil": "SVDONG",
-      "upd": "2026-04-06",
+      "upd": "2026-12-15",
       "cmt": "(2026-03-11) Published",
       "bkq": "66",
       "url": [
@@ -76897,8 +76889,8 @@
       "des": "Свята Біблія: Сучасною мовою",
       "inf": "Свята Біблія: Сучасною мовою (УСП) @ 1996, 2019 Bible League International",
       "fil": "УСП'19",
-      "upd": "2026-04-01",
-      "cmt": "[2026-04-01] Дрібні корекції дефектів\n[2024-09-01] Дрібні корекції дефектів, помічених при власному читанні помічених при власному читанні (Д.Долганенко):\n- \"як праведних так і неправедних\" → \"як праведних, так і неправедних\" (Дії 24:15).\n- Квадратні дужки замінені круглими (Мар 16:8, Лук 9:54,55-56,11:2,11:22; Ін 5:3; Дії 24:7-8).\n- \"Дорогою Господньою, який\" → \"Дорогою Господньою, яку\" (Дії 24:14).\n- \"замисли ... не приховувати води\" → \"замисли ... приховувати води\" (Іс 32:6).\n- \"ви палатиме\" → \"ви палатимете\" (Наум 1:10).\n- \"усі церкви, яка належать\" → \"усім церквам, які належать\" (Рим 16:4).\n- \"буде молитиметься\" → \"молитиметься\" (Іс 62:6).\n- \"найкращі лози посадив.:\" → \"найкращі лози посадив.\" (Іс 5:2).\n- \"Якби я зголоднів\" → \"Якби Я зголоднів\" (Пс 50:12).\n- \"бо за вашим міркуванням, розділення церкви є ознакою істинних послідовників Христових\" → \"бо розділення церкви за вашим міркуванням є ознакою істинних послідовників Христових\" (1Кор 11:19).\n- \"в мене не має вибору\" → \"в мене немає вибору\" (1Кор 9:17).\n- \"на ймення, Тит Юст\" → \"на ймення Тит Юст\" (Дії 18:8).ʼ\n- \"від вернулися\" → \"відвернулися\" (Евр 6:4).\n- \"і хвилі кататися\" → \"і хвилі котяться\" (Пс 93:3).\n- \"польовий командир\" → \"воєначальник\" (2Цар 18:37).\n- \"полководців\" → \"воєначальників\" (2Цар 18:17).\n- \"ви піде\" → \"ви підете\" (Ам 6:7).\n- \"Побачите це на власні очі, ... не їстимете\" → \"Побачиш це на власні очі, ... не їстимеш\".\n- \"хворів на коросту\" → \"хворів на проказу\" (2Цар 5:1).\n- \"йому здаватиметься, що він мудрий\" → \"щоб йому не здавалосяся, що він мудрий\" (Пр 26:5).\n- \"аніж з лукавими устами, та дурний\" → \"той, хто має лукаві уста та дурний\" (Пр 19:1).\n- \"Адонія, син Хаґґіта\" → \"Адонія, син Хаґґіт\" (1Цар 2:13).\n- \"Його Ісуса переправилися на інший берег озера\" → \"Його переправили на інший берег озера\" (Мат 16:5).\n- \"Він гадки про добро ніколи він не мав\" → \"Він гадки про добро ніколи і не мав\" (Пс 109:16).\n(2022-10-28) Исправлена ошибка в выделении слов Иисуса\n(2022-10-25) Добавлено выделение слов Иисуса\n(2022-10-18) Выложен",
+      "upd": "2026-12-15",
+      "cmt": "(2026-12-15) Зроблені зміни:\nНеeм 5:7: Закриваючі лапки перенесені на речення назад.\nНеeм 6:9: Закриваючі лапки перенесені на кінець вірша 8.\nПс 51:18: нетакі → не такі\nПс 112:7: виріть → вірить\nПс 114:7: ? → !\nПр 29:17: видалено повторення \"і він\"\nПр 29:18: видалено повторення \"народ\"\nПр 30:7: тебе → Тебе\nІс 7:1: син Йотама та онук Уззії був царем Юдеї → син Йотама та онук Уззії, був царем Юдеї\nІс 48:1: клянуть я → клянутьcя\nІс 48:3: Давно Я вам, прорік усе → Давно Я вам прорік усе\nІс 50:1: а матір вашу вислано ваші вчинки → а матір вашу вислано за ваші вчинки\nІс 53:12: таким же, як злочинці вистраждав кару → таким же, як злочинці, вистраждав кару\nЛук 15:20: видалені зайві лапки »\nЛук 16:19: скориговане маркування слів Ісуса\n(2026-04-01) Дрібні корекції дефектів\n(2024-09-01) Дрібні корекції дефектів, помічених при власному читанні помічених при власному читанні (Д.Долганенко):\n- \"як праведних так і неправедних\" → \"як праведних, так і неправедних\" (Дії 24:15).\n- Квадратні дужки замінені круглими (Мар 16:8, Лук 9:54,55-56,11:2,11:22; Ін 5:3; Дії 24:7-8).\n- \"Дорогою Господньою, який\" → \"Дорогою Господньою, яку\" (Дії 24:14).\n- \"замисли ... не приховувати води\" → \"замисли ... приховувати води\" (Іс 32:6).\n- \"ви палатиме\" → \"ви палатимете\" (Наум 1:10).\n- \"усі церкви, яка належать\" → \"усім церквам, які належать\" (Рим 16:4).\n- \"буде молитиметься\" → \"молитиметься\" (Іс 62:6).\n- \"найкращі лози посадив.:\" → \"найкращі лози посадив.\" (Іс 5:2).\n- \"Якби я зголоднів\" → \"Якби Я зголоднів\" (Пс 50:12).\n- \"бо за вашим міркуванням, розділення церкви є ознакою істинних послідовників Христових\" → \"бо розділення церкви за вашим міркуванням є ознакою істинних послідовників Христових\" (1Кор 11:19).\n- \"в мене не має вибору\" → \"в мене немає вибору\" (1Кор 9:17).\n- \"на ймення, Тит Юст\" → \"на ймення Тит Юст\" (Дії 18:8).ʼ\n- \"від вернулися\" → \"відвернулися\" (Евр 6:4).\n- \"і хвилі кататися\" → \"і хвилі котяться\" (Пс 93:3).\n- \"польовий командир\" → \"воєначальник\" (2Цар 18:37).\n- \"полководців\" → \"воєначальників\" (2Цар 18:17).\n- \"ви піде\" → \"ви підете\" (Ам 6:7).\n- \"Побачите це на власні очі, ... не їстимете\" → \"Побачиш це на власні очі, ... не їстимеш\".\n- \"хворів на коросту\" → \"хворів на проказу\" (2Цар 5:1).\n- \"йому здаватиметься, що він мудрий\" → \"щоб йому не здавалосяся, що він мудрий\" (Пр 26:5).\n- \"аніж з лукавими устами, та дурний\" → \"той, хто має лукаві уста та дурний\" (Пр 19:1).\n- \"Адонія, син Хаґґіта\" → \"Адонія, син Хаґґіт\" (1Цар 2:13).\n- \"Його Ісуса переправилися на інший берег озера\" → \"Його переправили на інший берег озера\" (Мат 16:5).\n- \"Він гадки про добро ніколи він не мав\" → \"Він гадки про добро ніколи і не мав\" (Пс 109:16).\n(2022-10-28) Исправлена ошибка в выделении слов Иисуса\n(2022-10-25) Добавлено выделение слов Иисуса\n(2022-10-18) Выложен",
       "bkq": "66",
       "url": [
         "{cdn}УСП'19",
@@ -76909,7 +76901,7 @@
         "{1gb}%D0%A3%D0%A1%D0%9F%2719",
         "{p4}%D0%A3%D0%A1%D0%9F%2719"
       ],
-      "siz": "2.7M"
+      "siz": "2.6M"
     },
     {
       "abr": "OSSB'18",
@@ -77704,7 +77696,7 @@
       "des": "Библейские переводы Андрея Десницкого",
       "inf": "Вы можете свободно читать и в любых объемах цитировать мои переводы в некоммерческих изданиях, указав авторство. Использовать их в коммерческих изданиях (тех, за которые вы получаете деньги) вы можете только по моему письменному разрешению, пишите на адрес ailoyros@gmail.com. Изменять (т.е. редактировать) эти переводы запрещено.\n<br/>Эл. почта: <a href='mailto:ailoyros@gmail.com'>ailoyros@gmail.com</a>\n<br/>Cайт: <a href='http://Desnitsky.net'>Desnitsky.net</a>",
       "fil": "Десн",
-      "upd": "2026-09-08",
+      "upd": "2026-12-18",
       "cmt": "(2024-04-26) Добавлено Откровение. Версия перевода обновлена.\n(2023-02-28) Выложен",
       "bkq": "50",
       "url": [
@@ -77716,7 +77708,7 @@
         "{1gb}%D0%94%D0%B5%D1%81%D0%BD",
         "{p4}%D0%94%D0%B5%D1%81%D0%BD"
       ],
-      "siz": "1.6M"
+      "siz": "1.5M"
     },
     {
       "abr": "NBLA'05",
@@ -83014,6 +83006,26 @@
         "{p4}LG8"
       ],
       "siz": "2.6M"
+    },
+    {
+      "abr": "GPGNT",
+      "lng": "grc",
+      "des": "Byzantine Textform, Guardian Press 2026 (Robinson-Pierpont 2026 base text) with apparatus",
+      "inf": "Dodson, J. Jeffrey, and Dwayne Green, eds. The Greek New Testament According to the Byzantine Text. \n<br/> Guardian Press, 2026. \n<br/> https://greeknt.org/.",
+      "fil": "GPGNT",
+      "upd": "2026-12-18",
+      "cmt": "(2026-12-18) Published",
+      "bkq": "27",
+      "url": [
+        "{cdn}GPGNT",
+        "{cdn2}GPGNT",
+        "{gh}GPGNT",
+        "{mz}GPGNT",
+        "{inf}GPGNT",
+        "{1gb}GPGNT",
+        "{p4}GPGNT"
+      ],
+      "siz": "990K"
     },
     {
       "abr": "BiblioChronos Bozhenko 2025",
