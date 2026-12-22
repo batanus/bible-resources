@@ -7,9 +7,17 @@
       "download_url": "https://raw.githubusercontent.com/batanus/bible-resources/main/modules/Bib-Chronos-Bozhenko-2025-android.plan.zip",
       "file_name": "Bib-Chronos-Bozhenko-2025-android.plan.zip",
       "language_code": "ru",
-      "description": "Хронологический порядок библейских событий.",
-      "update_date": "2025-12-11",
-      "update_info": "(2025-12-11) Published"
+      "description": "Библиохронос — Исследовательский",
+      "update_date": "2026-12-22",
+      "update_info": "(2026-12-22) Обновлено: Библиохронос — Исследовательский, редакция 2027 года.\n(2025-12-11) Published"
+    },
+    {
+      "download_url": "https://raw.githubusercontent.com/batanus/bible-resources/main/modules/Bibliochronos-O-android.plan.zip",
+      "file_name": "Bibliochronos-O-android.plan.zip",
+      "language_code": "ru",
+      "description": "Библиохронос — Ознакомительный",
+      "update_date": "2026-12-22",
+      "update_info": "(2026-12-22) Published"
     }
   ]
 }
