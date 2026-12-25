@@ -1,0 +1,56 @@
+name: Publish to R2
+
+# Every push to main puts the modules and the catalog on https://modules.study-bible.co, where the app downloads them.
+# Needs the R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY secrets (Object Read & Write on the study-bible-modules bucket).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'modules/**'
+      - registry.json
+      - registry.zip
+      - Medvedev.registry.json
+      - .github/workflows/publish.yml
+  workflow_dispatch:
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      BUCKET: r2:study-bible-modules
+      RCLONE_CONFIG_R2_TYPE: s3
+      RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+      RCLONE_CONFIG_R2_REGION: auto
+      RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+      RCLONE_CONFIG_R2_ENDPOINT: https://1fdd5de39e338afde7fc3dd6881fe59f.r2.cloudflarestorage.com
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      RCLONE_CHECKSUM: 'true'
+      RCLONE_HEADER_UPLOAD: 'Cache-Control: public, max-age=300'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the catalog
+        run: python3 .github/scripts/check_registry.py
+
+      - name: Install rclone
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+
+      - name: Upload new and changed modules
+        run: rclone copy modules "$BUCKET/modules" --transfers 16 --stats-one-line -v
+
+      # After the modules, so the catalog never points to a file that is not there yet
+      - name: Upload the catalog
+        run: |
+          rclone copyto registry.zip "$BUCKET/registry.zip" -v
+          rclone copyto Medvedev.registry.json "$BUCKET/Medvedev.registry.json" -v
+
+      # large/ is not touched: it holds modules over GitHub's 100 MB limit, uploaded by hand
+      - name: Delete removed modules
+        run: rclone sync modules "$BUCKET/modules" --max-delete 50 -v
