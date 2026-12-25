@@ -2,14 +2,26 @@
   "version": 8086461,
   "hosts": [
     {
+      "alias": "cdn",
+      "path": "https://cdn.jsdelivr.net/gh/batanus/bible-resources@main/modules/%s.zip",
+      "priority": 3,
+      "weight": 100
+    },
+    {
+      "alias": "cdn2",
+      "path": "https://cdn.statically.io/gh/batanus/bible-resources@main/modules/%s.zip",
+      "priority": 3,
+      "weight": 100
+    },
+    {
       "alias": "gh",
-      "path": "https://modules.study-bible.co/modules/%s.zip",
+      "path": "https://raw.githubusercontent.com/batanus/bible-resources/main/modules/%s.zip",
       "priority": 3,
       "weight": 50
     },
     {
       "alias": "release",
-      "path": "https://modules.study-bible.co/large/%s.zip",
+      "path": "https://github.com/batanus/bible-resources/releases/download/1.0/%s.zip",
       "priority": 3,
       "weight": 30
     },

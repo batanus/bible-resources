@@ -11,7 +11,7 @@ name: Update Bible Resources Registry
 #   - Version Protection: Keeps local module files if their version ('upd') is newer than remote.
 #   - Fallback Download: Tries multiple mirror servers if the primary registry host is down.
 #   - Diff Verification: Prevents empty PRs by verifying actual file changes before committing.
-#   - Own copy first: new modules get a URL on modules.study-bible.co (the {gh} host).
+#   - CDN Integration: Automatically injects CDN/GitHub proxy URLs into module definitions.
 #
 # Configuration:
 #   - MODULES_WITHOUT_HID: List of modules that should NOT have 'hid' property
@@ -305,6 +305,7 @@ jobs:
           
           python3 << 'PYTHON_MERGE'
           import json
+          import re
           
           # List of modules that should NOT have 'hid' property updated
           # These modules have custom visibility settings that should be preserved
@@ -324,7 +325,7 @@ jobs:
           # Merge strategy:
           # 1. Keep old hosts + add any new hosts from external source
           # 2. Update module metadata (des, upd, lng, etc.) from new registry
-          # 3. Keep old URLs for existing modules, add our URL + external URLs for new modules
+          # 3. Keep old URLs for existing modules, add CDN URLs + external URLs for new modules
           # 4. Preserve modules marked as custom: true even if they're removed from external registry
           
           # Step 1: Merge hosts
@@ -336,6 +337,33 @@ jobs:
           for alias, host in new_hosts.items():
               if alias not in old_hosts:
                   merged_hosts.append(host)
+          
+          # Helper function to parse size string (e.g., "45.2M", "1.5K", "123")
+          def parse_size_mb(size_str):
+              """Parse size string and return size in MB"""
+              if not size_str:
+                  return 0
+              
+              size_str = str(size_str).strip().upper()
+              
+              # Extract number and unit
+              match = re.match(r'^([\d.]+)\s*([KMG]?)$', size_str)
+              if not match:
+                  return 0
+              
+              value = float(match.group(1))
+              unit = match.group(2)
+              
+              # Convert to MB
+              if unit == 'K':
+                  return value / 1024  # KB to MB
+              elif unit == 'M':
+                  return value
+              elif unit == 'G':
+                  return value * 1024  # GB to MB
+              else:
+                  # Assume bytes
+                  return value / (1024 * 1024)
           
           # Step 2: Merge modules
           old_modules = {item['abr']: item for item in old_registry.get('downloads', [])}
@@ -374,7 +402,7 @@ jobs:
                   
                   merged_downloads.append(merged_module)
               else:
-                  # New module: add our own URL at the beginning
+                  # New module: add CDN URLs at the beginning
                   merged_module = new_module.copy()
                   
                   # Handle 'hid' property for modules in exclusion list
@@ -387,11 +415,26 @@ jobs:
                   # Get module filename
                   module_file = merged_module.get('fil', '')
                   
+                  # Get module size and parse it
+                  size_str = merged_module.get('siz', '0')
+                  size_mb = parse_size_mb(size_str)
+                  
+                  # Prepare CDN URLs to prepend
+                  cdn_urls = []
+                  
+                  # Only add {cdn} if size is less than or equal to 50MB
+                  if size_mb <= 50:
+                      cdn_urls.append(f"{{cdn}}{module_file}")
+                  
+                  # Always add {cdn2} and {gh}
+                  cdn_urls.append(f"{{cdn2}}{module_file}")
+                  cdn_urls.append(f"{{gh}}{module_file}")
+                  
                   # Get existing URLs from external source
                   existing_urls = merged_module.get('url', [])
                   
-                  # Our own copy goes first
-                  merged_module['url'] = [f"{{gh}}{module_file}"] + existing_urls
+                  # Prepend CDN URLs to the beginning
+                  merged_module['url'] = cdn_urls + existing_urls
                   
                   print(f"✅ Added new module: {abr}")
                   

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Stops the publish if the catalog is broken or lists a module that nobody else hosts and that has no file here."""
+"""Stops the publish if the catalog is broken or lists a module that only we host and that has no file here."""
 import json
 import sys
 import zipfile
 from pathlib import Path
 
-OWN_HOST = "https://modules.study-bible.co/"
+OWN = ("batanus/bible-resources", "modules.study-bible.co")
 
 registry = json.loads(Path("registry.json").read_text(encoding="utf-8-sig"))
 with zipfile.ZipFile("registry.zip") as archive:
@@ -15,24 +15,15 @@ if zipped != registry:
 if len(registry["downloads"]) < 3000:
     sys.exit(f"Only {len(registry['downloads'])} modules in registry.json")
 
-hosts = {"{%s}" % host["alias"]: host["path"] for host in registry["hosts"]}
-own = f"{OWN_HOST}modules/%s.zip"
-if own not in hosts.values():
-    sys.exit(f"No host with the path {own}")
+own_aliases = {"{%s}" % host["alias"] for host in registry["hosts"] if any(own in host["path"] for own in OWN)}
 
 errors = []
 for module in registry["downloads"]:
-    paths = {}
-    for url in module.get("url", []):
-        alias, _, name = url.partition("}")
-        if alias + "}" in hosts:
-            paths[hosts[alias + "}"]] = name
-    if own not in paths or Path("modules", paths[own] + ".zip").is_file():
-        continue
-    if all(path.startswith(OWN_HOST) for path in paths):
+    urls = [url.partition("}") for url in module.get("url", [])]
+    if all(alias + "}" in own_aliases for alias, _, _ in urls) and not any(
+        Path("modules", name + ".zip").is_file() for _, _, name in urls
+    ):
         errors.append(module["fil"])
-    else:
-        print(f"No file for {module['fil']}, only other mirrors have it")
 
 if errors:
     sys.exit("No file for: " + ", ".join(errors))
