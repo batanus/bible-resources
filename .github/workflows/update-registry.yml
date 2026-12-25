@@ -915,7 +915,7 @@ jobs:
           commit-message: 'chore: update registry and modules'
           title: ${{ steps.create_pr.outputs.pr_title }}
           body-path: /tmp/pr_summary.md
-          branch: registry-update-${{ github.run_number }}
+          branch: registry-update
           delete-branch: true
           labels: |
             automated
