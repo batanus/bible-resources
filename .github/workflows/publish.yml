@@ -31,7 +31,7 @@ jobs:
       RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       RCLONE_CHECKSUM: 'true'
-      RCLONE_HEADER_UPLOAD: 'Cache-Control: public, max-age=300'
+      CACHE: 'Cache-Control: public, max-age=300'
 
     steps:
       - uses: actions/checkout@v4
@@ -43,14 +43,14 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
 
       - name: Upload new and changed modules
-        run: rclone copy modules "$BUCKET/modules" --transfers 16 --stats-one-line -v
+        run: rclone copy modules "$BUCKET/modules" --header-upload "$CACHE" --transfers 16 --stats-one-line -v
 
       # After the modules, so the catalog never points to a file that is not there yet
       - name: Upload the catalog
         run: |
-          rclone copyto registry.zip "$BUCKET/registry.zip" -v
-          rclone copyto Medvedev.registry.json "$BUCKET/Medvedev.registry.json" -v
+          rclone copyto registry.zip "$BUCKET/registry.zip" --header-upload "$CACHE" -v
+          rclone copyto Medvedev.registry.json "$BUCKET/Medvedev.registry.json" --header-upload "$CACHE" -v
 
       # large/ is not touched: it holds modules over GitHub's 100 MB limit, uploaded by hand
       - name: Delete removed modules
-        run: rclone sync modules "$BUCKET/modules" --max-delete 50 -v
+        run: rclone sync modules "$BUCKET/modules" --header-upload "$CACHE" --max-delete 50 -v
