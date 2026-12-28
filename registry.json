@@ -93,7 +93,12 @@
         "{1gb}100EJ-p.plan",
         "{p4}100EJ-p.plan"
       ],
-      "siz": "2K"
+      "siz": "2K",
+      "pln": {
+        "day": 100,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "10CD-p",
@@ -137,7 +142,12 @@
         "{1gb}10CD-p.plan",
         "{p4}10CD-p.plan"
       ],
-      "siz": "58K"
+      "siz": "58K",
+      "pln": {
+        "day": 365,
+        "itm": 10,
+        "tst": "all"
+      }
     },
     {
       "abr": "2000",
@@ -201,7 +211,12 @@
         "{1gb}2016c-p.plan",
         "{p4}2016c-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 366,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "2016-p",
@@ -378,7 +393,12 @@
         "{1gb}250-p.plan",
         "{p4}250-p.plan"
       ],
-      "siz": "4K"
+      "siz": "4K",
+      "pln": {
+        "day": 250,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "71IS-p",
@@ -422,7 +442,12 @@
         "{1gb}71IS-p.plan",
         "{p4}71IS-p.plan"
       ],
-      "siz": "2K"
+      "siz": "2K",
+      "pln": {
+        "day": 71,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
       "abr": "720BL-p",
@@ -466,7 +491,12 @@
         "{1gb}720BL-p.plan",
         "{p4}720BL-p.plan"
       ],
-      "siz": "14K"
+      "siz": "14K",
+      "pln": {
+        "day": 720,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "AA",
@@ -826,7 +856,12 @@
         "{1gb}AGV-p.plan",
         "{p4}AGV-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 364,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "AHRC",
@@ -2826,7 +2861,12 @@
         "{1gb}BinY-p.plan",
         "{p4}BinY-p.plan"
       ],
-      "siz": "26K"
+      "siz": "26K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "Bio121-p",
@@ -2870,7 +2910,12 @@
         "{1gb}Bio121-p.plan",
         "{p4}Bio121-p.plan"
       ],
-      "siz": "4K"
+      "siz": "4K",
+      "pln": {
+        "day": 121,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "BISH",
@@ -4416,7 +4461,12 @@
         "{1gb}CAN-p.plan",
         "{p4}CAN-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "CAONT",
@@ -5060,7 +5110,12 @@
         "{1gb}CDL-p.plan",
         "{p4}CDL-p.plan"
       ],
-      "siz": "12K"
+      "siz": "12K",
+      "pln": {
+        "day": 313,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "CEB",
@@ -5820,7 +5875,12 @@
         "{1gb}CNT3-p.plan",
         "{p4}CNT3-p.plan"
       ],
-      "siz": "3K"
+      "siz": "3K",
+      "pln": {
+        "day": 92,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "CNTT",
@@ -6216,7 +6276,12 @@
         "{1gb}CRN-p.plan",
         "{p4}CRN-p.plan"
       ],
-      "siz": "9K"
+      "siz": "9K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "CSB",
@@ -7111,7 +7176,12 @@
         "{1gb}Da-p.plan",
         "{p4}Da-p.plan"
       ],
-      "siz": "17K"
+      "siz": "17K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "DariB",
@@ -7462,7 +7532,12 @@
         "{1gb}DDD-p.plan",
         "{p4}DDD-p.plan"
       ],
-      "siz": "24K"
+      "siz": "24K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "de",
@@ -10229,7 +10304,12 @@
         "{1gb}FLG-p.plan",
         "{p4}FLG-p.plan"
       ],
-      "siz": "23K"
+      "siz": "23K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "Flores-c",
@@ -10451,7 +10531,12 @@
         "{1gb}FS-p.plan",
         "{p4}FS-p.plan"
       ],
-      "siz": "14K"
+      "siz": "14K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "mix"
+      }
     },
     {
       "abr": "G4T-d",
@@ -10649,7 +10734,12 @@
         "{1gb}GD-p.plan",
         "{p4}GD-p.plan"
       ],
-      "siz": "2K"
+      "siz": "2K",
+      "pln": {
+        "day": 45,
+        "itm": 2,
+        "tst": "nt"
+      }
     },
     {
       "abr": "Geez",
@@ -10953,7 +11043,12 @@
         "{1gb}Gold-p.plan",
         "{p4}Gold-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "GoldV-p",
@@ -10996,7 +11091,12 @@
         "{1gb}GoldV-p.plan",
         "{p4}GoldV-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "Gos5-p",
@@ -11040,7 +11140,12 @@
         "{1gb}Gos5-p.plan",
         "{p4}Gos5-p.plan"
       ],
-      "siz": "1K"
+      "siz": "1K",
+      "pln": {
+        "day": 30,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "GOTS",
@@ -11900,7 +12005,12 @@
         "{1gb}HIST-p.plan",
         "{p4}HIST-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "HIX",
@@ -13125,7 +13235,12 @@
         "{1gb}Jesus-p.plan",
         "{p4}Jesus-p.plan"
       ],
-      "siz": "5K"
+      "siz": "5K",
+      "pln": {
+        "day": 260,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "JFA+",
@@ -15577,7 +15692,12 @@
         "{1gb}LJ-p.plan",
         "{p4}LJ-p.plan"
       ],
-      "siz": "15K"
+      "siz": "15K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "LND",
@@ -15678,7 +15798,12 @@
         "{1gb}Look-p.plan",
         "{p4}Look-p.plan"
       ],
-      "siz": "21K"
+      "siz": "21K",
+      "pln": {
+        "day": 300,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "LOT",
@@ -15779,7 +15904,12 @@
         "{1gb}LS-p.plan",
         "{p4}LS-p.plan"
       ],
-      "siz": "25K"
+      "siz": "25K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "LTKJV",
@@ -19213,7 +19343,12 @@
         "{1gb}NT6-p.plan",
         "{p4}NT6-p.plan"
       ],
-      "siz": "3K"
+      "siz": "3K",
+      "pln": {
+        "day": 183,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "NTB",
@@ -19494,7 +19629,12 @@
         "{1gb}NT-p.plan",
         "{p4}NT-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "NTPB",
@@ -20178,7 +20318,12 @@
         "{1gb}ON2-p.plan",
         "{p4}ON2-p.plan"
       ],
-      "siz": "13K"
+      "siz": "13K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "ONDB",
@@ -20242,7 +20387,12 @@
         "{1gb}ON-p.plan",
         "{p4}ON-p.plan"
       ],
-      "siz": "14K"
+      "siz": "14K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "OPM",
@@ -20506,7 +20656,12 @@
         "{1gb}OT-p.plan",
         "{p4}OT-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
       "abr": "OTQNT",
@@ -20608,7 +20763,12 @@
         "{1gb}OY-p.plan",
         "{p4}OY-p.plan"
       ],
-      "siz": "26K"
+      "siz": "26K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "PaBa",
@@ -21440,7 +21600,12 @@
         "{1gb}PON-p.plan",
         "{p4}PON-p.plan"
       ],
-      "siz": "18K"
+      "siz": "18K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "Pool-c",
@@ -21599,7 +21764,12 @@
         "{1gb}PS-p.plan",
         "{p4}PS-p.plan"
       ],
-      "siz": "3K"
+      "siz": "3K",
+      "pln": {
+        "day": 150,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
       "abr": "PS-PR-p",
@@ -21643,7 +21813,12 @@
         "{1gb}PS-PR-p.plan",
         "{p4}PS-PR-p.plan"
       ],
-      "siz": "2K"
+      "siz": "2K",
+      "pln": {
+        "day": 31,
+        "itm": 2,
+        "tst": "ot"
+      }
     },
     {
       "abr": "PST",
@@ -22145,7 +22320,12 @@
         "{1gb}RMMC-p.plan",
         "{p4}RMMC-p.plan"
       ],
-      "siz": "23K"
+      "siz": "23K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "RNKJV",
@@ -22365,7 +22545,12 @@
         "{1gb}RR-p.plan",
         "{p4}RR-p.plan"
       ],
-      "siz": "17K"
+      "siz": "17K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "RSB",
@@ -24510,7 +24695,12 @@
         "{1gb}Story-p.plan",
         "{p4}Story-p.plan"
       ],
-      "siz": "3K"
+      "siz": "3K",
+      "pln": {
+        "day": 155,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "STR+",
@@ -24653,7 +24843,12 @@
         "{1gb}STR-p.plan",
         "{p4}STR-p.plan"
       ],
-      "siz": "13K"
+      "siz": "13K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "STT",
@@ -24791,7 +24986,12 @@
         "{1gb}Surv61-p.plan",
         "{p4}Surv61-p.plan"
       ],
-      "siz": "3K"
+      "siz": "3K",
+      "pln": {
+        "day": 61,
+        "itm": 2,
+        "tst": "mix"
+      }
     },
     {
       "abr": "SUS",
@@ -25487,7 +25687,12 @@
         "{1gb}THM-p.plan",
         "{p4}THM-p.plan"
       ],
-      "siz": "9K"
+      "siz": "9K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "Thro-p",
@@ -25530,7 +25735,12 @@
         "{1gb}Thro-p.plan",
         "{p4}Thro-p.plan"
       ],
-      "siz": "12K"
+      "siz": "12K",
+      "pln": {
+        "day": 366,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "Tichy",
@@ -27866,7 +28076,12 @@
         "{1gb}V-p.plan",
         "{p4}V-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "VSUZ",
@@ -28320,7 +28535,12 @@
         "{1gb}WIS-p.plan",
         "{p4}WIS-p.plan"
       ],
-      "siz": "1K"
+      "siz": "1K",
+      "pln": {
+        "day": 60,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
       "abr": "WIU",
@@ -28384,7 +28604,12 @@
         "{1gb}WJ-p.plan",
         "{p4}WJ-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 364,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "WLC",
@@ -28840,7 +29065,12 @@
         "{1gb}XMS-p.plan",
         "{p4}XMS-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "XTDNT",
@@ -36141,7 +36371,12 @@
         "{1gb}Chron-p.plan",
         "{p4}Chron-p.plan"
       ],
-      "siz": "14K"
+      "siz": "14K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "BG'1940",
@@ -37283,7 +37518,12 @@
         "{1gb}GBP-p.plan",
         "{p4}GBP-p.plan"
       ],
-      "siz": "12K"
+      "siz": "12K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "LSJ",
@@ -39335,7 +39575,12 @@
         "{1gb}MLV-p.plan",
         "{p4}MLV-p.plan"
       ],
-      "siz": "2K"
+      "siz": "2K",
+      "pln": {
+        "day": 54,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "WLCa",
@@ -41730,7 +41975,12 @@
         "{1gb}BMS-p.plan",
         "{p4}BMS-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "SBB-p",
@@ -41806,7 +42056,12 @@
         "{1gb}SBB-p.plan",
         "{p4}SBB-p.plan"
       ],
-      "siz": "20K"
+      "siz": "20K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "RP'2018",
@@ -42070,7 +42325,12 @@
         "{1gb}B234-p.plan",
         "{p4}B234-p.plan"
       ],
-      "siz": "5K"
+      "siz": "5K",
+      "pln": {
+        "day": 234,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "GNTD",
@@ -50587,7 +50847,12 @@
         "{1gb}Horner-p.plan",
         "{p4}Horner-p.plan"
       ],
-      "siz": "91K"
+      "siz": "91K",
+      "pln": {
+        "day": 365,
+        "itm": 10,
+        "tst": "all"
+      }
     },
     {
       "abr": "LTT'15",
@@ -51194,7 +51459,12 @@
         "{1gb}OT%2BNT%2BPoetic-1Y.plan",
         "{p4}OT%2BNT%2BPoetic-1Y.plan"
       ],
-      "siz": "19K"
+      "siz": "19K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "TDV'08",
@@ -51738,7 +52008,12 @@
         "{1gb}%C3%96AB%2723-p.plan",
         "{p4}%C3%96AB%2723-p.plan"
       ],
-      "siz": "22K"
+      "siz": "22K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "ÖAB'24-p",
@@ -51762,7 +52037,12 @@
         "{1gb}%C3%96AB%2724-p.plan",
         "{p4}%C3%96AB%2724-p.plan"
       ],
-      "siz": "35K"
+      "siz": "35K",
+      "pln": {
+        "day": 366,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "ÖAB'25-p",
@@ -51786,7 +52066,12 @@
         "{1gb}%C3%96AB%2725-p.plan",
         "{p4}%C3%96AB%2725-p.plan"
       ],
-      "siz": "37K"
+      "siz": "37K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "ÖAB'26-p",
@@ -51810,7 +52095,12 @@
         "{1gb}%C3%96AB%2726-p.plan",
         "{p4}%C3%96AB%2726-p.plan"
       ],
-      "siz": "36K"
+      "siz": "36K",
+      "pln": {
+        "day": 366,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "ÖAB'27-p",
@@ -51834,7 +52124,12 @@
         "{1gb}%C3%96AB%2727-p.plan",
         "{p4}%C3%96AB%2727-p.plan"
       ],
-      "siz": "30K"
+      "siz": "30K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "mix"
+      }
     },
     {
       "abr": "FJNV'12",
@@ -52558,7 +52853,12 @@
         "{1gb}HeslaJB-p.plan",
         "{p4}HeslaJB-p.plan"
       ],
-      "siz": "21K"
+      "siz": "21K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "mix"
+      }
     },
     {
       "abr": "B297-p",
@@ -52601,7 +52901,12 @@
         "{1gb}B297-p.plan",
         "{p4}B297-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 297,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "Goetze",
@@ -53654,7 +53959,12 @@
         "{1gb}Losungen.plan",
         "{p4}Losungen.plan"
       ],
-      "siz": "13K"
+      "siz": "13K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "mix"
+      }
     },
     {
       "abr": "BZJNT",
@@ -54119,7 +54429,12 @@
         "{1gb}OT-NT_313.plan",
         "{p4}OT-NT_313.plan"
       ],
-      "siz": "10K"
+      "siz": "10K",
+      "pln": {
+        "day": 313,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "L1545LH",
@@ -54684,7 +54999,12 @@
         "{1gb}%D0%A7%D0%91%D0%9A%D0%94.plan",
         "{p4}%D0%A7%D0%91%D0%9A%D0%94.plan"
       ],
-      "siz": "19K"
+      "siz": "19K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "Alegreya",
@@ -58291,7 +58611,12 @@
         "{1gb}COC1Y-p.plan",
         "{p4}COC1Y-p.plan"
       ],
-      "siz": "17K"
+      "siz": "17K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "COC2Y-p",
@@ -58308,7 +58633,12 @@
         "{1gb}COC2Y-p.plan",
         "{p4}COC2Y-p.plan"
       ],
-      "siz": "23K"
+      "siz": "23K",
+      "pln": {
+        "day": 730,
+        "itm": 2,
+        "tst": "mix"
+      }
     },
     {
       "abr": "Grace'20-p",
@@ -58862,7 +59192,12 @@
         "{1gb}%D0%A1%D0%95%D0%9B%D0%A6%2723-25.plan",
         "{p4}%D0%A1%D0%95%D0%9B%D0%A6%2723-25.plan"
       ],
-      "siz": "81K"
+      "siz": "81K",
+      "pln": {
+        "day": 428,
+        "itm": 6,
+        "tst": "mix"
+      }
     },
     {
       "abr": "LTV'65",
@@ -59413,7 +59748,12 @@
         "{1gb}PRBVF-p.plan",
         "{p4}PRBVF-p.plan"
       ],
-      "siz": "7K"
+      "siz": "7K",
+      "pln": {
+        "day": 365,
+        "itm": 1,
+        "tst": "all"
+      }
     },
     {
       "abr": "ОБДН-p",
@@ -59430,7 +59770,12 @@
         "{1gb}%D0%9E%D0%91%D0%94%D0%9D-p.plan",
         "{p4}%D0%9E%D0%91%D0%94%D0%9D-p.plan"
       ],
-      "siz": "13K"
+      "siz": "13K",
+      "pln": {
+        "day": 366,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "ОБДН-п",
@@ -59487,7 +59832,12 @@
         "{1gb}Gedeon-p.plan",
         "{p4}Gedeon-p.plan"
       ],
-      "siz": "13K"
+      "siz": "13K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "syc",
@@ -74333,7 +74683,12 @@
         "{1gb}NovChurch.plan",
         "{p4}NovChurch.plan"
       ],
-      "siz": "11K"
+      "siz": "11K",
+      "pln": {
+        "day": 365,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "UV-Jer",
@@ -75507,7 +75862,12 @@
         "{1gb}GNT1Y-p.plan",
         "{p4}GNT1Y-p.plan"
       ],
-      "siz": "6K"
+      "siz": "6K",
+      "pln": {
+        "day": 260,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "РИВ'13",
@@ -76043,7 +76403,12 @@
         "{1gb}%D0%95%D0%A6%D0%97%D0%96-1%D0%B3.plan",
         "{p4}%D0%95%D0%A6%D0%97%D0%96-1%D0%B3.plan"
       ],
-      "siz": "17K"
+      "siz": "17K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "ЕЦЗЖ-366д",
@@ -76070,7 +76435,12 @@
         "{1gb}%D0%95%D0%A6%D0%97%D0%96-366%D0%B4.plan",
         "{p4}%D0%95%D0%A6%D0%97%D0%96-366%D0%B4.plan"
       ],
-      "siz": "17K"
+      "siz": "17K",
+      "pln": {
+        "day": 366,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "RSTJ+",
@@ -77814,7 +78184,12 @@
         "{1gb}ESVSB-p.plan",
         "{p4}ESVSB-p.plan"
       ],
-      "siz": "15K"
+      "siz": "15K",
+      "pln": {
+        "day": 365,
+        "itm": 4,
+        "tst": "all"
+      }
     },
     {
       "abr": "УБД'96",
@@ -79980,7 +80355,12 @@
         "{1gb}OT%2BPSL%2BPV%2BEV%2BNT-1Y.plan",
         "{p4}OT%2BPSL%2BPV%2BEV%2BNT-1Y.plan"
       ],
-      "siz": "57K"
+      "siz": "57K",
+      "pln": {
+        "day": 365,
+        "itm": 6,
+        "tst": "all"
+      }
     },
     {
       "abr": "Dallas_UK",
@@ -81132,7 +81512,12 @@
         "{1gb}BRP-1y.plan",
         "{p4}BRP-1y.plan"
       ],
-      "siz": "20K"
+      "siz": "20K",
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "BRP-2y",
@@ -81167,7 +81552,12 @@
         "{1gb}BRP-2y.plan",
         "{p4}BRP-2y.plan"
       ],
-      "siz": "26K"
+      "siz": "26K",
+      "pln": {
+        "day": 730,
+        "itm": 2,
+        "tst": "all"
+      }
     },
     {
       "abr": "TGLULB",
@@ -83029,7 +83419,12 @@
       "lng": "ru",
       "cmt": "(2026-12-22) Обновлено: Библиохронос — Исследовательский, редакция 2027 года.\n(2026-01-02) User proposed: Хронологический порядок библейских событий.\n(2025-12-11) User proposed: Хронологический порядок библейских событий.",
       "upd": "2026-12-22",
-      "custom": true
+      "custom": true,
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "Bibliochronos-O",
@@ -83045,7 +83440,12 @@
       "lng": "ru",
       "cmt": "(2026-12-22) Published",
       "upd": "2026-12-22",
-      "custom": true
+      "custom": true,
+      "pln": {
+        "day": 365,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "ПСЛ1",
@@ -83059,7 +83459,12 @@
       ],
       "siz": "1K",
       "lng": "ru",
-      "custom": true
+      "custom": true,
+      "pln": {
+        "day": 100,
+        "itm": 1,
+        "tst": "nt"
+      }
     },
     {
       "abr": "BI30",
@@ -83075,7 +83480,12 @@
       "custom": true,
       "lng": "pt",
       "cmt": "(2026-10-04) User proposed: Leitura Mensal Completa da Bíblia",
-      "upd": "2026-10-04"
+      "upd": "2026-10-04",
+      "pln": {
+        "day": 30,
+        "itm": 3,
+        "tst": "all"
+      }
     },
     {
       "abr": "P5",
@@ -83089,7 +83499,12 @@
       ],
       "siz": "2K",
       "custom": true,
-      "lng": "pt"
+      "lng": "pt",
+      "pln": {
+        "day": 187,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
       "abr": "ROM2WEEKS",
@@ -83103,7 +83518,12 @@
       ],
       "siz": "1K",
       "custom": true,
-      "lng": "ru"
+      "lng": "ru",
+      "pln": {
+        "day": 16,
+        "itm": 1,
+        "tst": "nt"
+      }
     }
   ]
 }

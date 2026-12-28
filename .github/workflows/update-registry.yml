@@ -12,6 +12,7 @@ name: Update Bible Resources Registry
 #   - Fallback Download: Tries multiple mirror servers if the primary registry host is down.
 #   - Diff Verification: Prevents empty PRs by verifying actual file changes before committing.
 #   - CDN Integration: Automatically injects CDN/GitHub proxy URLs into module definitions.
+#   - Plan Summaries: Adds days, passages a day and Testaments to visible reading plans ('pln').
 #
 # Configuration:
 #   - MODULES_WITHOUT_HID: List of modules that should NOT have 'hid' property
@@ -785,6 +786,12 @@ jobs:
           python3 .github/scripts/reapply_module_proposals.py \
             --modules "$MODULES_LIST" \
             --summary-path /tmp/pr_summary.md
+
+      # Refresh the short plan summaries ("pln") that the app shows on plan cards.
+      # The merge takes entries from the external registry, which doesn't have them.
+      - name: Describe reading plans
+        if: steps.check_candidates_for_update.outputs.has_changes == 'true'
+        run: python3 .github/scripts/plan_info.py
 
       # Step 8: Verify if files actually changed on disk
       # Checks git status to confirm real changes before creating PR
