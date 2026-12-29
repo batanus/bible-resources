@@ -28,6 +28,8 @@ jobs:
       RCLONE_CONFIG_R2_PROVIDER: Cloudflare
       RCLONE_CONFIG_R2_REGION: auto
       RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+      # This rclone version reads each file back in a way R2 rejects; the last step compares checksums anyway
+      RCLONE_CONFIG_R2_NO_HEAD: 'true'
       RCLONE_CONFIG_R2_ENDPOINT: https://1fdd5de39e338afde7fc3dd6881fe59f.r2.cloudflarestorage.com
       RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
