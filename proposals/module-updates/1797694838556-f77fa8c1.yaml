@@ -1,0 +1,11 @@
+proposal_type: "module_verse_update"
+request_id: "1797694838556-f77fa8c1"
+module_name: "Танах, пер. равви Давида Йосифона, 1975 — Новый Завет, под ред. еп. Кассиана (Безобразова), 1970"
+short_name: "Йсф-Кас"
+requested_file_name: "Йсф-Кас"
+book_number: 240
+chapter_number: 19
+verse_number: 4
+old_text: "<pb/><t>богатство прибавляет много друзей, а с бедным друг его расстается.</t>"
+new_text: "<pb/><t>Богатство прибавляет много друзей, а с бедным друг его расстается.</t>"
+submitted_at: "2026-12-19T15:40:38.556Z"
