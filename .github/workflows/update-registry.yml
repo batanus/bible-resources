@@ -11,7 +11,8 @@ name: Update Bible Resources Registry
 #   - Version Protection: Keeps local module files if their version ('upd') is newer than remote.
 #   - Fallback Download: Tries multiple mirror servers if the primary registry host is down.
 #   - Diff Verification: Prevents empty PRs by verifying actual file changes before committing.
-#   - CDN Integration: Automatically injects CDN/GitHub proxy URLs into module definitions.
+#   - Own copies first: new modules get URLs on Bunny ({cdn}) and Cloudflare R2 ({cdn2}).
+#   - Plan Summaries: Adds days, passages a day and Testaments to visible reading plans ('pln').
 #
 # Configuration:
 #   - MODULES_WITHOUT_HID: List of modules that should NOT have 'hid' property
@@ -305,7 +306,6 @@ jobs:
           
           python3 << 'PYTHON_MERGE'
           import json
-          import re
           
           # List of modules that should NOT have 'hid' property updated
           # These modules have custom visibility settings that should be preserved
@@ -325,7 +325,7 @@ jobs:
           # Merge strategy:
           # 1. Keep old hosts + add any new hosts from external source
           # 2. Update module metadata (des, upd, lng, etc.) from new registry
-          # 3. Keep old URLs for existing modules, add CDN URLs + external URLs for new modules
+          # 3. Keep old URLs for existing modules, add our URLs + external URLs for new modules
           # 4. Preserve modules marked as custom: true even if they're removed from external registry
           
           # Step 1: Merge hosts
@@ -337,33 +337,6 @@ jobs:
           for alias, host in new_hosts.items():
               if alias not in old_hosts:
                   merged_hosts.append(host)
-          
-          # Helper function to parse size string (e.g., "45.2M", "1.5K", "123")
-          def parse_size_mb(size_str):
-              """Parse size string and return size in MB"""
-              if not size_str:
-                  return 0
-              
-              size_str = str(size_str).strip().upper()
-              
-              # Extract number and unit
-              match = re.match(r'^([\d.]+)\s*([KMG]?)$', size_str)
-              if not match:
-                  return 0
-              
-              value = float(match.group(1))
-              unit = match.group(2)
-              
-              # Convert to MB
-              if unit == 'K':
-                  return value / 1024  # KB to MB
-              elif unit == 'M':
-                  return value
-              elif unit == 'G':
-                  return value * 1024  # GB to MB
-              else:
-                  # Assume bytes
-                  return value / (1024 * 1024)
           
           # Step 2: Merge modules
           old_modules = {item['abr']: item for item in old_registry.get('downloads', [])}
@@ -402,7 +375,7 @@ jobs:
                   
                   merged_downloads.append(merged_module)
               else:
-                  # New module: add CDN URLs at the beginning
+                  # New module: add our URLs at the beginning
                   merged_module = new_module.copy()
                   
                   # Handle 'hid' property for modules in exclusion list
@@ -415,26 +388,11 @@ jobs:
                   # Get module filename
                   module_file = merged_module.get('fil', '')
                   
-                  # Get module size and parse it
-                  size_str = merged_module.get('siz', '0')
-                  size_mb = parse_size_mb(size_str)
-                  
-                  # Prepare CDN URLs to prepend
-                  cdn_urls = []
-                  
-                  # Only add {cdn} if size is less than or equal to 50MB
-                  if size_mb <= 50:
-                      cdn_urls.append(f"{{cdn}}{module_file}")
-                  
-                  # Always add {cdn2} and {gh}
-                  cdn_urls.append(f"{{cdn2}}{module_file}")
-                  cdn_urls.append(f"{{gh}}{module_file}")
-                  
                   # Get existing URLs from external source
                   existing_urls = merged_module.get('url', [])
                   
-                  # Prepend CDN URLs to the beginning
-                  merged_module['url'] = cdn_urls + existing_urls
+                  # Prepend our URLs to the beginning
+                  merged_module['url'] = [f"{{cdn}}{module_file}", f"{{cdn2}}{module_file}"] + existing_urls
                   
                   print(f"✅ Added new module: {abr}")
                   
@@ -478,7 +436,7 @@ jobs:
           PYTHON_MERGE
           
       # Step 5: Download zip files for new or updated modules
-      # Uses cdn/gh aliases and validates downloads
+      # Resolves host aliases and validates downloads
       - name: Download new/updated modules
         if: steps.check_candidates_for_update.outputs.has_changes == 'true' && steps.check_candidates_for_update.outputs.modules_count != '0'
         run: |
@@ -786,6 +744,17 @@ jobs:
             --modules "$MODULES_LIST" \
             --summary-path /tmp/pr_summary.md
 
+      # Refresh the short plan summaries ("pln") that the app shows on plan cards.
+      # The merge takes entries from the external registry, which doesn't have them.
+      - name: Describe reading plans
+        if: steps.check_candidates_for_update.outputs.has_changes == 'true'
+        run: python3 .github/scripts/plan_info.py
+
+      # Same for atlases: "map" is the number of maps, and it tells maps from other dictionaries.
+      - name: Mark maps
+        if: steps.check_candidates_for_update.outputs.has_changes == 'true'
+        run: python3 .github/scripts/map_info.py
+
       # Step 8: Verify if files actually changed on disk
       # Checks git status to confirm real changes before creating PR
       # Prevents empty PRs if merges resulted in no effective changes
@@ -915,7 +884,7 @@ jobs:
           commit-message: 'chore: update registry and modules'
           title: ${{ steps.create_pr.outputs.pr_title }}
           body-path: /tmp/pr_summary.md
-          branch: registry-update-${{ github.run_number }}
+          branch: registry-update
           delete-branch: true
           labels: |
             automated
