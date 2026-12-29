@@ -47740,7 +47740,8 @@
       ],
       "siz": "5.5M",
       "hid": true,
-      "lic": "*"
+      "lic": "*",
+      "map": 30
     },
     {
       "abr": "LDS-ru",
@@ -47761,7 +47762,8 @@
         "{p4}LDS-ru.dictionary"
       ],
       "siz": "14.6M",
-      "hid": true
+      "hid": true,
+      "map": 14
     },
     {
       "abr": "LDS-uk",
@@ -47782,7 +47784,8 @@
         "{p4}LDS-uk.dictionary"
       ],
       "siz": "13.2M",
-      "hid": true
+      "hid": true,
+      "map": 14
     },
     {
       "abr": "LDS-pt",
@@ -47802,7 +47805,8 @@
         "{1gb}LDS-pt.dictionary",
         "{p4}LDS-pt.dictionary"
       ],
-      "siz": "13.2M"
+      "siz": "13.2M",
+      "map": 14
     },
     {
       "abr": "LDS-es",
@@ -47822,7 +47826,8 @@
         "{1gb}LDS-es.dictionary",
         "{p4}LDS-es.dictionary"
       ],
-      "siz": "13.7M"
+      "siz": "13.7M",
+      "map": 14
     },
     {
       "abr": "LDS-de",
@@ -47842,7 +47847,8 @@
         "{1gb}LDS-de.dictionary",
         "{p4}LDS-de.dictionary"
       ],
-      "siz": "10.3M"
+      "siz": "10.3M",
+      "map": 14
     },
     {
       "abr": "TNP",
@@ -47881,7 +47887,8 @@
         "{1gb}LDS-it.dictionary",
         "{p4}LDS-it.dictionary"
       ],
-      "siz": "15M"
+      "siz": "15M",
+      "map": 14
     },
     {
       "abr": "LDS-fr",
@@ -47900,7 +47907,8 @@
         "{1gb}LDS-fr.dictionary",
         "{p4}LDS-fr.dictionary"
       ],
-      "siz": "15.2M"
+      "siz": "15.2M",
+      "map": 14
     },
     {
       "abr": "LDS-ms",
@@ -47920,7 +47928,8 @@
         "{1gb}LDS-ms.dictionary",
         "{p4}LDS-ms.dictionary"
       ],
-      "siz": "14.1M"
+      "siz": "14.1M",
+      "map": 14
     },
     {
       "abr": "LDS-hr",
@@ -47940,7 +47949,8 @@
         "{1gb}LDS-hr.dictionary",
         "{p4}LDS-hr.dictionary"
       ],
-      "siz": "13.8M"
+      "siz": "13.8M",
+      "map": 14
     },
     {
       "abr": "LDS-sn",
@@ -47960,7 +47970,8 @@
         "{1gb}LDS-sn.dictionary",
         "{p4}LDS-sn.dictionary"
       ],
-      "siz": "13.7M"
+      "siz": "13.7M",
+      "map": 14
     },
     {
       "abr": "LDS-ro",
@@ -47980,7 +47991,8 @@
         "{1gb}LDS-ro.dictionary",
         "{p4}LDS-ro.dictionary"
       ],
-      "siz": "11.5M"
+      "siz": "11.5M",
+      "map": 14
     },
     {
       "abr": "LDS-lv",
@@ -48000,7 +48012,8 @@
         "{1gb}LDS-lv.dictionary",
         "{p4}LDS-lv.dictionary"
       ],
-      "siz": "11.8M"
+      "siz": "11.8M",
+      "map": 14
     },
     {
       "abr": "LDS-lt",
@@ -48020,7 +48033,8 @@
         "{1gb}LDS-lt.dictionary",
         "{p4}LDS-lt.dictionary"
       ],
-      "siz": "12.1M"
+      "siz": "12.1M",
+      "map": 14
     },
     {
       "abr": "LDS-ig",
@@ -48040,7 +48054,8 @@
         "{1gb}LDS-ig.dictionary",
         "{p4}LDS-ig.dictionary"
       ],
-      "siz": "13.7M"
+      "siz": "13.7M",
+      "map": 14
     },
     {
       "abr": "LDS-id",
@@ -48060,7 +48075,8 @@
         "{1gb}LDS-id.dictionary",
         "{p4}LDS-id.dictionary"
       ],
-      "siz": "13M"
+      "siz": "13M",
+      "map": 14
     },
     {
       "abr": "LDS-hu",
@@ -48080,7 +48096,8 @@
         "{1gb}LDS-hu.dictionary",
         "{p4}LDS-hu.dictionary"
       ],
-      "siz": "11.4M"
+      "siz": "11.4M",
+      "map": 14
     },
     {
       "abr": "LDS-et",
@@ -48100,7 +48117,8 @@
         "{1gb}LDS-et.dictionary",
         "{p4}LDS-et.dictionary"
       ],
-      "siz": "11.4M"
+      "siz": "11.4M",
+      "map": 14
     },
     {
       "abr": "LDS-da",
@@ -48120,7 +48138,8 @@
         "{1gb}LDS-da.dictionary",
         "{p4}LDS-da.dictionary"
       ],
-      "siz": "11.5M"
+      "siz": "11.5M",
+      "map": 14
     },
     {
       "abr": "LDS-cs",
@@ -48140,7 +48159,8 @@
         "{1gb}LDS-cs.dictionary",
         "{p4}LDS-cs.dictionary"
       ],
-      "siz": "11.3M"
+      "siz": "11.3M",
+      "map": 14
     },
     {
       "abr": "LDS-bg",
@@ -48160,7 +48180,8 @@
         "{1gb}LDS-bg.dictionary",
         "{p4}LDS-bg.dictionary"
       ],
-      "siz": "12.4M"
+      "siz": "12.4M",
+      "map": 14
     },
     {
       "abr": "LDS-ceb",
@@ -48180,7 +48201,8 @@
         "{1gb}LDS-ceb.dictionary",
         "{p4}LDS-ceb.dictionary"
       ],
-      "siz": "14M"
+      "siz": "14M",
+      "map": 14
     },
     {
       "abr": "LDS-fat",
@@ -48200,7 +48222,8 @@
         "{1gb}LDS-fat.dictionary",
         "{p4}LDS-fat.dictionary"
       ],
-      "siz": "11.6M"
+      "siz": "11.6M",
+      "map": 14
     },
     {
       "abr": "LDS-fi",
@@ -48220,7 +48243,8 @@
         "{1gb}LDS-fi.dictionary",
         "{p4}LDS-fi.dictionary"
       ],
-      "siz": "12M"
+      "siz": "12M",
+      "map": 14
     },
     {
       "abr": "LDS-fj",
@@ -48240,7 +48264,8 @@
         "{1gb}LDS-fj.dictionary",
         "{p4}LDS-fj.dictionary"
       ],
-      "siz": "12.5M"
+      "siz": "12.5M",
+      "map": 14
     },
     {
       "abr": "LDS-ht",
@@ -48260,7 +48285,8 @@
         "{1gb}LDS-ht.dictionary",
         "{p4}LDS-ht.dictionary"
       ],
-      "siz": "13.4M"
+      "siz": "13.4M",
+      "map": 14
     },
     {
       "abr": "LDS-hy",
@@ -48282,7 +48308,8 @@
       ],
       "siz": "13.2M",
       "hid": true,
-      "lic": "<br/><br/>This module has been removed at the request of the user Hakob Muradyan. You can email him to <a href='mailto:translations.hakobmuradyan@gmail.com'>translations.hakobmuradyan@gmail.com</a>.\n<br/><br/>Այս մոդուլը հանվել է Հակոբ Մուրադյանի խնդրանքով: Դուք կարող եք էլեկտրոնային փոստով ուղարկել translations.hakobmuradyan@gmail.com:\n<br/><br/>Данный модуль был удалён по требованию пользователя Hakob Muradyan. Вы можете написать ему по электронной почте <a href='mailto:translations.hakobmuradyan@gmail.com'>translations.hakobmuradyan@gmail.com</a>."
+      "lic": "<br/><br/>This module has been removed at the request of the user Hakob Muradyan. You can email him to <a href='mailto:translations.hakobmuradyan@gmail.com'>translations.hakobmuradyan@gmail.com</a>.\n<br/><br/>Այս մոդուլը հանվել է Հակոբ Մուրադյանի խնդրանքով: Դուք կարող եք էլեկտրոնային փոստով ուղարկել translations.hakobmuradyan@gmail.com:\n<br/><br/>Данный модуль был удалён по требованию пользователя Hakob Muradyan. Вы можете написать ему по электронной почте <a href='mailto:translations.hakobmuradyan@gmail.com'>translations.hakobmuradyan@gmail.com</a>.",
+      "map": 14
     },
     {
       "abr": "LDS-ilo",
@@ -48302,7 +48329,8 @@
         "{1gb}LDS-ilo.dictionary",
         "{p4}LDS-ilo.dictionary"
       ],
-      "siz": "13.3M"
+      "siz": "13.3M",
+      "map": 14
     },
     {
       "abr": "LDS-is",
@@ -48322,7 +48350,8 @@
         "{1gb}LDS-is.dictionary",
         "{p4}LDS-is.dictionary"
       ],
-      "siz": "12.8M"
+      "siz": "12.8M",
+      "map": 14
     },
     {
       "abr": "LDS-ja",
@@ -48342,7 +48371,8 @@
         "{1gb}LDS-ja.dictionary",
         "{p4}LDS-ja.dictionary"
       ],
-      "siz": "12.8M"
+      "siz": "12.8M",
+      "map": 14
     },
     {
       "abr": "LDS-km",
@@ -48362,7 +48392,8 @@
         "{1gb}LDS-km.dictionary",
         "{p4}LDS-km.dictionary"
       ],
-      "siz": "12.4M"
+      "siz": "12.4M",
+      "map": 14
     },
     {
       "abr": "LDS-ko",
@@ -48382,7 +48413,8 @@
         "{1gb}LDS-ko.dictionary",
         "{p4}LDS-ko.dictionary"
       ],
-      "siz": "12.6M"
+      "siz": "12.6M",
+      "map": 14
     },
     {
       "abr": "LDS-mg",
@@ -48402,7 +48434,8 @@
         "{1gb}LDS-mg.dictionary",
         "{p4}LDS-mg.dictionary"
       ],
-      "siz": "13.7M"
+      "siz": "13.7M",
+      "map": 14
     },
     {
       "abr": "LDS-mh",
@@ -48422,7 +48455,8 @@
         "{1gb}LDS-mh.dictionary",
         "{p4}LDS-mh.dictionary"
       ],
-      "siz": "12.2M"
+      "siz": "12.2M",
+      "map": 14
     },
     {
       "abr": "LDS-nl",
@@ -48441,7 +48475,8 @@
         "{1gb}LDS-nl.dictionary",
         "{p4}LDS-nl.dictionary"
       ],
-      "siz": "14.6M"
+      "siz": "14.6M",
+      "map": 14
     },
     {
       "abr": "LDS-no",
@@ -48461,7 +48496,8 @@
         "{1gb}LDS-no.dictionary",
         "{p4}LDS-no.dictionary"
       ],
-      "siz": "11.9M"
+      "siz": "11.9M",
+      "map": 14
     },
     {
       "abr": "LDS-sm",
@@ -48481,7 +48517,8 @@
         "{1gb}LDS-sm.dictionary",
         "{p4}LDS-sm.dictionary"
       ],
-      "siz": "12.8M"
+      "siz": "12.8M",
+      "map": 14
     },
     {
       "abr": "LDS-sq",
@@ -48500,7 +48537,8 @@
         "{1gb}LDS-sq.dictionary",
         "{p4}LDS-sq.dictionary"
       ],
-      "siz": "13.4M"
+      "siz": "13.4M",
+      "map": 14
     },
     {
       "abr": "LDS-sr",
@@ -48520,7 +48558,8 @@
         "{1gb}LDS-sr.dictionary",
         "{p4}LDS-sr.dictionary"
       ],
-      "siz": "14.4M"
+      "siz": "14.4M",
+      "map": 14
     },
     {
       "abr": "LDS-sv",
@@ -48540,7 +48579,8 @@
         "{1gb}LDS-sv.dictionary",
         "{p4}LDS-sv.dictionary"
       ],
-      "siz": "11.4M"
+      "siz": "11.4M",
+      "map": 14
     },
     {
       "abr": "LDS-sw",
@@ -48560,7 +48600,8 @@
         "{1gb}LDS-sw.dictionary",
         "{p4}LDS-sw.dictionary"
       ],
-      "siz": "13.6M"
+      "siz": "13.6M",
+      "map": 14
     },
     {
       "abr": "LDS-th",
@@ -48580,7 +48621,8 @@
         "{1gb}LDS-th.dictionary",
         "{p4}LDS-th.dictionary"
       ],
-      "siz": "13.3M"
+      "siz": "13.3M",
+      "map": 14
     },
     {
       "abr": "LDS-tl",
@@ -48600,7 +48642,8 @@
         "{1gb}LDS-tl.dictionary",
         "{p4}LDS-tl.dictionary"
       ],
-      "siz": "13.5M"
+      "siz": "13.5M",
+      "map": 14
     },
     {
       "abr": "LDS-to",
@@ -48620,7 +48663,8 @@
         "{1gb}LDS-to.dictionary",
         "{p4}LDS-to.dictionary"
       ],
-      "siz": "13.3M"
+      "siz": "13.3M",
+      "map": 14
     },
     {
       "abr": "LDS-vi",
@@ -48640,7 +48684,8 @@
         "{1gb}LDS-vi.dictionary",
         "{p4}LDS-vi.dictionary"
       ],
-      "siz": "13.3M"
+      "siz": "13.3M",
+      "map": 14
     },
     {
       "abr": "LDS-xh",
@@ -48660,7 +48705,8 @@
         "{1gb}LDS-xh.dictionary",
         "{p4}LDS-xh.dictionary"
       ],
-      "siz": "12.5M"
+      "siz": "12.5M",
+      "map": 14
     },
     {
       "abr": "LDS-zho",
@@ -48680,7 +48726,8 @@
         "{1gb}LDS-zho.dictionary",
         "{p4}LDS-zho.dictionary"
       ],
-      "siz": "12.6M"
+      "siz": "12.6M",
+      "map": 14
     },
     {
       "abr": "LDS-zhs",
@@ -48700,7 +48747,8 @@
         "{1gb}LDS-zhs.dictionary",
         "{p4}LDS-zhs.dictionary"
       ],
-      "siz": "13.4M"
+      "siz": "13.4M",
+      "map": 14
     },
     {
       "abr": "LDS-zu",
@@ -48720,7 +48768,8 @@
         "{1gb}LDS-zu.dictionary",
         "{p4}LDS-zu.dictionary"
       ],
-      "siz": "13.1M"
+      "siz": "13.1M",
+      "map": 14
     },
     {
       "abr": "LDS-en",
@@ -48741,7 +48790,8 @@
         "{p4}LDS-en.dictionary"
       ],
       "siz": "8.5M",
-      "hid": true
+      "hid": true,
+      "map": 14
     },
     {
       "abr": "Карты",
@@ -48761,7 +48811,9 @@
         "{1gb}%D0%9A%D0%B0%D1%80%D1%82%D1%8B.dictionary",
         "{p4}%D0%9A%D0%B0%D1%80%D1%82%D1%8B.dictionary"
       ],
-      "siz": "2.9M"
+      "siz": "2.9M",
+      "map": 4,
+      "ttl": "Карты Синодального перевода"
     },
     {
       "abr": "КартыИБ",
@@ -48781,7 +48833,9 @@
         "{1gb}%D0%9A%D0%B0%D1%80%D1%82%D1%8B%D0%98%D0%91.dictionary",
         "{p4}%D0%9A%D0%B0%D1%80%D1%82%D1%8B%D0%98%D0%91.dictionary"
       ],
-      "siz": "16.1M"
+      "siz": "16.1M",
+      "map": 39,
+      "ttl": "Карты издательства «Библеист»"
     },
     {
       "abr": "tumNTB",
@@ -50683,7 +50737,8 @@
         "{1gb}%D0%91%D0%9A%D0%B0%D1%80%D1%82%D1%8B.dictionary",
         "{p4}%D0%91%D0%9A%D0%B0%D1%80%D1%82%D1%8B.dictionary"
       ],
-      "siz": "14.6M"
+      "siz": "14.6M",
+      "map": 14
     },
     {
       "abr": "B90-p",
@@ -50775,7 +50830,8 @@
         "{1gb}BMaps.dictionary",
         "{p4}BMaps.dictionary"
       ],
-      "siz": "8.7M"
+      "siz": "8.7M",
+      "map": 14
     },
     {
       "abr": "SGNT'18",
@@ -51171,7 +51227,8 @@
         "{1gb}JBS.dictionary",
         "{p4}JBS.dictionary"
       ],
-      "siz": "5.8M"
+      "siz": "5.8M",
+      "map": 14
     },
     {
       "abr": "yomu",
@@ -51209,7 +51266,8 @@
         "{1gb}%E8%81%96%E5%85%89.dictionary",
         "{p4}%E8%81%96%E5%85%89.dictionary"
       ],
-      "siz": "19.6M"
+      "siz": "19.6M",
+      "map": 116
     },
     {
       "abr": "粵語審音",
@@ -77461,7 +77519,8 @@
         "{1gb}%D0%91%D0%9A%D0%B0%D1%80%D1%82%D0%B8.dictionary",
         "{p4}%D0%91%D0%9A%D0%B0%D1%80%D1%82%D0%B8.dictionary"
       ],
-      "siz": "13.2M"
+      "siz": "13.2M",
+      "map": 14
     },
     {
       "abr": "arGON'15",

@@ -793,6 +793,11 @@ jobs:
         if: steps.check_candidates_for_update.outputs.has_changes == 'true'
         run: python3 .github/scripts/plan_info.py
 
+      # Same for atlases: "map" is the number of maps, and it tells maps from other dictionaries.
+      - name: Mark maps
+        if: steps.check_candidates_for_update.outputs.has_changes == 'true'
+        run: python3 .github/scripts/map_info.py
+
       # Step 8: Verify if files actually changed on disk
       # Checks git status to confirm real changes before creating PR
       # Prevents empty PRs if merges resulted in no effective changes
