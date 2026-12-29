@@ -1,0 +1,63 @@
+name: Publish to R2
+
+# Every push to main puts the modules and the catalog on https://modules.study-bible.co (R2).
+# The app downloads them through Bunny (https://cdn.study-bible.co), which reads from there, and falls back to R2.
+# Needs the R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY secrets (Object Read & Write on the study-bible-modules bucket).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'modules/**'
+      - registry.json
+      - registry.zip
+      - Medvedev.registry.json
+      - .github/workflows/publish.yml
+  workflow_dispatch:
+
+concurrency: publish
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      BUCKET: r2:study-bible-modules
+      RCLONE_CONFIG_R2_TYPE: s3
+      RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+      RCLONE_CONFIG_R2_REGION: auto
+      RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+      # This rclone version reads each file back in a way R2 rejects; the last step compares checksums anyway
+      RCLONE_CONFIG_R2_NO_HEAD: 'true'
+      RCLONE_CONFIG_R2_ENDPOINT: https://1fdd5de39e338afde7fc3dd6881fe59f.r2.cloudflarestorage.com
+      RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      RCLONE_CHECKSUM: 'true'
+      CACHE: 'Cache-Control: public, max-age=300'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the catalog
+        run: python3 .github/scripts/check_registry.py
+
+      - name: Install rclone
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq rclone
+
+      - name: Upload new and changed modules
+        run: rclone copy modules "$BUCKET/modules" --header-upload "$CACHE" --transfers 16 --stats-one-line -v
+
+      # Modules over GitHub's 100 MB limit are not in the repo: they are uploaded by hand to large/, the master copy
+      - name: Copy large modules
+        run: rclone copy "$BUCKET/large" "$BUCKET/modules" -v
+
+      # After the modules, so the catalog never points to a file that is not there yet
+      - name: Upload the catalog
+        run: |
+          rclone copyto registry.zip "$BUCKET/registry.zip" --header-upload "$CACHE" -v
+          rclone copyto Medvedev.registry.json "$BUCKET/Medvedev.registry.json" --header-upload "$CACHE" -v
+
+      # Large modules are not in the repo, so each one has to be excluded here or it is deleted
+      - name: Delete removed modules
+        run: rclone sync modules "$BUCKET/modules" --exclude "/weissman.dictionary.zip" --header-upload "$CACHE" --max-delete 50 -v

@@ -1,0 +1,11 @@
+proposal_type: "module_verse_update"
+request_id: "1797238934909-184c6636"
+module_name: "Библия Болеслава Гёце (SK)"
+short_name: "Гёце-SK"
+requested_file_name: "Гёце-SK"
+book_number: 290
+chapter_number: 42
+verse_number: 3
+old_text: "Тростинки надломленной не пере ломит и льна курящегося<f>[1]</f> не угасит; будет производить суд по истине; <f>ⓑ</f> "
+new_text: "Тростинки надломленной не переломит и льна курящегося<f>[1]</f> не угасит; будет производить суд по истине; <f>ⓑ</f> "
+submitted_at: "2026-12-14T09:02:14.909Z"
