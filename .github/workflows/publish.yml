@@ -48,12 +48,16 @@ jobs:
       - name: Upload new and changed modules
         run: rclone copy modules "$BUCKET/modules" --header-upload "$CACHE" --transfers 16 --stats-one-line -v
 
+      # Modules over GitHub's 100 MB limit are not in the repo: they are uploaded by hand to large/, the master copy
+      - name: Copy large modules
+        run: rclone copy "$BUCKET/large" "$BUCKET/modules" -v
+
       # After the modules, so the catalog never points to a file that is not there yet
       - name: Upload the catalog
         run: |
           rclone copyto registry.zip "$BUCKET/registry.zip" --header-upload "$CACHE" -v
           rclone copyto Medvedev.registry.json "$BUCKET/Medvedev.registry.json" --header-upload "$CACHE" -v
 
-      # large/ is not touched: it holds modules over GitHub's 100 MB limit, uploaded by hand
+      # Large modules are not in the repo, so each one has to be excluded here or it is deleted
       - name: Delete removed modules
-        run: rclone sync modules "$BUCKET/modules" --header-upload "$CACHE" --max-delete 50 -v
+        run: rclone sync modules "$BUCKET/modules" --exclude "/weissman.dictionary.zip" --header-upload "$CACHE" --max-delete 50 -v
