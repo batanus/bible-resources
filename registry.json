@@ -14,12 +14,6 @@
       "weight": 100
     },
     {
-      "alias": "large",
-      "path": "https://cdn.study-bible.co/large/%s.zip",
-      "priority": 4,
-      "weight": 100
-    },
-    {
       "alias": "mz",
       "path": "https://mybible.zone/repository/modules/%s.zip",
       "priority": 1,
@@ -53690,7 +53684,8 @@
       "cmt": "(2019-08-06) Published",
       "aln": "ru",
       "url": [
-        "{large}weissman.dictionary",
+        "{cdn}weissman.dictionary",
+        "{cdn2}weissman.dictionary",
         "{mz}%D0%92%D0%B5%D0%B9%D1%81%D0%BC%D0%B0%D0%BD.dictionary",
         "{inf}%D0%92%D0%B5%D0%B9%D1%81%D0%BC%D0%B0%D0%BD.dictionary",
         "{1gb}%D0%92%D0%B5%D0%B9%D1%81%D0%BC%D0%B0%D0%BD.dictionary",
