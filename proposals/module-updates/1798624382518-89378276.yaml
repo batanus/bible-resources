@@ -1,0 +1,11 @@
+proposal_type: "module_verse_update"
+request_id: "1798624382518-89378276"
+module_name: "Библия Болеслава Гёце (SK)"
+short_name: "Гёце-SK"
+requested_file_name: "Гёце-SK"
+book_number: 290
+chapter_number: 40
+verse_number: 29
+old_text: "Он даёт утомлённому силу и из немогшему дарует крепость. <f>ⓥ</f> "
+new_text: "Он даёт утомлённому силу и изнемогшему дарует крепость. <f>ⓥ</f>"
+submitted_at: "2026-12-30T09:53:02.519Z"
