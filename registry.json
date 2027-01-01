@@ -1,5 +1,5 @@
 {
-  "version": 8102573,
+  "version": 8102574,
   "hosts": [
     {
       "alias": "cdn",
@@ -79652,6 +79652,19 @@
       "url": [
         "{cdn}user-BB7EFF60-A814-4122-8FC5-5F49AB7F67E7.plan",
         "{cdn2}user-BB7EFF60-A814-4122-8FC5-5F49AB7F67E7.plan"
+      ],
+      "siz": "1K",
+      "custom": true,
+      "lng": "ru"
+    },
+    {
+      "abr": "Псалмы ",
+      "des": "Псалтирь",
+      "inf": "Ежемесячно книга Псалтирь ",
+      "fil": "user-B04953AE-6FAA-4DB6-BA1C-8F4F489FE664.plan",
+      "url": [
+        "{cdn}user-B04953AE-6FAA-4DB6-BA1C-8F4F489FE664.plan",
+        "{cdn2}user-B04953AE-6FAA-4DB6-BA1C-8F4F489FE664.plan"
       ],
       "siz": "1K",
       "custom": true,
