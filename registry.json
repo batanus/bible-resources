@@ -1,5 +1,5 @@
 {
-  "version": 8102572,
+  "version": 8102573,
   "hosts": [
     {
       "alias": "cdn",
@@ -5971,8 +5971,8 @@
       ],
       "inf": "<b>1-Year Plan.</b> Read the Bible in the order that the events happened.",
       "fil": "CRN-p.plan",
-      "upd": "2016-12-23",
-      "cmt": "(2017-01-15) Job 38-39, 40-42 fixed for Russian numbering\n(2015-02-20) Fixed\n(2015-02-16) Psalms numbering indication is changed to English numbering.\n(2014-09-02) Correct plan content restored - mistakenly was a copy of Canonical plan.\n(2014-08-10) Extracted from MyBible application and published as a downloadable module.",
+      "upd": "2027-01-01",
+      "cmt": "(2027-01-01) User proposed: <b>1-Year Plan.</b> Read the Bible in the order that the events happened.\n(2017-01-15) Job 38-39, 40-42 fixed for Russian numbering\n(2015-02-20) Fixed\n(2015-02-16) Psalms numbering indication is changed to English numbering.\n(2014-09-02) Correct plan content restored - mistakenly was a copy of Canonical plan.\n(2014-08-10) Extracted from MyBible application and published as a downloadable module.",
       "bkq": "bbl",
       "url": [
         "{cdn}CRN-p.plan",
