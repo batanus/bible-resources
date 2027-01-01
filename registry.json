@@ -1,5 +1,5 @@
 {
-  "version": 8102573,
+  "version": 8102574,
   "hosts": [
     {
       "alias": "cdn",
@@ -79656,6 +79656,19 @@
       "siz": "1K",
       "custom": true,
       "lng": "ru"
+    },
+    {
+      "abr": "5 глав",
+      "des": "Щоденний",
+      "inf": "Старий заповіт",
+      "fil": "user-F19175A3-8013-4441-9120-172C60B0DCD3.plan",
+      "url": [
+        "{cdn}user-F19175A3-8013-4441-9120-172C60B0DCD3.plan",
+        "{cdn2}user-F19175A3-8013-4441-9120-172C60B0DCD3.plan"
+      ],
+      "siz": "3K",
+      "custom": true,
+      "lng": "uk"
     }
   ]
 }
