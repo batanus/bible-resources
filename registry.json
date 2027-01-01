@@ -1,5 +1,5 @@
 {
-  "version": 8102573,
+  "version": 8102574,
   "hosts": [
     {
       "alias": "cdn",
@@ -79654,6 +79654,19 @@
         "{cdn2}user-BB7EFF60-A814-4122-8FC5-5F49AB7F67E7.plan"
       ],
       "siz": "1K",
+      "custom": true,
+      "lng": "ru"
+    },
+    {
+      "abr": "План 300",
+      "des": "План 300",
+      "inf": "Новый русский перевод",
+      "fil": "user-717E8BC8-1E2A-41CD-8C59-68DA83B0F226.plan",
+      "url": [
+        "{cdn}user-717E8BC8-1E2A-41CD-8C59-68DA83B0F226.plan",
+        "{cdn2}user-717E8BC8-1E2A-41CD-8C59-68DA83B0F226.plan"
+      ],
+      "siz": "4K",
       "custom": true,
       "lng": "ru"
     }
