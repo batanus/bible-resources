@@ -1,5 +1,5 @@
 {
-  "version": 8102573,
+  "version": 8102571,
   "hosts": [
     {
       "alias": "cdn",
@@ -79655,7 +79655,12 @@
       ],
       "siz": "1K",
       "custom": true,
-      "lng": "ru"
+      "lng": "ru",
+      "pln": {
+        "day": 31,
+        "itm": 1,
+        "tst": "ot"
+      }
     }
   ]
 }
