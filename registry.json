@@ -1,5 +1,5 @@
 {
-  "version": 8102574,
+  "version": 8102572,
   "hosts": [
     {
       "alias": "cdn",
@@ -79655,12 +79655,17 @@
       ],
       "siz": "1K",
       "custom": true,
-      "lng": "ru"
+      "lng": "ru",
+      "pln": {
+        "day": 31,
+        "itm": 1,
+        "tst": "ot"
+      }
     },
     {
-      "abr": "Псалмы ",
+      "abr": "Псалмы",
       "des": "Псалтирь",
-      "inf": "Ежемесячно книга Псалтирь ",
+      "inf": "Ежемесячно книга Псалтирь",
       "fil": "user-B04953AE-6FAA-4DB6-BA1C-8F4F489FE664.plan",
       "url": [
         "{cdn}user-B04953AE-6FAA-4DB6-BA1C-8F4F489FE664.plan",
@@ -79668,7 +79673,12 @@
       ],
       "siz": "2K",
       "custom": true,
-      "lng": "ru"
+      "lng": "ru",
+      "pln": {
+        "day": 31,
+        "itm": 5,
+        "tst": "ot"
+      }
     }
   ]
 }
